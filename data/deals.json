@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "deals": [
     {
       "id": "apple-airpods-pro-3",
@@ -145,7 +145,6 @@
       "category": "home",
       "blurb": "Fine, it's another robot vacuum. It's also a self-emptying one with LiDAR mapping and a tangle-resistant brush, and NBC Select's tracking has it at its lowest price on Amazon.",
       "label": "Editor's pick",
-      "featured": true,
       "added": "2026-11-25",
       "expires": "2026-11-30",
       "event": "black-friday",
@@ -176,7 +175,7 @@
       "event": "black-friday",
       "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055",
       "price": 89,
-      "price_checked": "2026-11-28"
+      "price_checked": "2026-11-29"
     },
     {
       "id": "ninja-slushi-fs300",
@@ -191,7 +190,7 @@
       "event": "black-friday",
       "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055",
       "price": 199,
-      "price_checked": "2026-11-28"
+      "price_checked": "2026-11-29"
     },
     {
       "id": "oral-b-io3",
@@ -206,7 +205,7 @@
       "event": "black-friday",
       "source": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-25-2026-rcna610836",
       "price": 59.99,
-      "price_checked": "2026-11-27"
+      "price_checked": "2026-11-29"
     },
     {
       "id": "delonghi-linea-classic",
@@ -262,7 +261,7 @@
         "ninja-slushi-fs300"
       ],
       "price": 269.95,
-      "price_checked": "2026-11-28"
+      "price_checked": "2026-11-29"
     },
     {
       "id": "crock-pot-7qt-manual",
@@ -277,7 +276,7 @@
       "event": "black-friday",
       "source": "https://www.walmart.com/search?q=crock-pot+7+quart+slow+cooker",
       "price": 31.98,
-      "price_checked": "2026-11-28"
+      "price_checked": "2026-11-29"
     },
     {
       "id": "kindle-paperwhite-16gb",
@@ -333,7 +332,7 @@
       "event": "black-friday",
       "source": "https://www.walmart.com/search?q=nespresso+vertuo+pop+coffee+tasting+set",
       "price": 59,
-      "price_checked": "2026-11-28",
+      "price_checked": "2026-11-29",
       "write_up": [
         "Walmart has the Nespresso Vertuo Pop by De'Longhi marked as a Black Friday Deal at $59, against a listed former price of $119. It is sold and shipped by Walmart itself, comes with a 12-capsule welcome set, and is one of the deals NBC Select picked from Walmart's sale today.",
         "The Pop is the smallest machine in Nespresso's Vertuo line. You drop in a pod, press one button, and it reads the pod and brews the right size, from a single espresso up to a mug of coffee. That makes it a good gift for someone who wants a decent cup without learning to grind, dose and tamp, and its small footprint suits a dorm room, an office or a crowded counter.",
@@ -363,7 +362,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/search?q=toniebox+2+starter+set",
       "price": 99.97,
-      "price_checked": "2026-11-28",
+      "price_checked": "2026-11-29",
       "write_up": [
         "Walmart has the tonies Bluey Toniebox 2 Starter Set as a Rollback at $99.97, down from a listed $149.99, sold and shipped by Walmart. NBC Select's Black Friday list today has the Toniebox 2 starter set at about a third off at Target and Amazon as well, and calls it the lowest price it has seen in more than six months.",
         "The Toniebox is an audio player made for small hands. A child puts a figure, called a Tonie, on top of the box and it starts playing that character's stories or songs. There is no screen, and the controls are simple enough for a preschooler to use alone. NBC Select notes that the Toniebox 2 adds a sleep timer and a sunrise alarm that parents set up, and that parents can check use in the Tonies app.",
@@ -391,7 +390,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/search?q=lego+black+friday+deal",
       "price": 33.49,
-      "price_checked": "2026-11-28"
+      "price_checked": "2026-11-29"
     },
     {
       "id": "owala-freesip-24oz-walmart",
@@ -430,14 +429,14 @@
       "url": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
       "category": "tech",
       "blurb": "LG's 2026 entry OLED in the 48-inch size, half off its comparable value at Best Buy. A real OLED picture for a bedroom, office or gaming desk without a giant screen.",
-      "label": "Gift idea",
+      "label": "Ends Nov 30",
       "featured": true,
       "added": "2026-11-28",
-      "expires": "2026-12-01",
+      "expires": "2026-11-30",
       "event": "black-friday",
       "source": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
       "price": 599.99,
-      "price_checked": "2026-11-28",
+      "price_checked": "2026-11-29",
       "write_up": [
         "Best Buy has the 48-inch LG B6, the 2026 model, at $599.99 against a comparable value of $1,199.99. Both TechRadar and Tom's Guide picked it out in their Saturday roundups, and it is one of the few ways to get an OLED panel from a major brand for around the price of a mid-range LED set.",
         "OLED is the draw. Each pixel makes its own light, so blacks are truly black and dark scenes keep their detail without the glow you see around bright objects on cheaper LED TVs. At 48 inches, this suits a bedroom, a home office, a small apartment or a desk setup for console or PC gaming, where a 65-inch screen would be too much.",
@@ -467,7 +466,7 @@
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/LEGO-Icons-Bonsai-Tree-Building-Set-Features-Cherry-Blossom-Flowers-DIY-Plant-Model-Adults-Creative-Gift-Home-D-cor-Office-Art-Botanical-Collection-D/417378032",
       "price": 39.98,
-      "price_checked": "2026-11-28",
+      "price_checked": "2026-11-29",
       "write_up": [
         "Walmart has the LEGO Bonsai Tree, set 10281, as a Black Friday Deal at $39.98, down from $49.99, sold and shipped by Walmart. TechRadar listed it in its Saturday roundup of deals still running, and Walmart's sale runs through Sunday, November 29.",
         "This is one of LEGO's sets for adults rather than children. You build a bonsai in a stand and a pot, and the set includes two kinds of foliage, green leaves and pink cherry blossoms, so you can change the look with the seasons. It makes a thoughtful gift for someone who likes puzzles, plants or desk decor, and it is a good first set for an adult who has not built LEGO since childhood.",
@@ -497,7 +496,7 @@
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/DeLonghi-Pump-Espresso-Machine-Black-AE/20065823228",
       "price": 79,
-      "price_checked": "2026-11-28",
+      "price_checked": "2026-11-29",
       "write_up": [
         "Walmart has the De'Longhi Stilosa in matte black as a Black Friday Deal at $79, sold and shipped by Walmart. Yahoo Shopping named it among the deals still worth buying on Saturday, and Walmart's sale runs through Sunday, November 29.",
         "The Stilosa is De'Longhi's entry-level pump espresso machine. It uses ground coffee rather than pods, and has a 15-bar pump, a stainless steel boiler and a manual frother for steaming milk, so you can make lattes and cappuccinos as well as espresso. It is compact enough for a small kitchen.",
@@ -565,6 +564,216 @@
       "expires": "2026-12-01",
       "event": "black-friday",
       "source": "https://www.tomsguide.com/deals/best-cyber-monday-deals-sales"
+    },
+    {
+      "id": "apple-macbook-air-13-m5-bestbuy",
+      "title": "Apple MacBook Air 13-inch (M5, 16GB, 512GB)",
+      "short_name": "MacBook Air 13 M5",
+      "hook": "Everyday Mac Laptop",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKXL7",
+      "category": "tech",
+      "blurb": "Apple's current 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is a Best Buy Cyber Deal. It's the Mac most people should buy, in the configuration that will last.",
+      "label": "Ends Nov 30",
+      "featured": true,
+      "added": "2026-11-29",
+      "expires": "2026-11-30",
+      "event": "cyber-monday",
+      "source": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKXL7",
+      "price": 999,
+      "price_checked": "2026-11-29",
+      "write_up": [
+        "Best Buy has the 13-inch MacBook Air with Apple's M5 chip at $999 on Sunday, against a comparable value of $1,299. The page marks it as a Cyber Deal, and Best Buy says its Cyber Monday event ends on Monday, November 30, at 11:59 p.m. Central.",
+        "This is the configuration worth having: 16GB of memory and a 512GB drive, rather than a base model you outgrow. The Air is thin, light and has no fan, so it is silent, and it suits students, office work, writing, photo editing and everyday use. For most people who want a Mac laptop, this is the one to buy, and the Pro models only make sense if you edit long videos or do other heavy work for hours at a time.",
+        "Check a few things before you order. The price we saw is for the Midnight colour, and other colours may be priced differently. Confirm the listing says M5, 16GB and 512GB, and that it is sold by Best Buy and is new, not open-box. Memory and storage cannot be upgraded later, so buy the amount you need now. Best Buy's return window for laptops is on the product page, and it is worth reading during the holidays.",
+        "If you mainly need headphones to go with a laptop you already have, the AirPods Pro 3 are on our site. For a screen to watch on rather than work on, the 48-inch LG B6 OLED and the 65-inch TCL QM6K are both Best Buy Cyber Deals too."
+      ],
+      "who_for": "Students and everyday users who want a light, quiet Mac laptop with enough memory and storage to last for years.",
+      "skip_if": "You need Windows, a bigger screen, or a machine for hours of heavy video work.",
+      "related": [
+        "apple-airpods-pro-3",
+        "lg-48-b6-oled-2026",
+        "tcl-65-qm6k-bestbuy"
+      ]
+    },
+    {
+      "id": "tcl-65-qm6k-bestbuy",
+      "title": "TCL 65\" Class QM6K QD Mini LED 4K Google TV (2025)",
+      "short_name": "TCL 65\" QM6K",
+      "hook": "Big Mini-LED Value",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/tcl-65-class-qm6k-series-4k-uhd-hdr-qd-mini-led-smart-tv-with-google-tv-with-gemini-2025/J36QYTQW5K",
+      "category": "tech",
+      "blurb": "A 65-inch Mini LED TV with Google TV, at half its comparable value in Best Buy's Cyber Monday event. It's a clear step up in contrast from basic LED sets at a similar price.",
+      "label": "Ends Nov 30",
+      "added": "2026-11-29",
+      "expires": "2026-11-30",
+      "event": "cyber-monday",
+      "source": "https://www.bestbuy.com/product/tcl-65-class-qm6k-series-4k-uhd-hdr-qd-mini-led-smart-tv-with-google-tv-with-gemini-2025/J36QYTQW5K",
+      "price": 499.99,
+      "price_checked": "2026-11-29",
+      "write_up": [
+        "Best Buy lists the 65-inch TCL QM6K at $499.99 on Sunday, against a comparable value of $999.99, and marks it as a Cyber Deal. Best Buy says its Cyber Monday event runs through Monday, November 30.",
+        "The reason to pick this over a cheaper 65-inch set is the backlight. A Mini LED TV lights the picture with many small LEDs that dim in zones, so dark scenes look darker and bright highlights stand out more than on a basic LED TV. It runs Google TV, so the main streaming apps are built in. It suits a living room where you want a large screen for films, sport and games without paying OLED prices.",
+        "Know what you are buying. This is the 2025 model, which the listing states, so it is not TCL's newest line; that is a large part of why it is discounted. Mini LED still cannot match an OLED for perfect blacks. Before ordering, confirm the listing says QM6K and 65-inch, that it is sold by Best Buy rather than a marketplace seller, and measure your stand or wall. Check Best Buy's return window for TVs on the product page.",
+        "If you have a smaller room, or you want the best picture rather than the biggest, the 48-inch LG B6 OLED is on our site at Best Buy. To add smart-speaker control around the house, the Echo Show 5 is also in the same sale."
+      ],
+      "who_for": "Anyone who wants a large living-room TV with better contrast than a basic LED set, at a mid-range price.",
+      "skip_if": "You want this year's model, or the deep blacks only an OLED gives.",
+      "related": [
+        "lg-48-b6-oled-2026",
+        "echo-show-5-bestbuy",
+        "meta-quest-3s-walmart"
+      ]
+    },
+    {
+      "id": "best-buy-cyber-monday-sale-2026",
+      "title": "Best Buy Cyber Monday Deals",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/top-deals",
+      "category": "events",
+      "blurb": "Best Buy's Cyber Monday event is live now and covers TVs, laptops, Apple gear, headphones and small appliances. One-day Doorbusters end Sunday night; the rest runs through Monday.",
+      "label": "Ends Nov 30",
+      "added": "2026-11-29",
+      "expires": "2026-11-30",
+      "event": "cyber-monday",
+      "source": "https://www.bestbuy.com/top-deals"
+    },
+    {
+      "id": "echo-show-5-bestbuy",
+      "title": "Amazon Echo Show 5 (newest model)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/amazon-echo-show-5-newest-model-smart-display-with-alexa--2x-the-bass-and-clearer-sound-charcoal/J39QV8CYLF",
+      "category": "smart-home",
+      "blurb": "The small Echo with a screen, for a nightstand or kitchen counter: timers, weather, video calls and a view of your doorbell or cameras. It's a Cyber Deal at Best Buy.",
+      "label": "Gift idea",
+      "added": "2026-11-29",
+      "expires": "2026-11-30",
+      "event": "cyber-monday",
+      "source": "https://www.bestbuy.com/product/amazon-echo-show-5-newest-model-smart-display-with-alexa--2x-the-bass-and-clearer-sound-charcoal/J39QV8CYLF",
+      "price": 54.99,
+      "price_checked": "2026-11-29"
+    },
+    {
+      "id": "fujifilm-instax-mini-se-walmart",
+      "title": "Fujifilm Instax Mini SE Instant Camera with 10-Pack Film",
+      "short_name": "Instax Mini SE",
+      "hook": "Instant Camera With Film",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Fujifilm-instax-Mini-SE-Instant-Camera-with-Bonus-10-pack-Mini-Film-Lavender/5176897198",
+      "category": "tech",
+      "blurb": "A simple instant camera that prints a small photo seconds after you press the button, bundled with a 10-pack of film so it works on the day it's opened. A Walmart Black Friday Deal.",
+      "label": "Gift idea",
+      "added": "2026-11-29",
+      "expires": "2026-12-02",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Fujifilm-instax-Mini-SE-Instant-Camera-with-Bonus-10-pack-Mini-Film-Lavender/5176897198",
+      "price": 45,
+      "price_checked": "2026-11-29",
+      "write_up": [
+        "Walmart has the Fujifilm Instax Mini SE value pack at $45 on Sunday, marked as a Black Friday Deal, with the listing showing an earlier price of $92.48 for the lavender colour. The pack includes the camera and a 10-pack of Instax Mini film, and it is sold and shipped by Walmart.",
+        "It is about the easiest camera there is to give. You point, press, and a credit-card-sized print comes out and develops in your hand. That makes it a good present for teenagers, for parties and weddings, and for anyone who likes photos on a fridge or a pinboard rather than on a phone. Because film is in the box, the person who opens it can start shooting straight away.",
+        "Check three things. First, the colour: Walmart sells this pack in lavender, light blue, gray and pink, and each has its own listing, so make sure the price on the one you pick matches. Second, the running cost. Ten shots go quickly, and every pack of film after that is a separate purchase, so think about adding a twin pack. Third, expectations: instant prints are small and soft, and are meant to be charming rather than sharp. Walmart's page showed free holiday returns until January 31 when we looked.",
+        "For a gift that keeps hands busy instead, the LEGO Polaroid OneStep camera model is on our site. For a bigger present for a teenager, the Meta Quest 3S headset is also in Walmart's sale."
+      ],
+      "who_for": "Teenagers, party hosts and anyone who would enjoy handing out real printed photos on the spot.",
+      "skip_if": "You want sharp, large photos, or you don't want to keep buying film.",
+      "related": [
+        "lego-polaroid-onestep-sx-70",
+        "meta-quest-3s-walmart",
+        "apple-airpods-pro-3"
+      ]
+    },
+    {
+      "id": "blackstone-28-griddle-walmart",
+      "title": "Blackstone 28\" 2-Burner Omnivore Griddle with Hard Cover",
+      "short_name": "Blackstone 28\" Griddle",
+      "hook": "Flat-Top and Cover",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Blackstone-Original-Outdoor-Griddle-28-inch-2-Burner-Flat-Top-Grill-with-Hard-Cover-Black/5460417912",
+      "category": "outdoors",
+      "blurb": "Blackstone's two-burner, 28-inch flat-top with a hard cover, on Walmart's Black Friday list. Late November is an unusual time to see a grill this popular marked down this far.",
+      "label": "Black Friday Deal",
+      "featured": true,
+      "added": "2026-11-29",
+      "expires": "2026-12-02",
+      "event": "black-friday",
+      "source": "https://www.walmart.com/ip/Blackstone-Original-Outdoor-Griddle-28-inch-2-Burner-Flat-Top-Grill-with-Hard-Cover-Black/5460417912",
+      "price": 150,
+      "price_checked": "2026-11-29",
+      "write_up": [
+        "Walmart has the 28-inch Blackstone Original griddle at $150 on Sunday, down from a listed $224, and it sits in Walmart's Black Friday Top 100. It is sold and shipped by Walmart. This is the two-burner propane model with Blackstone's Omnivore griddle top and a hard cover included.",
+        "A flat-top cooks differently from a grill with grates. The whole surface is hot steel, so it handles smash burgers, bacon, eggs, pancakes, fried rice and chopped vegetables that would fall through a grate. Two burners let you keep one side hot and one side gentle. The 28-inch size is the sensible middle of the range: big enough for a family breakfast, small enough for a patio. The hard cover matters more than it sounds, because a steel cooking surface left open to rain will rust.",
+        "Before you buy, check that the listing says 28 inch, 2-burner and hard cover, as Walmart sells several Blackstone bundles that look alike. Plan for a propane tank, which is normally bought separately. It is a heavy box, so look at the delivery or pickup options for your address, and expect some assembly. A griddle top needs oiling after each cook to stay non-stick and rust-free. Walmart's page showed free 90-day returns when we looked.",
+        "If you cook indoors more than out, the Crock-Pot 7-quart slow cooker is on our site through Sunday. For drinks outside, the Stanley Quencher tumbler is still listed too."
+      ],
+      "who_for": "Home cooks with a patio or yard who want to make breakfast, burgers and stir-fries outdoors for a family.",
+      "skip_if": "You want grill marks and smoke flavour, or you have nowhere covered to keep it.",
+      "related": [
+        "roborock-q7-m5-plus",
+        "meta-quest-3s-walmart",
+        "fujifilm-instax-mini-se-walmart"
+      ]
+    },
+    {
+      "id": "philips-sonicare-5100-walmart",
+      "title": "Philips Sonicare ProtectiveClean 5100 Electric Toothbrush",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Philips-Sonicare-ProtectiveClean-5100-Plaque-Control-Rechargeable-Electric-Toothbrush-with-Pressure-Sensor-Black-Hx6850-60/463388403",
+      "category": "beauty",
+      "blurb": "A mid-range Sonicare with a pressure sensor that warns you when you brush too hard, and a timer to keep you going for the full two minutes. A practical gift people actually use.",
+      "label": "Stocking stuffer",
+      "added": "2026-11-29",
+      "expires": "2026-12-02",
+      "event": "black-friday",
+      "source": "https://www.walmart.com/ip/Philips-Sonicare-ProtectiveClean-5100-Plaque-Control-Rechargeable-Electric-Toothbrush-with-Pressure-Sensor-Black-Hx6850-60/463388403",
+      "price": 49.96,
+      "price_checked": "2026-11-29"
+    },
+    {
+      "id": "crocs-classic-cozzzy-slippers-walmart",
+      "title": "Crocs Adult Classic Cozzzy Slippers",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021",
+      "category": "fashion",
+      "blurb": "The fuzzy-lined slipper version of the Crocs clog, sold by Crocs itself through Walmart as a Black Friday Deal. Sizes are already running out, so check yours before choosing a colour.",
+      "label": "Gift idea",
+      "added": "2026-11-29",
+      "expires": "2026-12-02",
+      "event": "black-friday",
+      "source": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021",
+      "price": 25,
+      "price_checked": "2026-11-29"
+    },
+    {
+      "id": "meta-quest-3s-walmart",
+      "title": "Meta Quest 3S 128GB VR Headset with GOLF+",
+      "short_name": "Meta Quest 3S",
+      "hook": "Starter VR Headset",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Meta-Quest-3S-128GB-VR-Headset-Level-Double-Storage-2X-Graphical-Processing-Power-Virtual-Reality-Without-Wires-Access-40-Games-3-Month-Trial-Meta-Ho/17134772732",
+      "category": "tech",
+      "blurb": "Meta's entry-level VR headset works on its own, with no console or PC. Walmart's Black Friday bundle adds the GOLF+ game with the TPC Sawgrass course.",
+      "label": "Black Friday Deal",
+      "added": "2026-11-29",
+      "expires": "2026-12-02",
+      "event": "black-friday",
+      "source": "https://www.walmart.com/ip/Meta-Quest-3S-128GB-VR-Headset-Level-Double-Storage-2X-Graphical-Processing-Power-Virtual-Reality-Without-Wires-Access-40-Games-3-Month-Trial-Meta-Ho/17134772732",
+      "price": 297,
+      "price_checked": "2026-11-29",
+      "write_up": [
+        "Walmart has the Meta Quest 3S with 128GB of storage at $297 on Sunday, marked as a Black Friday Deal and listed in its Top 100 against an earlier price of $349.99. It is sold and shipped by Walmart. This bundle includes GOLF+ with the TPC Sawgrass course and 1,800 in-game credits, and the listing mentions a three-month trial of Meta Horizon+.",
+        "The Quest 3S is the cheaper of Meta's two current headsets, and the appeal is that it needs nothing else. There is no console, no gaming PC and no cables: you put it on, draw a play area and start. It is a strong main present for a teenager or a family, and it is good for fitness games, mini golf, rhythm games and watching video on a huge virtual screen.",
+        "Check a few things first. Confirm the listing says 3S and 128GB, as the 256GB version and the more expensive Quest 3 sit next to it. Games take up space, and 128GB fills faster than you would expect, though you can delete and re-download. The headset needs a Meta account and Wi-Fi to set up. Read Meta's age guidance before buying for a younger child. The Horizon+ trial is a subscription, so note when it would start charging. Walmart's page showed free holiday returns until January 31 when we looked.",
+        "If VR is not the right fit, the Fujifilm Instax Mini SE is a much cheaper gift for a teenager on our site. For films and console games, the 65-inch TCL QM6K at Best Buy is the screen to look at."
+      ],
+      "who_for": "Families and teenagers who want to try VR games and fitness without owning a console or gaming PC.",
+      "skip_if": "You get motion sick easily, or you are buying for a young child.",
+      "related": [
+        "fujifilm-instax-mini-se-walmart",
+        "tcl-65-qm6k-bestbuy",
+        "lg-48-b6-oled-2026"
+      ]
     }
   ]
 }

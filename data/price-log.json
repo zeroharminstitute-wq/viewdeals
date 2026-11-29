@@ -20,6 +20,34 @@
           "retailer": "walmart",
           "price": 89,
           "deal": "apple-airpods-4-walmart"
+        },
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 89,
+          "deal": "apple-airpods-4-walmart"
+        }
+      ]
+    },
+    "apple-macbook-air-13-m5-bestbuy": {
+      "title": "MacBook Air 13 M5",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "bestbuy",
+          "price": 999,
+          "deal": "apple-macbook-air-13-m5-bestbuy"
+        }
+      ]
+    },
+    "blackstone-28-griddle-walmart": {
+      "title": "Blackstone 28\" Griddle",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 150,
+          "deal": "blackstone-28-griddle-walmart"
         }
       ]
     },
@@ -43,6 +71,23 @@
           "retailer": "walmart",
           "price": 31.98,
           "deal": "crock-pot-7qt-manual"
+        },
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 31.98,
+          "deal": "crock-pot-7qt-manual"
+        }
+      ]
+    },
+    "crocs-classic-cozzzy-slippers-walmart": {
+      "title": "Crocs Adult Classic Cozzzy Slippers",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 25,
+          "deal": "crocs-classic-cozzzy-slippers-walmart"
         }
       ]
     },
@@ -51,6 +96,12 @@
       "points": [
         {
           "date": "2026-11-28",
+          "retailer": "walmart",
+          "price": 79,
+          "deal": "delonghi-stilosa-walmart"
+        },
+        {
+          "date": "2026-11-29",
           "retailer": "walmart",
           "price": 79,
           "deal": "delonghi-stilosa-walmart"
@@ -77,6 +128,34 @@
           "retailer": "walmart",
           "price": 269.95,
           "deal": "dyson-v9-motorbar-walmart"
+        },
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 269.95,
+          "deal": "dyson-v9-motorbar-walmart"
+        }
+      ]
+    },
+    "echo-show-5-bestbuy": {
+      "title": "Amazon Echo Show 5 (newest model)",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "bestbuy",
+          "price": 54.99,
+          "deal": "echo-show-5-bestbuy"
+        }
+      ]
+    },
+    "fujifilm-instax-mini-se-walmart": {
+      "title": "Instax Mini SE",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 45,
+          "deal": "fujifilm-instax-mini-se-walmart"
         }
       ]
     },
@@ -122,6 +201,12 @@
           "retailer": "walmart",
           "price": 33.49,
           "deal": "lego-classic-large-brick-box-10698"
+        },
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 33.49,
+          "deal": "lego-classic-large-brick-box-10698"
         }
       ]
     },
@@ -130,6 +215,12 @@
       "points": [
         {
           "date": "2026-11-28",
+          "retailer": "walmart",
+          "price": 39.98,
+          "deal": "lego-icons-bonsai-tree-10281"
+        },
+        {
+          "date": "2026-11-29",
           "retailer": "walmart",
           "price": 39.98,
           "deal": "lego-icons-bonsai-tree-10281"
@@ -144,6 +235,23 @@
           "retailer": "bestbuy",
           "price": 599.99,
           "deal": "lg-48-b6-oled-2026"
+        },
+        {
+          "date": "2026-11-29",
+          "retailer": "bestbuy",
+          "price": 599.99,
+          "deal": "lg-48-b6-oled-2026"
+        }
+      ]
+    },
+    "meta-quest-3s-walmart": {
+      "title": "Meta Quest 3S",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 297,
+          "deal": "meta-quest-3s-walmart"
         }
       ]
     },
@@ -158,6 +266,12 @@
         },
         {
           "date": "2026-11-28",
+          "retailer": "walmart",
+          "price": 59,
+          "deal": "nespresso-vertuo-pop-walmart"
+        },
+        {
+          "date": "2026-11-29",
           "retailer": "walmart",
           "price": 59,
           "deal": "nespresso-vertuo-pop-walmart"
@@ -181,6 +295,12 @@
         },
         {
           "date": "2026-11-28",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "ninja-slushi-fs300"
+        },
+        {
+          "date": "2026-11-29",
           "retailer": "walmart",
           "price": 199,
           "deal": "ninja-slushi-fs300"
@@ -224,6 +344,12 @@
           "retailer": "target",
           "price": 59.99,
           "deal": "oral-b-io3"
+        },
+        {
+          "date": "2026-11-29",
+          "retailer": "target",
+          "price": 59.99,
+          "deal": "oral-b-io3"
         }
       ]
     },
@@ -241,6 +367,17 @@
           "retailer": "walmart",
           "price": 23.99,
           "deal": "owala-freesip-24oz-walmart"
+        }
+      ]
+    },
+    "philips-sonicare-5100-walmart": {
+      "title": "Philips Sonicare ProtectiveClean 5100 Electric Toothbrush",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 49.96,
+          "deal": "philips-sonicare-5100-walmart"
         }
       ]
     },
@@ -295,6 +432,17 @@
         }
       ]
     },
+    "tcl-65-qm6k-bestbuy": {
+      "title": "TCL 65\" QM6K",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "retailer": "bestbuy",
+          "price": 499.99,
+          "deal": "tcl-65-qm6k-bestbuy"
+        }
+      ]
+    },
     "tcl-65-s4cf-fire-tv": {
       "title": "TCL 65\" S4 Fire TV",
       "points": [
@@ -323,6 +471,12 @@
         },
         {
           "date": "2026-11-28",
+          "retailer": "walmart",
+          "price": 99.97,
+          "deal": "toniebox-2-bluey-starter-set"
+        },
+        {
+          "date": "2026-11-29",
           "retailer": "walmart",
           "price": 99.97,
           "deal": "toniebox-2-bluey-starter-set"
