@@ -37,6 +37,23 @@
           "retailer": "bestbuy",
           "price": 999,
           "deal": "apple-macbook-air-13-m5-bestbuy"
+        },
+        {
+          "date": "2026-11-30",
+          "retailer": "bestbuy",
+          "price": 999,
+          "deal": "apple-macbook-air-13-m5-bestbuy"
+        }
+      ]
+    },
+    "bissell-powerforce-helix-walmart": {
+      "title": "Bissell PowerForce Helix",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "walmart",
+          "price": 59.76,
+          "deal": "bissell-powerforce-helix-walmart"
         }
       ]
     },
@@ -85,6 +102,12 @@
       "points": [
         {
           "date": "2026-11-29",
+          "retailer": "walmart",
+          "price": 25,
+          "deal": "crocs-classic-cozzzy-slippers-walmart"
+        },
+        {
+          "date": "2026-11-30",
           "retailer": "walmart",
           "price": 25,
           "deal": "crocs-classic-cozzzy-slippers-walmart"
@@ -145,6 +168,12 @@
           "retailer": "bestbuy",
           "price": 54.99,
           "deal": "echo-show-5-bestbuy"
+        },
+        {
+          "date": "2026-11-30",
+          "retailer": "bestbuy",
+          "price": 54.99,
+          "deal": "echo-show-5-bestbuy"
         }
       ]
     },
@@ -155,6 +184,12 @@
           "date": "2026-11-29",
           "retailer": "walmart",
           "price": 45,
+          "deal": "fujifilm-instax-mini-se-walmart"
+        },
+        {
+          "date": "2026-11-30",
+          "retailer": "walmart",
+          "price": 59,
           "deal": "fujifilm-instax-mini-se-walmart"
         }
       ]
@@ -187,6 +222,39 @@
         }
       ]
     },
+    "jbl-charge-6-bestbuy": {
+      "title": "JBL Charge 6 Portable Wireless Speaker (Black)",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "bestbuy",
+          "price": 139.95,
+          "deal": "jbl-charge-6-bestbuy"
+        }
+      ]
+    },
+    "kindle-scribe-colorsoft-bestbuy": {
+      "title": "Kindle Scribe Colorsoft",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "bestbuy",
+          "price": 479.99,
+          "deal": "kindle-scribe-colorsoft-bestbuy"
+        }
+      ]
+    },
+    "la-roche-posay-lipikar-ap-max-walmart": {
+      "title": "La Roche-Posay Lipikar AP+M Triple Repair Moisturizing Cream, 13.52 oz",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "walmart",
+          "price": 17.23,
+          "deal": "la-roche-posay-lipikar-ap-max-walmart"
+        }
+      ]
+    },
     "lego-classic-large-brick-box-10698": {
       "title": "LEGO Classic Large Creative Brick Box (10698)",
       "points": [
@@ -207,6 +275,17 @@
           "retailer": "walmart",
           "price": 33.49,
           "deal": "lego-classic-large-brick-box-10698"
+        }
+      ]
+    },
+    "lego-diagon-alley-76444-walmart": {
+      "title": "LEGO Diagon Alley",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "walmart",
+          "price": 79.96,
+          "deal": "lego-diagon-alley-76444-walmart"
         }
       ]
     },
@@ -241,6 +320,23 @@
           "retailer": "bestbuy",
           "price": 599.99,
           "deal": "lg-48-b6-oled-2026"
+        },
+        {
+          "date": "2026-11-30",
+          "retailer": "bestbuy",
+          "price": 599.99,
+          "deal": "lg-48-b6-oled-2026"
+        }
+      ]
+    },
+    "marshall-emberton-iii-bestbuy": {
+      "title": "Marshall Emberton III",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "bestbuy",
+          "price": 79.99,
+          "deal": "marshall-emberton-iii-bestbuy"
         }
       ]
     },
@@ -415,6 +511,17 @@
         }
       ]
     },
+    "shark-glossi-walmart": {
+      "title": "Shark Glossi",
+      "points": [
+        {
+          "date": "2026-11-30",
+          "retailer": "walmart",
+          "price": 108,
+          "deal": "shark-glossi-walmart"
+        }
+      ]
+    },
     "sony-wh-1000xm5": {
       "title": "Sony WH-1000XM5",
       "points": [
@@ -437,6 +544,12 @@
       "points": [
         {
           "date": "2026-11-29",
+          "retailer": "bestbuy",
+          "price": 499.99,
+          "deal": "tcl-65-qm6k-bestbuy"
+        },
+        {
+          "date": "2026-11-30",
           "retailer": "bestbuy",
           "price": 499.99,
           "deal": "tcl-65-qm6k-bestbuy"
