@@ -920,6 +920,66 @@
       "source": "https://www.bestbuy.com/product/amazon-echo-show-5-newest-model-smart-display-with-alexa--2x-the-bass-and-clearer-sound-charcoal/J39QV8CYLF",
       "price": 54.99,
       "price_checked": "2026-11-30"
+    },
+    {
+      "id": "kindle-scribe-colorsoft-bestbuy",
+      "title": "Kindle Scribe Colorsoft 64GB (2025)",
+      "short_name": "Kindle Scribe Colorsoft",
+      "hook": "Color E-Ink Notes",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/amazon-kindle-scribe-colorsoft-64gb-11-paper-like-color-display-with-front-light-thin-light-powerful-2025-graphite/J39TLS98LZ/sku/6648816",
+      "category": "tech",
+      "blurb": "The large Kindle with a colour screen and a pen, for reading, highlighting and handwritten notes on one device. Best Buy's Cyber Deal matches the price NBC Selected lists as the lowest it has tracked.",
+      "label": "Cyber Deal",
+      "added": "2026-11-30",
+      "expires": "2026-11-30",
+      "event": "cyber-monday",
+      "source": "https://www.nbcnews.com/select/shopping/cyber-monday-deals-lowest-price-ever-2026-rcna611893",
+      "price": 479.99,
+      "price_checked": "2026-11-30",
+      "write_up": [
+        "Best Buy has the 64GB Kindle Scribe Colorsoft at $479.99 on Cyber Monday, labelled a Cyber Deal against a comparable value of $679.99 and sold by Best Buy. NBC Selected's list of Cyber Monday record lows, dated this morning, gives the same $479.99 as the lowest price it has tracked for this model.",
+        "The Scribe Colorsoft is an 11-inch e-ink tablet with a colour screen and a stylus in the box. You can read Kindle books and highlight in colour, write notes in the margins, and fill notebooks by hand. It is easier on the eyes than a regular tablet and the battery lasts far longer, but it is slower and does far less. It suits students, people who annotate a lot of PDFs and documents, and readers who also keep a handwritten journal.",
+        "Before buying, check the storage and the variant. Best Buy also sells a 32GB version for less, which is plenty for books and notes; the 64GB one matters only if you store lots of large PDFs or comics. Make sure the listing says Colorsoft, as the black-and-white Scribe is a different, cheaper device. Colour on e-ink is muted compared with a phone or iPad, so if you want bright colour for art, look at a tablet instead. Read the return window on Best Buy's page before you order.",
+        "If you mainly want to read rather than write, a smaller Kindle costs far less. For a laptop that does everything, the MacBook Air M5 at Best Buy is on our site, though its Cyber Monday price may end tonight."
+      ],
+      "who_for": "Students and heavy readers who mark up books and documents and want notes and books in one place.",
+      "skip_if": "You just read novels, or you want a bright colour tablet for drawing, video and apps.",
+      "related": [
+        "marshall-emberton-iii-bestbuy",
+        "apple-macbook-air-13-m5-bestbuy",
+        "jbl-charge-6-bestbuy"
+      ]
+    },
+    {
+      "id": "lego-diagon-alley-76444-walmart",
+      "title": "LEGO Harry Potter Diagon Alley Wizarding Shops 76444",
+      "short_name": "LEGO Diagon Alley",
+      "hook": "Harry Potter Shelf Build",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Harry-Potter-Diagon-Alley-Wizarding-Shops-Building-Set-Adults-Collectible-Kit-Harry-Potter-Fans-12-Microfigures-Gift-Idea-Men-Women-Fans-76444/6778851791",
+      "category": "toys",
+      "blurb": "A display model of the wizarding shopping street, aimed at adult Harry Potter fans and built in small scale with microfigures. Walmart has it on Rollback, sold and shipped by Walmart.",
+      "label": "Gift idea",
+      "added": "2026-11-30",
+      "expires": "2026-11-30",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/LEGO-Harry-Potter-Diagon-Alley-Wizarding-Shops-Building-Set-Adults-Collectible-Kit-Harry-Potter-Fans-12-Microfigures-Gift-Idea-Men-Women-Fans-76444/6778851791",
+      "price": 79.96,
+      "price_checked": "2026-11-30",
+      "write_up": [
+        "Walmart has LEGO set 76444, Diagon Alley Wizarding Shops, at $79.96 on Cyber Monday, down from a listed $99.99 and sold and shipped by Walmart. The listing describes it as a 2,750-piece set for adults, with 12 microfigures. Walmart's Cyber Monday sale advertises toys at up to 30 percent off, and this is one of the bigger LEGO names in it.",
+        "This is not the huge, very expensive Diagon Alley set that LEGO made years ago. It is a newer model in a smaller scale: a row of shop fronts from the films, built with tiny microfigures instead of full-size minifigures, so the whole street fits on a shelf. That makes it a good gift for an adult or older teen who loves the books and films and enjoys a long, calm build over the holidays.",
+        "Check the set number, 76444, so you are not comparing it with a different Harry Potter set. It is meant for adults, and the small parts and long instructions make it a poor fit for young children; LEGO's own age rating is on the box. Make sure it is sold and shipped by Walmart rather than a marketplace seller, as resellers often list popular sets at higher prices. Look at the returns line on the page, and keep the box sealed if it might be returned.",
+        "For a younger child, a simpler set is a better choice. If the person you are buying for would rather take pictures than build, the Fujifilm Instax Mini SE pack at Walmart is on our site, and the Marshall Emberton III speaker is a good grown-up gift at Best Buy."
+      ],
+      "who_for": "Adult and older-teen Harry Potter fans who want a long, satisfying build that ends up on a shelf.",
+      "skip_if": "You are buying for a young child, or the person wants a set with full-size minifigures to play with.",
+      "related": [
+        "fujifilm-instax-mini-se-walmart",
+        "marshall-emberton-iii-bestbuy",
+        "shark-glossi-walmart"
+      ]
     }
   ]
 }

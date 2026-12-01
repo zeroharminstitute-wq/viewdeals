@@ -1,12 +1,12 @@
 {
   "": {
-    "hash": "b66ad20ed150dad8",
+    "hash": "33b9496ea0312d1f",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "404.html": {
-    "hash": "eeba698c40381023",
-    "updated": "2026-11-30",
+    "hash": "98aaa651eede1432",
+    "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "about/": {
@@ -15,12 +15,12 @@
     "first_seen": "2026-11-25"
   },
   "authors/viewdeals-desk/": {
-    "hash": "50143ed1be46815c",
+    "hash": "0566558eef6889ec",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "c/beauty/": {
-    "hash": "4fd4dae5f455ff66",
+    "hash": "d4b53745682220e3",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
@@ -30,12 +30,12 @@
     "first_seen": "2026-11-25"
   },
   "c/fashion/": {
-    "hash": "fddc8b5abec17e52",
+    "hash": "3d0ffa941fa2424c",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "c/home/": {
-    "hash": "e8e6084892a0a29c",
+    "hash": "35fd49b956f03a95",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
@@ -50,152 +50,177 @@
     "first_seen": "2026-11-25"
   },
   "c/tech/": {
-    "hash": "806b618b0fa1bb5e",
+    "hash": "391d7d415b63ba6d",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "c/toys/": {
-    "hash": "e8e453a0272958b1",
+    "hash": "1930d0c5484afbee",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
+  "deals/apple-airpods-pro-3-walmart/": {
+    "hash": "4d933eaf90b24272",
+    "updated": "2026-12-01",
+    "first_seen": "2026-12-01"
+  },
   "deals/apple-airpods-pro-3/": {
-    "hash": "f7251fbc80b78199",
+    "hash": "08c56c157b387d4f",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "deals/apple-macbook-air-13-m5-bestbuy/": {
-    "hash": "0fe7e95b2daae80f",
+    "hash": "f9b83b9c7c989475",
     "updated": "2026-12-01",
     "first_seen": "2026-11-29"
   },
+  "deals/apple-watch-series-11-42mm-walmart/": {
+    "hash": "2a922893c6884f8c",
+    "updated": "2026-12-01",
+    "first_seen": "2026-12-01"
+  },
+  "deals/bissell-little-green-mini-bestbuy/": {
+    "hash": "fbbc6bee4d4f587b",
+    "updated": "2026-12-01",
+    "first_seen": "2026-12-01"
+  },
   "deals/bissell-powerforce-helix-walmart/": {
-    "hash": "34e5e20d992b3b02",
-    "updated": "2026-11-30",
+    "hash": "3fdb7c1d6761e692",
+    "updated": "2026-12-01",
     "first_seen": "2026-11-30"
   },
   "deals/blackstone-28-griddle-walmart/": {
-    "hash": "e033c41a27387d13",
+    "hash": "cfef1aff21197232",
     "updated": "2026-12-01",
     "first_seen": "2026-11-29"
   },
   "deals/blink-mini-2k-plus/": {
-    "hash": "80d18314c541eda2",
+    "hash": "e74132e4238e9e35",
     "updated": "2026-12-01",
     "first_seen": "2026-11-28"
   },
   "deals/delonghi-stilosa-walmart/": {
-    "hash": "f0a0ef535c68cec3",
+    "hash": "34e0d3cbded9999c",
     "updated": "2026-12-01",
     "first_seen": "2026-11-28"
   },
   "deals/dyson-v9-motorbar-walmart/": {
-    "hash": "1c21ef2d11b5f39b",
+    "hash": "3d2b72e6b637fea3",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "deals/fujifilm-instax-mini-se-walmart/": {
-    "hash": "7bb447b4caaadeca",
+    "hash": "45cd46373baa898d",
     "updated": "2026-12-01",
     "first_seen": "2026-11-29"
   },
   "deals/garmin-forerunner-265/": {
-    "hash": "aa730b39484a34e1",
+    "hash": "3ae238730be9269a",
     "updated": "2026-12-01",
     "first_seen": "2026-11-27"
   },
   "deals/kindle-scribe-colorsoft-bestbuy/": {
-    "hash": "f3b46827bea0f698",
+    "hash": "232c22998ff8eac9",
     "updated": "2026-12-01",
     "first_seen": "2026-11-30"
   },
   "deals/lego-diagon-alley-76444-walmart/": {
-    "hash": "3d630732054b860f",
+    "hash": "b350e5a65cba06e9",
     "updated": "2026-12-01",
     "first_seen": "2026-11-30"
   },
   "deals/lego-icons-bonsai-tree-10281/": {
-    "hash": "ee1631f149002ee2",
+    "hash": "f952aaefc41d1e43",
     "updated": "2026-12-01",
     "first_seen": "2026-11-28"
   },
+  "deals/lego-millennium-falcon-75375-walmart/": {
+    "hash": "885dadab636614d4",
+    "updated": "2026-12-01",
+    "first_seen": "2026-12-01"
+  },
   "deals/lego-polaroid-onestep-sx-70/": {
-    "hash": "c62b7a0d0310294d",
+    "hash": "d07c1dbf6b767264",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "deals/lg-48-b6-oled-2026/": {
-    "hash": "24136f4e96f75cf8",
+    "hash": "74d4c60f1d4f1589",
     "updated": "2026-12-01",
     "first_seen": "2026-11-28"
   },
   "deals/marshall-emberton-iii-bestbuy/": {
-    "hash": "5b718e89efc4b0ad",
+    "hash": "3d5d7a2b37d77cbc",
     "updated": "2026-12-01",
     "first_seen": "2026-11-30"
   },
   "deals/meta-quest-3s-walmart/": {
-    "hash": "e124c8d0d7aa2385",
+    "hash": "c4a7d29eab94455c",
     "updated": "2026-12-01",
     "first_seen": "2026-11-29"
   },
   "deals/nespresso-vertuo-pop-walmart/": {
-    "hash": "ad0930fde7122189",
+    "hash": "7bcc62d494959da4",
     "updated": "2026-12-01",
     "first_seen": "2026-11-27"
   },
   "deals/nintendo-switch-2-mario-kart-world-bundle/": {
-    "hash": "49d5b3f1ab66a010",
+    "hash": "a6b320ba5334508d",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
+  "deals/oura-ring-5-bestbuy-dec/": {
+    "hash": "6db65b97fe29b3e6",
+    "updated": "2026-12-01",
+    "first_seen": "2026-12-01"
+  },
   "deals/oura-ring-5/": {
-    "hash": "5b0842bb4bae6559",
+    "hash": "b24e1e62bdb8cb0e",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "deals/ring-battery-doorbell-2k/": {
-    "hash": "53c6c68d8a18fde5",
+    "hash": "89862900153bdf7b",
     "updated": "2026-12-01",
     "first_seen": "2026-11-27"
   },
   "deals/roborock-q7-m5-plus/": {
-    "hash": "3e1d500d499885ea",
+    "hash": "8ef37cb0c65ad06d",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "deals/shark-depuffi/": {
-    "hash": "0a9bdad1cb25fd73",
+    "hash": "eb08baee270303af",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "deals/shark-flexstyle-hd430/": {
-    "hash": "5593d828a74f3045",
+    "hash": "e053f6152c4e21ee",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "deals/shark-glossi-walmart/": {
-    "hash": "33c4949db2f2c4ef",
-    "updated": "2026-11-30",
+    "hash": "4d1e72b12f072d22",
+    "updated": "2026-12-01",
     "first_seen": "2026-11-30"
   },
   "deals/sony-wh-1000xm5/": {
-    "hash": "a9face37717ffef0",
+    "hash": "734399038c63d184",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "deals/tcl-65-qm6k-bestbuy/": {
-    "hash": "be2b9c37d86fdc20",
+    "hash": "4ea9d3d482c9ea70",
     "updated": "2026-12-01",
     "first_seen": "2026-11-29"
   },
   "deals/tcl-65-s4cf-fire-tv/": {
-    "hash": "c4897a79ba6f675b",
-    "updated": "2026-11-30",
+    "hash": "0fc6065a5740def2",
+    "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "deals/toniebox-2-bluey-starter-set/": {
-    "hash": "946c133448b35ff0",
+    "hash": "ccc5fe5929b6a287",
     "updated": "2026-12-01",
     "first_seen": "2026-11-27"
   },
@@ -210,17 +235,17 @@
     "first_seen": "2026-11-25"
   },
   "events/black-friday/": {
-    "hash": "a41650538b8618c4",
+    "hash": "a1bbc8da6a90d9ce",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "events/cyber-monday/": {
-    "hash": "41193709f4ef6af0",
+    "hash": "128d3f0f1fbb1ba2",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
   "events/holiday-gifts/": {
-    "hash": "10031211be500cfe",
+    "hash": "3b359c383c871f7e",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   },
@@ -240,27 +265,27 @@
     "first_seen": "2026-11-26"
   },
   "guides/best-time-to-buy-a-laptop/": {
-    "hash": "11af654012e9ef30",
-    "updated": "2026-11-30",
+    "hash": "2b339aad3754c1ff",
+    "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "guides/best-time-to-buy-a-mattress/": {
-    "hash": "37bed81214cdfc95",
+    "hash": "c643ef6babc5d7d7",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "guides/best-time-to-buy-a-tv/": {
-    "hash": "68b47fe86d617f9a",
-    "updated": "2026-11-30",
+    "hash": "c7c088875b803b6e",
+    "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "guides/best-time-to-buy-appliances/": {
-    "hash": "58a29356033f4f7d",
+    "hash": "a806eed1f0e34bbb",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
   "guides/best-time-to-buy-clothes/": {
-    "hash": "023313fcf2c24661",
+    "hash": "210d4138539de3f0",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
@@ -270,7 +295,7 @@
     "first_seen": "2026-11-26"
   },
   "guides/best-time-to-buy-toys/": {
-    "hash": "abccd4d51629fd33",
+    "hash": "5067d077afe81002",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
@@ -280,7 +305,7 @@
     "first_seen": "2026-11-25"
   },
   "guides/sephora-and-ulta-sale-calendar/": {
-    "hash": "cbf31e35c4cd4610",
+    "hash": "20d450936edfc544",
     "updated": "2026-12-01",
     "first_seen": "2026-11-26"
   },
@@ -295,7 +320,7 @@
     "first_seen": "2026-11-25"
   },
   "styleguide/": {
-    "hash": "11545994a947c04f",
+    "hash": "07729240cd1e15a6",
     "updated": "2026-12-01",
     "first_seen": "2026-11-25"
   }

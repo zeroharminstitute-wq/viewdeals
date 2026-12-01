@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "deals": [
     {
       "id": "blink-mini-2k-plus",
@@ -56,20 +56,20 @@
       "expires": "2026-12-02",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Fujifilm-instax-Mini-SE-Instant-Camera-with-Bonus-10-pack-Mini-Film-Lavender/5176897198",
-      "price": 59,
-      "price_checked": "2026-11-30",
+      "price": 45,
+      "price_checked": "2026-12-01",
       "write_up": [
-        "Walmart has the Fujifilm Instax Mini SE value pack at $59 on Cyber Monday, marked as a Rollback against an earlier price of $78.44 for the lavender colour. That is more than the $45 it cost over Black Friday weekend, but still a discount. The pack includes the camera and a 10-pack of Instax Mini film, and it is sold and shipped by Walmart.",
+        "Walmart has the Fujifilm Instax Mini SE value pack in lavender back down to $45 the day after Cyber Monday, against a listed earlier price of $78.44. That matches what it cost over Black Friday weekend and is less than the $59 it sold for on Cyber Monday itself. The pack includes the camera and a 10-pack of Instax Mini film, and it is sold and shipped by Walmart.",
         "It is about the easiest camera there is to give. You point, press, and a credit-card-sized print comes out and develops in your hand. That makes it a good present for teenagers, for parties and weddings, and for anyone who likes photos on a fridge or a pinboard rather than on a phone. Because film is in the box, the person who opens it can start shooting straight away.",
         "Check three things. First, the colour: Walmart sells this pack in lavender, light blue, gray and pink, and each has its own listing, so make sure the price on the one you pick matches. Second, the running cost. Ten shots go quickly, and every pack of film after that is a separate purchase, so think about adding a twin pack. Third, expectations: instant prints are small and soft, and are meant to be charming rather than sharp. Walmart's page showed free holiday returns until January 31 when we looked.",
-        "For a gift that keeps hands busy instead, the LEGO Diagon Alley Wizarding Shops set is in Walmart's sale too. For music on the move, the Marshall Emberton III speaker is at Best Buy."
+        "For a gift that keeps hands busy instead, the LEGO Star Wars Millennium Falcon display model is in Walmart's sale too. For music on the move, the Marshall Emberton III speaker is at Best Buy."
       ],
       "who_for": "Teenagers, party hosts and anyone who would enjoy handing out real printed photos on the spot.",
       "skip_if": "You want sharp, large photos, or you don't want to keep buying film.",
       "related": [
-        "lego-diagon-alley-76444-walmart",
+        "lego-millennium-falcon-75375-walmart",
         "marshall-emberton-iii-bestbuy",
-        "blink-mini-2k-plus"
+        "apple-watch-series-11-42mm-walmart"
       ]
     },
     {
@@ -85,7 +85,7 @@
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021",
       "price": 25,
-      "price_checked": "2026-11-30"
+      "price_checked": "2026-12-01"
     },
     {
       "id": "marshall-emberton-iii-bestbuy",
@@ -95,17 +95,17 @@
       "retailer": "bestbuy",
       "url": "https://www.bestbuy.com/product/marshall-emberton-iii-portable-bluetooth-speaker-with-rugged-waterproof-dust-proof-wireless-design-brown/CFCR4H5JV6/sku/6685681",
       "category": "tech",
-      "blurb": "Marshall's small travel speaker pairs a retro look with a rubber-armoured, water-resistant body. Best Buy's Cyber Deal on the brown colour beats the price NBC Selected called a record low this morning.",
-      "label": "Cyber Deal",
+      "blurb": "Marshall's small travel speaker pairs a retro look with a rubber-armoured, water-resistant body. Best Buy has carried the brown colour's Cyber Deal into its Cyber Week sale, still below the price NBC Selected called a record low on Cyber Monday.",
+      "label": "Ends Dec 6",
       "featured": true,
       "added": "2026-11-30",
-      "expires": "2026-12-03",
+      "expires": "2026-12-06",
       "event": "cyber-monday",
       "source": "https://www.nbcnews.com/select/shopping/cyber-monday-deals-lowest-price-ever-2026-rcna611893",
-      "price": 79.99,
-      "price_checked": "2026-11-30",
+      "price": 89.99,
+      "price_checked": "2026-12-01",
       "write_up": [
-        "Best Buy has the brown Marshall Emberton III at $79.99 on Cyber Monday, tagged as a Cyber Deal against a comparable value of $179.99, and sold by Best Buy. NBC Selected's Cyber Monday list of record lows, published early this morning, gave $119.99 as the lowest price it had tracked for this speaker, so Best Buy's price on this colour is well under that.",
+        "Best Buy has the brown Marshall Emberton III at $89.99 in its Cyber Week sale, which runs through December 6, against a comparable value of $179.99, and it is sold by Best Buy. That is $10 more than on Cyber Monday itself, but NBC Selected's Cyber Monday list of record lows gave $119.99 as the lowest price it had tracked for this speaker, so this colour is still well under that.",
         "The Emberton III is a speaker you can throw in a bag. It is about the size of a hardback book, has a rubberised shell that copes with knocks, and is rated to survive rain and dust. It looks like a tiny Marshall guitar amp, which is a big part of why people buy it as a gift. It suits a kitchen counter, a desk, a hotel room or a picnic, for someone who wants decent sound without fuss.",
         "Check the colour before you pay. The Cyber Deal price is on the brown version; other colours may be listed at a different price, so look at the total in the cart. Make sure the listing says Emberton III, as older Emberton II stock and the larger Middleton sit nearby. Best Buy is the seller here, so its normal returns apply; read the return window on the page, since holiday terms change through December.",
         "If you want a speaker that goes louder and longer between charges, the JBL Charge 6 is also on sale at Best Buy and is on our site. For a gift that is about pictures instead of sound, the Fujifilm Instax Mini SE pack at Walmart is still discounted."
@@ -114,7 +114,7 @@
       "skip_if": "You need a speaker loud enough for a big backyard party, or you only care about the lowest price per watt.",
       "related": [
         "jbl-charge-6-bestbuy",
-        "kindle-scribe-colorsoft-bestbuy",
+        "apple-airpods-pro-3-walmart",
         "fujifilm-instax-mini-se-walmart"
       ]
     },
@@ -125,43 +125,13 @@
       "url": "https://www.bestbuy.com/product/jbl-charge-6-portable-wireless-speaker-2025-black/J7LXFW3J5H/sku/6611485",
       "category": "tech",
       "blurb": "JBL's mid-size waterproof speaker is built for outdoor use and long listening sessions on one charge. Best Buy has the black model marked down for Cyber Monday, sold by Best Buy.",
-      "label": "Gift idea",
+      "label": "Ends Dec 6",
       "added": "2026-11-30",
-      "expires": "2026-12-03",
+      "expires": "2026-12-06",
       "event": "cyber-monday",
       "source": "https://www.nbcnews.com/select/shopping/cyber-monday-deals-lowest-price-ever-2026-rcna611893",
       "price": 139.95,
-      "price_checked": "2026-11-30"
-    },
-    {
-      "id": "kindle-scribe-colorsoft-bestbuy",
-      "title": "Kindle Scribe Colorsoft 64GB (2025)",
-      "short_name": "Kindle Scribe Colorsoft",
-      "hook": "Color E-Ink Notes",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/amazon-kindle-scribe-colorsoft-64gb-11-paper-like-color-display-with-front-light-thin-light-powerful-2025-graphite/J39TLS98LZ/sku/6648816",
-      "category": "tech",
-      "blurb": "The large Kindle with a colour screen and a pen, for reading, highlighting and handwritten notes on one device. Best Buy's Cyber Deal matches the price NBC Selected lists as the lowest it has tracked.",
-      "label": "Cyber Deal",
-      "added": "2026-11-30",
-      "expires": "2026-12-03",
-      "event": "cyber-monday",
-      "source": "https://www.nbcnews.com/select/shopping/cyber-monday-deals-lowest-price-ever-2026-rcna611893",
-      "price": 479.99,
-      "price_checked": "2026-11-30",
-      "write_up": [
-        "Best Buy has the 64GB Kindle Scribe Colorsoft at $479.99 on Cyber Monday, labelled a Cyber Deal against a comparable value of $679.99 and sold by Best Buy. NBC Selected's list of Cyber Monday record lows, dated this morning, gives the same $479.99 as the lowest price it has tracked for this model.",
-        "The Scribe Colorsoft is an 11-inch e-ink tablet with a colour screen and a stylus in the box. You can read Kindle books and highlight in colour, write notes in the margins, and fill notebooks by hand. It is easier on the eyes than a regular tablet and the battery lasts far longer, but it is slower and does far less. It suits students, people who annotate a lot of PDFs and documents, and readers who also keep a handwritten journal.",
-        "Before buying, check the storage and the variant. Best Buy also sells a 32GB version for less, which is plenty for books and notes; the 64GB one matters only if you store lots of large PDFs or comics. Make sure the listing says Colorsoft, as the black-and-white Scribe is a different, cheaper device. Colour on e-ink is muted compared with a phone or iPad, so if you want bright colour for art, look at a tablet instead. Read the return window on Best Buy's page before you order.",
-        "If you mainly want to read rather than write, a smaller Kindle costs far less. For a laptop that does everything, the MacBook Air M5 at Best Buy is on our site, though its Cyber Monday price may end tonight."
-      ],
-      "who_for": "Students and heavy readers who mark up books and documents and want notes and books in one place.",
-      "skip_if": "You just read novels, or you want a bright colour tablet for drawing, video and apps.",
-      "related": [
-        "marshall-emberton-iii-bestbuy",
-        "apple-macbook-air-13-m5-bestbuy",
-        "jbl-charge-6-bestbuy"
-      ]
+      "price_checked": "2026-12-01"
     },
     {
       "id": "shark-glossi-walmart",
@@ -173,13 +143,12 @@
       "category": "beauty",
       "blurb": "A heated round brush that dries and smooths in one pass, from the maker of the FlexStyle. Walmart's Cyber Monday price on the gold model is sold and shipped by Walmart itself.",
       "label": "Gift idea",
-      "featured": true,
       "added": "2026-11-30",
       "expires": "2026-12-03",
       "event": "cyber-monday",
       "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
       "price": 108,
-      "price_checked": "2026-11-30",
+      "price_checked": "2026-12-01",
       "write_up": [
         "Walmart has the Shark Glossi in gold (model HT302GD) at $108 on Cyber Monday, against a listed earlier price of $179.99. It is sold and shipped by Walmart, and the page showed free 90-day returns when we looked. NBC Selected picked it as the best beauty deal in its Walmart Cyber Monday round-up this morning.",
         "The Glossi is a hot-air brush: a round, bristled barrel that blows heated air, so you can dry and shape hair at the same time instead of juggling a dryer and a brush. Shark says it works on wet and dry hair, with separate controls for heat and airflow. It is for people who want a smoother, bouncier blowout at home without learning to use a full multi-styler.",
@@ -191,7 +160,7 @@
       "related": [
         "la-roche-posay-lipikar-ap-max-walmart",
         "bissell-powerforce-helix-walmart",
-        "lego-diagon-alley-76444-walmart"
+        "apple-watch-series-11-42mm-walmart"
       ]
     },
     {
@@ -219,57 +188,208 @@
       "category": "home",
       "blurb": "A light, corded upright from Bissell that handles carpets, rugs and pet hair without bags to buy. Walmart's Rollback brings it down to an easy price for a first apartment or a second floor.",
       "label": "Rollback",
-      "featured": true,
       "added": "2026-11-30",
       "expires": "2026-12-03",
       "event": "cyber-monday",
       "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
       "price": 59.76,
-      "price_checked": "2026-11-30",
+      "price_checked": "2026-12-01",
       "write_up": [
         "Walmart has the Bissell PowerForce Helix (model 3313) at $59.76 on Cyber Monday, a Rollback from a listed $109.99, and it is sold and shipped by Walmart. NBC Selected included it in its Walmart Cyber Monday round-up this morning, and it is one of the most-reviewed vacuums on Walmart's site.",
         "This is a plain, dependable upright. It plugs into the wall, so there is no battery to wear out, it empties into a clear bin rather than a bag, and it is light enough to carry upstairs. It comes with a crevice tool and a pet-hair tool. That makes it a sensible buy for a first apartment, a dorm-to-rental move, a second floor that needs its own vacuum, or a home with a shedding dog on carpet.",
         "Know what you are getting. It is corded and fairly loud, and it does not have the suction, filtration or attachments of a premium model. Check that the listing says 3313: Bissell sells several PowerForce and CleanView models with similar names at different prices. Look at the returns line on Walmart's page before you order, and keep the box until you have run it on your floors.",
-        "If you would rather not push a vacuum at all, a robot vacuum costs more but runs itself. For a gift in the same sale, the Shark Glossi is on our site, and the LEGO Diagon Alley set is a good shared family project."
+        "If you would rather not push a vacuum at all, a robot vacuum costs more but runs itself. For stains on carpets and sofas, the Bissell Little Green Mini spot cleaner is on sale at Best Buy. For a gift in the same sale, the Shark Glossi is on our site."
       ],
       "who_for": "Renters, students and pet owners who want a cheap, simple vacuum for carpets and rugs.",
       "skip_if": "You want cordless convenience, a quiet machine or HEPA-level filtration for allergies.",
       "related": [
-        "shark-glossi-walmart",
-        "lego-diagon-alley-76444-walmart",
-        "blink-mini-2k-plus"
+        "bissell-little-green-mini-bestbuy",
+        "instant-pot-rio-6qt-walmart",
+        "shark-glossi-walmart"
       ]
     },
     {
-      "id": "lego-diagon-alley-76444-walmart",
-      "title": "LEGO Harry Potter Diagon Alley Wizarding Shops 76444",
-      "short_name": "LEGO Diagon Alley",
-      "hook": "Harry Potter Shelf Build",
+      "id": "oura-ring-5-bestbuy-dec",
+      "product": "oura-ring-5",
+      "title": "Oura Ring 5 Smart Ring (Silver)",
+      "short_name": "Oura Ring 5",
+      "hook": "Sleep Tracker, No Watch",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/oura-ring-5-smart-ring-fitness-tracker-size-before-you-buy-with-or5-sizing-kit-size-8-silver-2026/CT296X7JX7",
+      "category": "tech",
+      "blurb": "Oura's newest ring tracks sleep, activity and heart data without a screen on your wrist. Best Buy has it marked down in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "featured": true,
+      "added": "2026-12-01",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/oura-ring-5-smart-ring-fitness-tracker-size-before-you-buy-with-or5-sizing-kit-size-8-silver-2026/CT296X7JX7",
+      "price": 299,
+      "price_checked": "2026-12-01",
+      "write_up": [
+        "Best Buy has the silver Oura Ring 5 at $299 in its Cyber Week sale, $100 under its comparable value of $399, sold by Best Buy, with the sale running through December 6. NBC Selected's list of deals still live after Cyber Monday, updated this morning, shows the same $299 at Target and Ulta and calls it the lowest price it has tracked for this ring, so Best Buy is matching the best price around rather than beating it.",
+        "The Oura Ring 5 is for people who want sleep and recovery data but don't want to wear a watch, especially to bed. Best Buy's listing says it is 40% smaller than the previous generation, made of titanium, and lasts six to nine days on a charge. It tracks sleep, activity, stress and heart metrics and shows them in the Oura app. Skip it if you want notifications, a screen or GPS on your wrist; a smartwatch does more.",
+        "Check two things before you pay. First, sizing: Oura says Ring 5 sizes differ from normal jewellery sizes and from older Oura rings, and Best Buy's listing tells you to use the Ring 5 sizing kit before buying. Order the kit first if you are unsure, because each listing is a single size and finish, and other finishes may cost more. Second, the running cost: the first month of membership is included for new members, then it is $5.99 a month or $69.99 a year, according to the listing. Best Buy is the seller, so its normal return policy applies.",
+        "If you'd rather have a screen, the Apple Watch Series 11 is discounted at Walmart and is on our site. For a cheaper wellness gift around the house, the Bissell Little Green Mini spot cleaner is at Best Buy this week too."
+      ],
+      "who_for": "Someone who wants sleep and recovery tracking in a small ring rather than a watch.",
+      "skip_if": "You want a screen, notifications and GPS, or you don't want another monthly subscription.",
+      "related": [
+        "apple-watch-series-11-42mm-walmart",
+        "apple-airpods-pro-3-walmart",
+        "bissell-little-green-mini-bestbuy"
+      ]
+    },
+    {
+      "id": "apple-watch-series-11-42mm-walmart",
+      "title": "Apple Watch Series 11 GPS 42mm (Space Gray Aluminum, Black Sport Band M/L)",
+      "short_name": "Apple Watch Series 11",
+      "hook": "42mm GPS Markdown",
       "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/LEGO-Harry-Potter-Diagon-Alley-Wizarding-Shops-Building-Set-Adults-Collectible-Kit-Harry-Potter-Fans-12-Microfigures-Gift-Idea-Men-Women-Fans-76444/6778851791",
-      "category": "toys",
-      "blurb": "A display model of the wizarding shopping street, aimed at adult Harry Potter fans and built in small scale with microfigures. Walmart has it on Rollback, sold and shipped by Walmart.",
+      "url": "https://www.walmart.com/ip/Apple-Watch-Series-11-GPS-42mm-Space-Gray-Aluminum-Case-with-Black-Sport-Band-M-L/17814852199",
+      "category": "tech",
+      "blurb": "Last year's Apple Watch in the smaller 42mm size, with sleep score and hypertension notifications. Walmart has this Space Gray GPS model well below its listed earlier price, sold and shipped by Walmart.",
       "label": "Gift idea",
       "featured": true,
-      "added": "2026-11-30",
-      "expires": "2026-12-03",
+      "added": "2026-12-01",
+      "expires": "2026-12-04",
       "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/LEGO-Harry-Potter-Diagon-Alley-Wizarding-Shops-Building-Set-Adults-Collectible-Kit-Harry-Potter-Fans-12-Microfigures-Gift-Idea-Men-Women-Fans-76444/6778851791",
-      "price": 79.96,
-      "price_checked": "2026-11-30",
+      "source": "https://www.walmart.com/ip/Apple-Watch-Series-11-GPS-42mm-Space-Gray-Aluminum-Case-with-Black-Sport-Band-M-L/17814852199",
+      "price": 279.3,
+      "price_checked": "2026-12-01",
       "write_up": [
-        "Walmart has LEGO set 76444, Diagon Alley Wizarding Shops, at $79.96 on Cyber Monday, down from a listed $99.99 and sold and shipped by Walmart. The listing describes it as a 2,750-piece set for adults, with 12 microfigures. Walmart's Cyber Monday sale advertises toys at up to 30 percent off, and this is one of the bigger LEGO names in it.",
-        "This is not the huge, very expensive Diagon Alley set that LEGO made years ago. It is a newer model in a smaller scale: a row of shop fronts from the films, built with tiny microfigures instead of full-size minifigures, so the whole street fits on a shelf. That makes it a good gift for an adult or older teen who loves the books and films and enjoys a long, calm build over the holidays.",
-        "Check the set number, 76444, so you are not comparing it with a different Harry Potter set. It is meant for adults, and the small parts and long instructions make it a poor fit for young children; LEGO's own age rating is on the box. Make sure it is sold and shipped by Walmart rather than a marketplace seller, as resellers often list popular sets at higher prices. Look at the returns line on the page, and keep the box sealed if it might be returned.",
-        "For a younger child, a simpler set is a better choice. If the person you are buying for would rather take pictures than build, the Fujifilm Instax Mini SE pack at Walmart is on our site, and the Marshall Emberton III speaker is a good grown-up gift at Best Buy."
+        "Walmart has the Apple Watch Series 11 in the 42mm GPS size, Space Gray aluminium with a black Sport Band in M/L, at $279.30 the day after Cyber Monday, against a listed earlier price of $419. It is sold and shipped by Walmart. Apple has since released the Series 12, which is why the Series 11 is being cleared at this price; for most people the older model still does everything that matters.",
+        "Walmart's listing lists the main features: hypertension notifications, a sleep score, workout tracking with Workout Buddy when paired with a nearby iPhone that supports Apple Intelligence, and up to 24 hours of battery life. It suits an iPhone owner who wants their first Apple Watch, or someone replacing a model several years old. It does not work with Android phones, and if your current watch is a Series 10, the upgrade is small. If you want the newest model, look at the Series 12 instead and expect to pay more.",
+        "Check the exact listing before you order. This price is on one combination: 42mm, GPS only, Space Gray, black band in M/L. The M/L band fits roughly medium to large wrists; other sizes, colours and the cellular models have their own listings and prices, some much higher. Make sure the seller line says Walmart.com rather than a marketplace seller, and look at the return window on the page, since Walmart's holiday return terms change through December.",
+        "If you'd rather track sleep without a screen, the Oura Ring 5 is on sale at Best Buy and on our site. For a second Apple gift, AirPods Pro 3 are also marked down at Walmart."
       ],
-      "who_for": "Adult and older-teen Harry Potter fans who want a long, satisfying build that ends up on a shelf.",
-      "skip_if": "You are buying for a young child, or the person wants a set with full-size minifigures to play with.",
+      "who_for": "An iPhone owner who wants a first Apple Watch, or to replace one several years old.",
+      "skip_if": "You use an Android phone, already own a Series 10, or want the newest model.",
+      "related": [
+        "oura-ring-5-bestbuy-dec",
+        "apple-airpods-pro-3-walmart",
+        "beats-solo-4-walmart"
+      ]
+    },
+    {
+      "id": "apple-airpods-pro-3-walmart",
+      "product": "apple-airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "short_name": "AirPods Pro 3",
+      "hook": "Walmart Price Cut",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "category": "tech",
+      "blurb": "Apple's noise-cancelling earbuds with heart-rate sensing built in. Walmart has them below their listed earlier price after Cyber Monday, sold and shipped by Walmart.",
+      "label": "Gift idea",
+      "added": "2026-12-01",
+      "expires": "2026-12-04",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "price": 199,
+      "price_checked": "2026-12-01",
+      "write_up": [
+        "Walmart has AirPods Pro 3 at $199 the day after Cyber Monday, down from a listed earlier price of $249, and they are sold and shipped by Walmart. That makes this one of the easier big-name gifts to buy this week without going through Amazon.",
+        "These are Apple's Pro earbuds. Walmart's listing says the noise cancellation removes up to twice as much unwanted noise as AirPods Pro 2, gives up to 8 hours of listening with noise cancellation on, and adds heart-rate sensing for workouts plus Live Translation through Apple Intelligence. Five sizes of ear tips come in the box. They suit an iPhone owner with older AirPods, a commuter, or someone who works in a noisy room. If you use Android, many of the best features don't work, and other brands make more sense.",
+        "Check the seller and the condition. Walmart's search results for AirPods Pro 3 also show restored and open-box listings from marketplace sellers, some at a similar price; the deal here is the new pair sold by Walmart.com. Check the return window on the page before ordering, and keep the receipt for AppleCare if you plan to add it.",
+        "If you'd rather have over-ear sound, Beats Solo 4 are marked down at Walmart too. For music out loud instead, the Marshall Emberton III and JBL Charge 6 speakers are in Best Buy's Cyber Week sale."
+      ],
+      "who_for": "An iPhone owner who wants better noise cancelling than older AirPods give.",
+      "skip_if": "You use an Android phone, or you bought AirPods Pro 2 recently and are happy with them.",
+      "related": [
+        "apple-watch-series-11-42mm-walmart",
+        "beats-solo-4-walmart",
+        "marshall-emberton-iii-bestbuy"
+      ]
+    },
+    {
+      "id": "lego-millennium-falcon-75375-walmart",
+      "title": "LEGO Star Wars Millennium Falcon 75375",
+      "short_name": "LEGO Millennium Falcon",
+      "hook": "Display Model Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Star-Wars-New-Hope-Millennium-Falcon-25th-Anniversary-Buildable-Starship-Model-Collectible-Star-Wars-Home-D-cor-Building-Set-Adults-Gift-Idea-St/3474788564",
+      "category": "toys",
+      "blurb": "A mid-size LEGO Millennium Falcon from A New Hope, built to sit on a shelf on its own angled stand. Walmart has it below its listed earlier price, sold and shipped by Walmart.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-01",
+      "expires": "2026-12-04",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/LEGO-Star-Wars-New-Hope-Millennium-Falcon-25th-Anniversary-Buildable-Starship-Model-Collectible-Star-Wars-Home-D-cor-Building-Set-Adults-Gift-Idea-St/3474788564",
+      "price": 67.99,
+      "price_checked": "2026-12-01",
+      "write_up": [
+        "Walmart has LEGO set 75375, the Millennium Falcon from Star Wars: A New Hope, at $67.99, down from a listed earlier price of $84.99, and it is sold and shipped by Walmart. It replaces the Diagon Alley set we listed yesterday, which went back to full price overnight.",
+        "This is the mid-scale Falcon from LEGO's Starship Collection, not the huge, very expensive collector's version. Walmart's listing describes it as a build-and-display model that sits on a stand tilted as if in flight, with a nameplate and a LEGO Star Wars 25th anniversary brick. It is a good gift for an adult or teenage Star Wars fan with a shelf to fill, and a good one-evening build. Walmart lists it as a set for adults, so it is a poor choice for young children who want something to fly around the room.",
+        "Check the set number, 75375, and the seller. Walmart's search also shows other Falcon sets and marketplace sellers at different prices, so make sure the seller line says Walmart.com. Look at the return line on the page before you order, and keep the box sealed until the day it's given in case you need to send it back.",
+        "For a gift that makes pictures instead, the Fujifilm Instax Mini SE value pack is back down at Walmart. For a fan who already has plenty of LEGO, AirPods Pro 3 are discounted at Walmart too."
+      ],
+      "who_for": "A Star Wars fan, teen or adult, who likes building something to keep on a shelf.",
+      "skip_if": "The gift is for a young child who wants a toy to play with rather than a display model.",
       "related": [
         "fujifilm-instax-mini-se-walmart",
-        "marshall-emberton-iii-bestbuy",
-        "shark-glossi-walmart"
+        "apple-airpods-pro-3-walmart",
+        "marshall-emberton-iii-bestbuy"
       ]
+    },
+    {
+      "id": "bissell-little-green-mini-bestbuy",
+      "title": "BISSELL Little Green Mini Portable Carpet Cleaner (Tea)",
+      "short_name": "Bissell Little Green Mini",
+      "hook": "Spot Cleaner",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/bissell-little-green-mini-portable-carpet-cleaner-tea/J7JZ6T5ZQG/sku/6635023",
+      "category": "home",
+      "blurb": "The smallest of Bissell's Little Green spot cleaners, for spills and pet accidents on carpets, sofas and car seats. Best Buy has it in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-01",
+      "expires": "2026-12-06",
+      "source": "https://www.bestbuy.com/product/bissell-little-green-mini-portable-carpet-cleaner-tea/J7JZ6T5ZQG/sku/6635023",
+      "price": 79.99,
+      "price_checked": "2026-12-01",
+      "write_up": [
+        "Best Buy has the Bissell Little Green Mini in the Tea colour at $79.99 in its Cyber Week sale, $20 under its comparable value of $99.99, sold by Best Buy, with the sale running through December 6. NBC Selected's list of deals still live after Cyber Monday shows the same price at Amazon and Target and says it matches the October Prime Big Deal Days price. It is a fair discount rather than a dramatic one, on something people buy a lot of.",
+        "A spot cleaner is not a vacuum. You fill one tank with water and cleaning formula, spray it on a stain, scrub with the nozzle and suck the dirty water into a second tank. Best Buy's listing says the Mini weighs 7 pounds, has a 4-inch cleaning path and a 12-foot cord, and comes with a trial bottle of Little Green formula. It is for homes with pets, small children, light carpet or a car that sees a lot of food.",
+        "Know what it isn't. It is corded, so you need an outlet nearby, and a 4-inch path makes it slow for a whole room; for that you want a full-size carpet cleaner or a rental. Bissell sells several Little Green models with similar names, including larger Pet Deluxe and cordless versions, so check that the listing says Little Green Mini. Best Buy is the seller, so its normal returns apply.",
+        "For everyday floors, the Bissell PowerForce Helix upright is discounted at Walmart and is on our site. For a different kind of help in the kitchen, the Instant Pot RIO 6-quart is marked down at Walmart too."
+      ],
+      "who_for": "A household with pets, kids or light carpet that needs to deal with spills quickly.",
+      "skip_if": "You want to deep-clean whole rooms of carpet; a full-size machine or a rental does that better.",
+      "related": [
+        "bissell-powerforce-helix-walmart",
+        "instant-pot-rio-6qt-walmart",
+        "oura-ring-5-bestbuy-dec"
+      ]
+    },
+    {
+      "id": "beats-solo-4-walmart",
+      "title": "Beats Solo 4 On-Ear Wireless Headphones (Sandstone)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/BEATS-SOLO-4-WIRELESS-SANDSTONE/20647960787",
+      "category": "tech",
+      "blurb": "Beats' foldable on-ear headphones, which work with both iPhone and Android. Walmart has the Sandstone colour well below its listed earlier price, sold and shipped by Walmart.",
+      "label": "Gift idea",
+      "added": "2026-12-01",
+      "expires": "2026-12-04",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/BEATS-SOLO-4-WIRELESS-SANDSTONE/20647960787",
+      "price": 129,
+      "price_checked": "2026-12-01"
+    },
+    {
+      "id": "instant-pot-rio-6qt-walmart",
+      "title": "Instant Pot RIO Chef Series 6-Quart 7-in-1 Multi-Cooker",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Instant-Pot-RIO-Chef-Series-6-Qt-Pressure-Cooker-and-Multi-Cooker/2211902662",
+      "category": "home",
+      "blurb": "A Walmart-only version of the Instant Pot pressure cooker, with a ceramic-coated pot and a dishwasher-safe lid. Big enough for a family of six, and marked down at Walmart, sold and shipped by Walmart.",
+      "label": "Walmart only",
+      "added": "2026-12-01",
+      "expires": "2026-12-04",
+      "source": "https://www.walmart.com/ip/Instant-Pot-RIO-Chef-Series-6-Qt-Pressure-Cooker-and-Multi-Cooker/2211902662",
+      "price": 89,
+      "price_checked": "2026-12-01"
     }
   ]
 }
