@@ -980,6 +980,47 @@
         "marshall-emberton-iii-bestbuy",
         "shark-glossi-walmart"
       ]
+    },
+    {
+      "id": "blink-mini-2k-plus",
+      "title": "Blink Mini 2K+ Indoor Security Camera",
+      "short_name": "Blink Mini 2K+",
+      "hook": "Easy Indoor Camera",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Blink+Mini+2K%2B",
+      "category": "smart-home",
+      "blurb": "Amazon's newest small plug-in camera records in 2K and has a built-in spotlight for night. It's an easy way to keep an eye on a pet, a door or a nursery.",
+      "label": "Stocking stuffer",
+      "added": "2026-11-28",
+      "expires": "2026-12-01",
+      "event": "black-friday",
+      "source": "https://www.techradar.com/seasonal-sales/black-friday-deals-28-november-2026",
+      "write_up": [
+        "The Blink Mini 2K+ is in Amazon's Black Friday sale, and both TechRadar and Tom's Guide listed it on Saturday among the deals still running into Cyber Monday. It is the newest version of the small indoor camera from Blink, which Amazon owns.",
+        "It is a compact plug-in camera that sits on a shelf or mounts to a wall. It records in 2K, sends motion alerts to your phone, and has a spotlight that helps at night. It works with Alexa, so you can pull up the view on an Echo Show. It suits renters and anyone who wants to check on a pet, a front hallway or a sleeping baby without wiring anything.",
+        "Check two things before you buy. First, how you will save clips: Blink cameras generally need either a paid Blink subscription for cloud recording or a separate Sync Module with a USB stick for local storage, so read the listing for what is included. Second, make sure the title says Mini 2K+, as Amazon still sells older Blink Mini models nearby. This is an indoor camera and is not built for rain.",
+        "For the front door, the Ring Battery Doorbell 2K at Best Buy is on our site. To make other things in the room smarter, the Kasa smart plug four-pack is an easy add-on."
+      ],
+      "who_for": "Renters, pet owners and new parents who want a simple indoor camera they can set up in minutes.",
+      "skip_if": "You want to avoid a subscription and don't want to buy a separate storage module.",
+      "related": [
+        "ring-battery-doorbell-2k",
+        "kasa-smart-plug-mini-4-pack",
+        "google-home-speaker-2026"
+      ]
+    },
+    {
+      "id": "fire-tv-stick-4k-2026",
+      "title": "Amazon Fire TV Stick 4K",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+4K",
+      "category": "tech",
+      "blurb": "Plugs into any HDMI port and turns an older TV into a 4K streamer with the main apps and an Alexa voice remote. One of the easiest small gifts in Amazon's sale this weekend.",
+      "label": "Gift idea",
+      "added": "2026-11-28",
+      "expires": "2026-12-01",
+      "event": "black-friday",
+      "source": "https://www.tomsguide.com/deals/best-cyber-monday-deals-sales"
     }
   ]
 }
