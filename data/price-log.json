@@ -37,6 +37,12 @@
           "retailer": "walmart",
           "price": 199,
           "deal": "apple-airpods-pro-3-walmart"
+        },
+        {
+          "date": "2026-12-02",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "apple-airpods-pro-3-walmart"
         }
       ]
     },
@@ -68,11 +74,28 @@
         }
       ]
     },
+    "arlo-pro-6-3cam-bestbuy": {
+      "title": "Arlo Pro 6 Outdoor Security Camera, 3-Camera Kit (White)",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "arlo-pro-6-3cam-bestbuy"
+        }
+      ]
+    },
     "beats-solo-4-walmart": {
       "title": "Beats Solo 4 On-Ear Wireless Headphones (Sandstone)",
       "points": [
         {
           "date": "2026-12-01",
+          "retailer": "walmart",
+          "price": 129,
+          "deal": "beats-solo-4-walmart"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "walmart",
           "price": 129,
           "deal": "beats-solo-4-walmart"
@@ -84,6 +107,12 @@
       "points": [
         {
           "date": "2026-12-01",
+          "retailer": "bestbuy",
+          "price": 79.99,
+          "deal": "bissell-little-green-mini-bestbuy"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "bestbuy",
           "price": 79.99,
           "deal": "bissell-little-green-mini-bestbuy"
@@ -101,6 +130,12 @@
         },
         {
           "date": "2026-12-01",
+          "retailer": "walmart",
+          "price": 59.76,
+          "deal": "bissell-powerforce-helix-walmart"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "walmart",
           "price": 59.76,
           "deal": "bissell-powerforce-helix-walmart"
@@ -164,6 +199,12 @@
         },
         {
           "date": "2026-12-01",
+          "retailer": "walmart",
+          "price": 25,
+          "deal": "crocs-classic-cozzzy-slippers-walmart"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "walmart",
           "price": 25,
           "deal": "crocs-classic-cozzzy-slippers-walmart"
@@ -253,6 +294,12 @@
           "retailer": "walmart",
           "price": 45,
           "deal": "fujifilm-instax-mini-se-walmart"
+        },
+        {
+          "date": "2026-12-02",
+          "retailer": "walmart",
+          "price": 45,
+          "deal": "fujifilm-instax-mini-se-walmart"
         }
       ]
     },
@@ -284,11 +331,39 @@
         }
       ]
     },
+    "google-nest-wifi-pro-bestbuy": {
+      "title": "Google Nest Wifi Pro 6E Mesh Router, 1-Pack (Snow)",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "google-nest-wifi-pro-bestbuy"
+        }
+      ]
+    },
+    "google-pixel-watch-5-41mm-bestbuy": {
+      "title": "Google Pixel Watch 5 (41mm, Wi-Fi, Matte Black)",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 299.99,
+          "deal": "google-pixel-watch-5-41mm-bestbuy"
+        }
+      ]
+    },
     "instant-pot-rio-6qt-walmart": {
       "title": "Instant Pot RIO Chef Series 6-Quart 7-in-1 Multi-Cooker",
       "points": [
         {
           "date": "2026-12-01",
+          "retailer": "walmart",
+          "price": 89,
+          "deal": "instant-pot-rio-6qt-walmart"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "walmart",
           "price": 89,
           "deal": "instant-pot-rio-6qt-walmart"
@@ -309,6 +384,12 @@
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy"
+        },
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 139.95,
+          "deal": "jbl-charge-6-bestbuy"
         }
       ]
     },
@@ -320,6 +401,17 @@
           "retailer": "bestbuy",
           "price": 479.99,
           "deal": "kindle-scribe-colorsoft-bestbuy"
+        }
+      ]
+    },
+    "kitchenaid-5-5qt-bowl-lift-bestbuy": {
+      "title": "KitchenAid 5.5-Qt Bowl-Lift",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 299.99,
+          "deal": "kitchenaid-5-5qt-bowl-lift-bestbuy"
         }
       ]
     },
@@ -393,6 +485,12 @@
           "retailer": "walmart",
           "price": 67.99,
           "deal": "lego-millennium-falcon-75375-walmart"
+        },
+        {
+          "date": "2026-12-02",
+          "retailer": "walmart",
+          "price": 67.99,
+          "deal": "lego-millennium-falcon-75375-walmart"
         }
       ]
     },
@@ -419,6 +517,17 @@
         }
       ]
     },
+    "lg-65-c6-oled-bestbuy": {
+      "title": "LG 65-Inch C6 OLED",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 1399.99,
+          "deal": "lg-65-c6-oled-bestbuy"
+        }
+      ]
+    },
     "marshall-emberton-iii-bestbuy": {
       "title": "Marshall Emberton III",
       "points": [
@@ -430,6 +539,12 @@
         },
         {
           "date": "2026-12-01",
+          "retailer": "bestbuy",
+          "price": 89.99,
+          "deal": "marshall-emberton-iii-bestbuy"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "bestbuy",
           "price": 89.99,
           "deal": "marshall-emberton-iii-bestbuy"
@@ -553,6 +668,12 @@
           "retailer": "bestbuy",
           "price": 299,
           "deal": "oura-ring-5-bestbuy-dec"
+        },
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 299,
+          "deal": "oura-ring-5-bestbuy-dec"
         }
       ]
     },
@@ -601,6 +722,17 @@
         }
       ]
     },
+    "ring-wired-doorbell-2k-bestbuy": {
+      "title": "Ring Wired Doorbell 2K",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 49.99,
+          "deal": "ring-wired-doorbell-2k-bestbuy"
+        }
+      ]
+    },
     "shark-depuffi": {
       "title": "Shark DePuffi",
       "points": [
@@ -618,6 +750,17 @@
         }
       ]
     },
+    "shark-flexstyle-hd433": {
+      "title": "Shark FlexStyle",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-flexstyle-hd433-bestbuy"
+        }
+      ]
+    },
     "shark-glossi-walmart": {
       "title": "Shark Glossi",
       "points": [
@@ -629,6 +772,12 @@
         },
         {
           "date": "2026-12-01",
+          "retailer": "walmart",
+          "price": 108,
+          "deal": "shark-glossi-walmart"
+        },
+        {
+          "date": "2026-12-02",
           "retailer": "walmart",
           "price": 108,
           "deal": "shark-glossi-walmart"
@@ -649,6 +798,17 @@
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "sony-wh-1000xm5"
+        }
+      ]
+    },
+    "sony-wh-1000xm6-bestbuy": {
+      "title": "Sony WH-1000XM6",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy"
         }
       ]
     },

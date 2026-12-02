@@ -1021,6 +1021,51 @@
       "expires": "2026-12-01",
       "event": "black-friday",
       "source": "https://www.tomsguide.com/deals/best-cyber-monday-deals-sales"
+    },
+    {
+      "id": "la-roche-posay-lipikar-ap-max-walmart",
+      "title": "La Roche-Posay Lipikar AP+M Triple Repair Moisturizing Cream, 13.52 oz",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/La-Roche-Posay-Lipikar-AP-Triple-Repair-Moisturizing-Cream-13-52-fl-oz/958394588",
+      "category": "beauty",
+      "blurb": "A fragrance-free body cream with ceramides and niacinamide, made for very dry and sensitive skin as the heating comes on. The large pump bottle is the better value, sold and shipped by Walmart.",
+      "label": "Stock-up buy",
+      "added": "2026-11-30",
+      "expires": "2026-12-01",
+      "event": "cyber-monday",
+      "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
+      "price": 17.23,
+      "price_checked": "2026-11-30"
+    },
+    {
+      "id": "apple-watch-series-11-42mm-walmart",
+      "title": "Apple Watch Series 11 GPS 42mm (Space Gray Aluminum, Black Sport Band M/L)",
+      "short_name": "Apple Watch Series 11",
+      "hook": "42mm GPS Markdown",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Apple-Watch-Series-11-GPS-42mm-Space-Gray-Aluminum-Case-with-Black-Sport-Band-M-L/17814852199",
+      "category": "tech",
+      "blurb": "Last year's Apple Watch in the smaller 42mm size, with sleep score and hypertension notifications. Walmart has this Space Gray GPS model well below its listed earlier price, sold and shipped by Walmart.",
+      "label": "Gift idea",
+      "added": "2026-12-01",
+      "expires": "2026-12-01",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Apple-Watch-Series-11-GPS-42mm-Space-Gray-Aluminum-Case-with-Black-Sport-Band-M-L/17814852199",
+      "price": 279.3,
+      "price_checked": "2026-12-01",
+      "write_up": [
+        "Walmart has the Apple Watch Series 11 in the 42mm GPS size, Space Gray aluminium with a black Sport Band in M/L, at $279.30 the day after Cyber Monday, against a listed earlier price of $419. It is sold and shipped by Walmart. Apple has since released the Series 12, which is why the Series 11 is being cleared at this price; for most people the older model still does everything that matters.",
+        "Walmart's listing lists the main features: hypertension notifications, a sleep score, workout tracking with Workout Buddy when paired with a nearby iPhone that supports Apple Intelligence, and up to 24 hours of battery life. It suits an iPhone owner who wants their first Apple Watch, or someone replacing a model several years old. It does not work with Android phones, and if your current watch is a Series 10, the upgrade is small. If you want the newest model, look at the Series 12 instead and expect to pay more.",
+        "Check the exact listing before you order. This price is on one combination: 42mm, GPS only, Space Gray, black band in M/L. The M/L band fits roughly medium to large wrists; other sizes, colours and the cellular models have their own listings and prices, some much higher. Make sure the seller line says Walmart.com rather than a marketplace seller, and look at the return window on the page, since Walmart's holiday return terms change through December.",
+        "If you'd rather track sleep without a screen, the Oura Ring 5 is on sale at Best Buy and on our site. For a second Apple gift, AirPods Pro 3 are also marked down at Walmart."
+      ],
+      "who_for": "An iPhone owner who wants a first Apple Watch, or to replace one several years old.",
+      "skip_if": "You use an Android phone, already own a Series 10, or want the newest model.",
+      "related": [
+        "oura-ring-5-bestbuy-dec",
+        "apple-airpods-pro-3-walmart",
+        "beats-solo-4-walmart"
+      ]
     }
   ]
 }
