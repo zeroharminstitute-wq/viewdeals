@@ -29,6 +29,17 @@
         }
       ]
     },
+    "apple-airpods-max-2-walmart": {
+      "title": "AirPods Max 2",
+      "points": [
+        {
+          "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 449,
+          "deal": "apple-airpods-max-2-walmart"
+        }
+      ]
+    },
     "apple-airpods-pro-3": {
       "title": "AirPods Pro 3",
       "points": [
@@ -40,6 +51,12 @@
         },
         {
           "date": "2026-12-02",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "apple-airpods-pro-3-walmart"
+        },
+        {
+          "date": "2026-12-03",
           "retailer": "walmart",
           "price": 199,
           "deal": "apple-airpods-pro-3-walmart"
@@ -82,6 +99,12 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "arlo-pro-6-3cam-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "arlo-pro-6-3cam-bestbuy"
         }
       ]
     },
@@ -99,6 +122,12 @@
           "retailer": "walmart",
           "price": 129,
           "deal": "beats-solo-4-walmart"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 129,
+          "deal": "beats-solo-4-walmart"
         }
       ]
     },
@@ -113,6 +142,12 @@
         },
         {
           "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 79.99,
+          "deal": "bissell-little-green-mini-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
           "retailer": "bestbuy",
           "price": 79.99,
           "deal": "bissell-little-green-mini-bestbuy"
@@ -136,6 +171,12 @@
         },
         {
           "date": "2026-12-02",
+          "retailer": "walmart",
+          "price": 59.76,
+          "deal": "bissell-powerforce-helix-walmart"
+        },
+        {
+          "date": "2026-12-03",
           "retailer": "walmart",
           "price": 59.76,
           "deal": "bissell-powerforce-helix-walmart"
@@ -339,6 +380,12 @@
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "google-nest-wifi-pro-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "google-nest-wifi-pro-bestbuy"
         }
       ]
     },
@@ -367,6 +414,12 @@
           "retailer": "walmart",
           "price": 89,
           "deal": "instant-pot-rio-6qt-walmart"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 89,
+          "deal": "instant-pot-rio-6qt-walmart"
         }
       ]
     },
@@ -390,6 +443,12 @@
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 139.95,
+          "deal": "jbl-charge-6-bestbuy"
         }
       ]
     },
@@ -409,6 +468,12 @@
       "points": [
         {
           "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 299.99,
+          "deal": "kitchenaid-5-5qt-bowl-lift-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
           "retailer": "bestbuy",
           "price": 299.99,
           "deal": "kitchenaid-5-5qt-bowl-lift-bestbuy"
@@ -491,6 +556,12 @@
           "retailer": "walmart",
           "price": 67.99,
           "deal": "lego-millennium-falcon-75375-walmart"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 67.99,
+          "deal": "lego-millennium-falcon-75375-walmart"
         }
       ]
     },
@@ -548,6 +619,12 @@
           "retailer": "bestbuy",
           "price": 89.99,
           "deal": "marshall-emberton-iii-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 89.99,
+          "deal": "marshall-emberton-iii-bestbuy"
         }
       ]
     },
@@ -582,6 +659,17 @@
           "retailer": "walmart",
           "price": 59,
           "deal": "nespresso-vertuo-pop-walmart"
+        }
+      ]
+    },
+    "ninja-luxe-cafe-premier-bestbuy": {
+      "title": "Ninja Luxe Café",
+      "points": [
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 499.99,
+          "deal": "ninja-luxe-cafe-premier-bestbuy"
         }
       ]
     },
@@ -674,6 +762,12 @@
           "retailer": "bestbuy",
           "price": 299,
           "deal": "oura-ring-5-bestbuy-dec"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 299,
+          "deal": "oura-ring-5-bestbuy-dec"
         }
       ]
     },
@@ -705,6 +799,17 @@
         }
       ]
     },
+    "ps5-dualsense-midnight-black-walmart": {
+      "title": "PS5 DualSense Controller",
+      "points": [
+        {
+          "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 54,
+          "deal": "ps5-dualsense-midnight-black-walmart"
+        }
+      ]
+    },
     "ring-battery-doorbell-2k": {
       "title": "Ring Battery Doorbell 2K",
       "points": [
@@ -730,6 +835,23 @@
           "retailer": "bestbuy",
           "price": 49.99,
           "deal": "ring-wired-doorbell-2k-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 49.99,
+          "deal": "ring-wired-doorbell-2k-bestbuy"
+        }
+      ]
+    },
+    "samsung-odyssey-g30d-24-bestbuy": {
+      "title": "Samsung Odyssey G30D 24\" FHD 180Hz Gaming Monitor",
+      "points": [
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 89.99,
+          "deal": "samsung-odyssey-g30d-24-bestbuy"
         }
       ]
     },
@@ -758,6 +880,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-flexstyle-hd433-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-flexstyle-hd433-bestbuy"
         }
       ]
     },
@@ -781,6 +909,23 @@
           "retailer": "walmart",
           "price": 108,
           "deal": "shark-glossi-walmart"
+        },
+        {
+          "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 108,
+          "deal": "shark-glossi-walmart"
+        }
+      ]
+    },
+    "skullcandy-crusher-evo-bestbuy": {
+      "title": "Skullcandy Crusher Evo Over-the-Ear Wireless Headphones (Matte Black)",
+      "points": [
+        {
+          "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 89.99,
+          "deal": "skullcandy-crusher-evo-bestbuy"
         }
       ]
     },
@@ -806,6 +951,12 @@
       "points": [
         {
           "date": "2026-12-02",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy"
+        },
+        {
+          "date": "2026-12-03",
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy"
