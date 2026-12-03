@@ -2,51 +2,6 @@
   "updated": "2026-12-02",
   "deals": [
     {
-      "id": "fujifilm-instax-mini-se-walmart",
-      "title": "Fujifilm Instax Mini SE Instant Camera with 10-Pack Film",
-      "short_name": "Instax Mini SE",
-      "hook": "Instant Camera With Film",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Fujifilm-instax-Mini-SE-Instant-Camera-with-Bonus-10-pack-Mini-Film-Lavender/5176897198",
-      "category": "tech",
-      "blurb": "A simple instant camera that prints a small photo seconds after you press the button, bundled with a 10-pack of film so it works on the day it's opened. A Walmart Black Friday Deal.",
-      "label": "Gift idea",
-      "added": "2026-11-29",
-      "expires": "2026-12-02",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/Fujifilm-instax-Mini-SE-Instant-Camera-with-Bonus-10-pack-Mini-Film-Lavender/5176897198",
-      "price": 45,
-      "price_checked": "2026-12-02",
-      "write_up": [
-        "Walmart has the Fujifilm Instax Mini SE value pack in lavender back down to $45 the day after Cyber Monday, against a listed earlier price of $78.44. That matches what it cost over Black Friday weekend and is less than the $59 it sold for on Cyber Monday itself. The pack includes the camera and a 10-pack of Instax Mini film, and it is sold and shipped by Walmart.",
-        "It is about the easiest camera there is to give. You point, press, and a credit-card-sized print comes out and develops in your hand. That makes it a good present for teenagers, for parties and weddings, and for anyone who likes photos on a fridge or a pinboard rather than on a phone. Because film is in the box, the person who opens it can start shooting straight away.",
-        "Check three things. First, the colour: Walmart sells this pack in lavender, light blue, gray and pink, and each has its own listing, so make sure the price on the one you pick matches. Second, the running cost. Ten shots go quickly, and every pack of film after that is a separate purchase, so think about adding a twin pack. Third, expectations: instant prints are small and soft, and are meant to be charming rather than sharp. Walmart's page showed free holiday returns until January 31 when we looked.",
-        "For a gift that keeps hands busy instead, the LEGO Star Wars Millennium Falcon display model is in Walmart's sale too. For music on the move, the Marshall Emberton III speaker is at Best Buy."
-      ],
-      "who_for": "Teenagers, party hosts and anyone who would enjoy handing out real printed photos on the spot.",
-      "skip_if": "You want sharp, large photos, or you don't want to keep buying film.",
-      "related": [
-        "lego-millennium-falcon-75375-walmart",
-        "marshall-emberton-iii-bestbuy",
-        "apple-watch-series-11-42mm-walmart"
-      ]
-    },
-    {
-      "id": "crocs-classic-cozzzy-slippers-walmart",
-      "title": "Crocs Adult Classic Cozzzy Slippers",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021",
-      "category": "fashion",
-      "blurb": "The fuzzy-lined slipper version of the Crocs clog, sold by Crocs itself through Walmart as a Black Friday Deal. Sizes are already running out, so check yours before choosing a colour.",
-      "label": "Gift idea",
-      "added": "2026-11-29",
-      "expires": "2026-12-02",
-      "event": "black-friday",
-      "source": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021",
-      "price": 25,
-      "price_checked": "2026-12-02"
-    },
-    {
       "id": "marshall-emberton-iii-bestbuy",
       "title": "Marshall Emberton III Portable Bluetooth Speaker (Brown)",
       "short_name": "Marshall Emberton III",
@@ -363,21 +318,6 @@
         "google-nest-wifi-pro-bestbuy",
         "marshall-emberton-iii-bestbuy"
       ]
-    },
-    {
-      "id": "google-pixel-watch-5-41mm-bestbuy",
-      "title": "Google Pixel Watch 5 (41mm, Wi-Fi, Matte Black)",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/google-pixel-watch-5-41mm-wi-fi-matte-black-case-obsidian-band-small-large-2026/J39TC82RLZ/sku/6686031",
-      "category": "tech",
-      "blurb": "Google's newest smartwatch, a good match for Android phones, with GPS and full fitness tracking. Best Buy's page shows the 41mm Wi-Fi model's deal ending tonight, sold by Best Buy.",
-      "label": "Ends Dec 2",
-      "added": "2026-12-02",
-      "expires": "2026-12-02",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/product/google-pixel-watch-5-41mm-wi-fi-matte-black-case-obsidian-band-small-large-2026/J39TC82RLZ/sku/6686031",
-      "price": 299.99,
-      "price_checked": "2026-12-02"
     },
     {
       "id": "shark-flexstyle-hd433-bestbuy",
