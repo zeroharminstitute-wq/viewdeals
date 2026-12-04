@@ -1,7 +1,7 @@
 {
   "": {
-    "hash": "205bcc7c9ff18073",
-    "updated": "2026-12-03",
+    "hash": "20e5d3a3da4ceb06",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "404.html": {
@@ -15,13 +15,13 @@
     "first_seen": "2026-11-25"
   },
   "authors/viewdeals-desk/": {
-    "hash": "9249bb60388a170c",
-    "updated": "2026-12-03",
+    "hash": "d3c72fe10a027e97",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "c/beauty/": {
-    "hash": "7c36492cef56f395",
-    "updated": "2026-12-03",
+    "hash": "db0fa204d0eb5961",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "c/events/": {
@@ -35,8 +35,8 @@
     "first_seen": "2026-11-25"
   },
   "c/home/": {
-    "hash": "e99081c4c9cbbea4",
-    "updated": "2026-12-03",
+    "hash": "540ef4f7bf4c794f",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "c/outdoors/": {
@@ -50,8 +50,8 @@
     "first_seen": "2026-11-25"
   },
   "c/tech/": {
-    "hash": "4c455eff9301d9dd",
-    "updated": "2026-12-03",
+    "hash": "cdf73828db1708dd",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "c/toys/": {
@@ -85,13 +85,13 @@
     "first_seen": "2026-12-01"
   },
   "deals/bissell-little-green-mini-bestbuy/": {
-    "hash": "448fc37d2112cd09",
-    "updated": "2026-12-03",
+    "hash": "78b2563bd8953a75",
+    "updated": "2026-12-04",
     "first_seen": "2026-12-01"
   },
   "deals/bissell-powerforce-helix-walmart/": {
-    "hash": "0b78aef79f98a8f2",
-    "updated": "2026-12-03",
+    "hash": "7de079a345d79a93",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-30"
   },
   "deals/blackstone-28-griddle-walmart/": {
@@ -135,8 +135,8 @@
     "first_seen": "2026-12-02"
   },
   "deals/lego-diagon-alley-76444-walmart/": {
-    "hash": "48a708275ecdffab",
-    "updated": "2026-12-03",
+    "hash": "ddd21e75cbffea74",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-30"
   },
   "deals/lego-icons-bonsai-tree-10281/": {
@@ -220,23 +220,23 @@
     "first_seen": "2026-11-25"
   },
   "deals/shark-depuffi/": {
-    "hash": "a5597b1d5ac96c50",
-    "updated": "2026-12-03",
+    "hash": "f152a6a056a72bd6",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-26"
   },
   "deals/shark-flexstyle-hd430/": {
-    "hash": "c2e8d7db88482209",
-    "updated": "2026-12-03",
+    "hash": "89b511c949f43414",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "deals/shark-flexstyle-hd433-bestbuy/": {
-    "hash": "3f4a43d682264183",
-    "updated": "2026-12-03",
+    "hash": "62bead5d5c72e130",
+    "updated": "2026-12-04",
     "first_seen": "2026-12-02"
   },
   "deals/shark-glossi-walmart/": {
-    "hash": "caecc967819310c4",
-    "updated": "2026-12-03",
+    "hash": "aa6111556f473956",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-30"
   },
   "deals/sonos-ace-walmart/": {
@@ -285,13 +285,13 @@
     "first_seen": "2026-11-25"
   },
   "events/cyber-monday/": {
-    "hash": "e5eb5c0f558ddfd5",
-    "updated": "2026-12-03",
+    "hash": "bfc0c90d8ed2726d",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "events/holiday-gifts/": {
-    "hash": "d60be1aeaf9a2dd3",
-    "updated": "2026-12-03",
+    "hash": "526e75523ec35105",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   },
   "events/prime-day/": {
@@ -355,8 +355,8 @@
     "first_seen": "2026-12-03"
   },
   "guides/sephora-and-ulta-sale-calendar/": {
-    "hash": "64df0d3da124eca2",
-    "updated": "2026-12-03",
+    "hash": "9b2c45a55373094b",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-26"
   },
   "how-we-pick/": {
@@ -370,8 +370,8 @@
     "first_seen": "2026-11-25"
   },
   "styleguide/": {
-    "hash": "7763a87a91966572",
-    "updated": "2026-12-03",
+    "hash": "3dc62eee68248261",
+    "updated": "2026-12-04",
     "first_seen": "2026-11-25"
   }
 }
