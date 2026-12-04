@@ -37,6 +37,12 @@
           "retailer": "walmart",
           "price": 449,
           "deal": "apple-airpods-max-2-walmart"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 449,
+          "deal": "apple-airpods-max-2-walmart"
         }
       ]
     },
@@ -57,6 +63,12 @@
         },
         {
           "date": "2026-12-03",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "apple-airpods-pro-3-walmart"
+        },
+        {
+          "date": "2026-12-04",
           "retailer": "walmart",
           "price": 199,
           "deal": "apple-airpods-pro-3-walmart"
@@ -105,6 +117,12 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "arlo-pro-6-3cam-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "arlo-pro-6-3cam-bestbuy"
         }
       ]
     },
@@ -128,6 +146,12 @@
           "retailer": "walmart",
           "price": 129,
           "deal": "beats-solo-4-walmart"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 129,
+          "deal": "beats-solo-4-walmart"
         }
       ]
     },
@@ -148,6 +172,12 @@
         },
         {
           "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 79.99,
+          "deal": "bissell-little-green-mini-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
           "retailer": "bestbuy",
           "price": 79.99,
           "deal": "bissell-little-green-mini-bestbuy"
@@ -386,6 +416,12 @@
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "google-nest-wifi-pro-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "google-nest-wifi-pro-bestbuy"
         }
       ]
     },
@@ -420,6 +456,12 @@
           "retailer": "walmart",
           "price": 89,
           "deal": "instant-pot-rio-6qt-walmart"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 89,
+          "deal": "instant-pot-rio-6qt-walmart"
         }
       ]
     },
@@ -446,6 +488,12 @@
         },
         {
           "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 139.95,
+          "deal": "jbl-charge-6-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy"
@@ -477,6 +525,12 @@
           "retailer": "bestbuy",
           "price": 299.99,
           "deal": "kitchenaid-5-5qt-bowl-lift-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 299.99,
+          "deal": "kitchenaid-5-5qt-bowl-lift-bestbuy"
         }
       ]
     },
@@ -488,6 +542,17 @@
           "retailer": "walmart",
           "price": 17.23,
           "deal": "la-roche-posay-lipikar-ap-max-walmart"
+        }
+      ]
+    },
+    "leapfrog-leapmove-walmart": {
+      "title": "LeapFrog LeapMove Interactive Learning Game (Ages 4-7)",
+      "points": [
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 49.97,
+          "deal": "leapfrog-leapmove-walmart"
         }
       ]
     },
@@ -562,6 +627,23 @@
           "retailer": "walmart",
           "price": 67.99,
           "deal": "lego-millennium-falcon-75375-walmart"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 67.99,
+          "deal": "lego-millennium-falcon-75375-walmart"
+        }
+      ]
+    },
+    "lego-pokemon-pikachu-training-house-walmart": {
+      "title": "LEGO Pokémon Pikachu Set",
+      "points": [
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 56,
+          "deal": "lego-pokemon-pikachu-training-house-walmart"
         }
       ]
     },
@@ -596,6 +678,12 @@
           "retailer": "bestbuy",
           "price": 1399.99,
           "deal": "lg-65-c6-oled-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 1399.99,
+          "deal": "lg-65-c6-oled-bestbuy"
         }
       ]
     },
@@ -622,6 +710,12 @@
         },
         {
           "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 89.99,
+          "deal": "marshall-emberton-iii-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
           "retailer": "bestbuy",
           "price": 89.99,
           "deal": "marshall-emberton-iii-bestbuy"
@@ -662,11 +756,28 @@
         }
       ]
     },
+    "ninja-dualzone-dz100-walmart": {
+      "title": "Ninja DualZone Air Fryer",
+      "points": [
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "ninja-dualzone-dz100-walmart"
+        }
+      ]
+    },
     "ninja-luxe-cafe-premier-bestbuy": {
       "title": "Ninja Luxe Café",
       "points": [
         {
           "date": "2026-12-03",
+          "retailer": "bestbuy",
+          "price": 499.99,
+          "deal": "ninja-luxe-cafe-premier-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
           "retailer": "bestbuy",
           "price": 499.99,
           "deal": "ninja-luxe-cafe-premier-bestbuy"
@@ -768,6 +879,12 @@
           "retailer": "bestbuy",
           "price": 299,
           "deal": "oura-ring-5-bestbuy-dec"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 299,
+          "deal": "oura-ring-5-bestbuy-dec"
         }
       ]
     },
@@ -807,6 +924,12 @@
           "retailer": "walmart",
           "price": 54,
           "deal": "ps5-dualsense-midnight-black-walmart"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 54,
+          "deal": "ps5-dualsense-midnight-black-walmart"
         }
       ]
     },
@@ -841,6 +964,23 @@
           "retailer": "bestbuy",
           "price": 49.99,
           "deal": "ring-wired-doorbell-2k-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 49.99,
+          "deal": "ring-wired-doorbell-2k-bestbuy"
+        }
+      ]
+    },
+    "samsung-gas-range-nx60a6511sg-bestbuy": {
+      "title": "Samsung 30\" 5-Burner 6.0 cu. ft. Gas Range with Air Fry (NX60A6511SG)",
+      "points": [
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 799.99,
+          "deal": "samsung-gas-range-nx60a6511sg-bestbuy"
         }
       ]
     },
@@ -886,6 +1026,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-flexstyle-hd433-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-flexstyle-hd433-bestbuy"
         }
       ]
     },
@@ -915,6 +1061,17 @@
           "retailer": "walmart",
           "price": 108,
           "deal": "shark-glossi-walmart"
+        }
+      ]
+    },
+    "shark-navigator-nv360-walmart": {
+      "title": "Shark Navigator NV360",
+      "points": [
+        {
+          "date": "2026-12-04",
+          "retailer": "walmart",
+          "price": 124.99,
+          "deal": "shark-navigator-nv360-walmart"
         }
       ]
     },
@@ -960,6 +1117,23 @@
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy"
+        },
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy"
+        }
+      ]
+    },
+    "tcl-55-m8lf-bestbuy": {
+      "title": "TCL 55\" M8LF Mini LED TV",
+      "points": [
+        {
+          "date": "2026-12-04",
+          "retailer": "bestbuy",
+          "price": 329.99,
+          "deal": "tcl-55-m8lf-bestbuy"
         }
       ]
     },
