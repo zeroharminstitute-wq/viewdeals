@@ -79,68 +79,6 @@
       ]
     },
     {
-      "id": "apple-airpods-pro-3-walmart",
-      "product": "apple-airpods-pro-3",
-      "title": "Apple AirPods Pro 3",
-      "short_name": "AirPods Pro 3",
-      "hook": "Walmart Price Cut",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "category": "tech",
-      "blurb": "Apple's noise-cancelling earbuds with heart-rate sensing built in. Walmart has them below their listed earlier price after Cyber Monday, sold and shipped by Walmart.",
-      "label": "Gift idea",
-      "added": "2026-12-01",
-      "expires": "2026-12-04",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "price": 199,
-      "price_checked": "2026-12-04",
-      "write_up": [
-        "Walmart has AirPods Pro 3 at $199 the day after Cyber Monday, down from a listed earlier price of $249, and they are sold and shipped by Walmart. That makes this one of the easier big-name gifts to buy this week without going through Amazon.",
-        "These are Apple's Pro earbuds. Walmart's listing says the noise cancellation removes up to twice as much unwanted noise as AirPods Pro 2, gives up to 8 hours of listening with noise cancellation on, and adds heart-rate sensing for workouts plus Live Translation through Apple Intelligence. Five sizes of ear tips come in the box. They suit an iPhone owner with older AirPods, a commuter, or someone who works in a noisy room. If you use Android, many of the best features don't work, and other brands make more sense.",
-        "Check the seller and the condition. Walmart's search results for AirPods Pro 3 also show restored and open-box listings from marketplace sellers, some at a similar price; the deal here is the new pair sold by Walmart.com. Check the return window on the page before ordering, and keep the receipt for AppleCare if you plan to add it.",
-        "If you'd rather have over-ear sound, Beats Solo 4 are marked down at Walmart too. For music out loud instead, the Marshall Emberton III and JBL Charge 6 speakers are in Best Buy's Cyber Week sale."
-      ],
-      "who_for": "An iPhone owner who wants better noise cancelling than older AirPods give.",
-      "skip_if": "You use an Android phone, or you bought AirPods Pro 2 recently and are happy with them.",
-      "related": [
-        "apple-watch-series-11-42mm-walmart",
-        "beats-solo-4-walmart",
-        "marshall-emberton-iii-bestbuy"
-      ]
-    },
-    {
-      "id": "lego-millennium-falcon-75375-walmart",
-      "title": "LEGO Star Wars Millennium Falcon 75375",
-      "short_name": "LEGO Millennium Falcon",
-      "hook": "Display Model Gift",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/LEGO-Star-Wars-New-Hope-Millennium-Falcon-25th-Anniversary-Buildable-Starship-Model-Collectible-Star-Wars-Home-D-cor-Building-Set-Adults-Gift-Idea-St/3474788564",
-      "category": "toys",
-      "blurb": "A mid-size LEGO Millennium Falcon from A New Hope, built to sit on a shelf on its own angled stand. Walmart has it below its listed earlier price, sold and shipped by Walmart.",
-      "label": "Gift idea",
-      "featured": true,
-      "added": "2026-12-01",
-      "expires": "2026-12-04",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/LEGO-Star-Wars-New-Hope-Millennium-Falcon-25th-Anniversary-Buildable-Starship-Model-Collectible-Star-Wars-Home-D-cor-Building-Set-Adults-Gift-Idea-St/3474788564",
-      "price": 67.99,
-      "price_checked": "2026-12-04",
-      "write_up": [
-        "Walmart has LEGO set 75375, the Millennium Falcon from Star Wars: A New Hope, at $67.99, down from a listed earlier price of $84.99, and it is sold and shipped by Walmart. It replaces the Diagon Alley set we listed yesterday, which went back to full price overnight.",
-        "This is the mid-scale Falcon from LEGO's Starship Collection, not the huge, very expensive collector's version. Walmart's listing describes it as a build-and-display model that sits on a stand tilted as if in flight, with a nameplate and a LEGO Star Wars 25th anniversary brick. It is a good gift for an adult or teenage Star Wars fan with a shelf to fill, and a good one-evening build. Walmart lists it as a set for adults, so it is a poor choice for young children who want something to fly around the room.",
-        "Check the set number, 75375, and the seller. Walmart's search also shows other Falcon sets and marketplace sellers at different prices, so make sure the seller line says Walmart.com. Look at the return line on the page before you order, and keep the box sealed until the day it's given in case you need to send it back.",
-        "For a gift that makes pictures instead, the Fujifilm Instax Mini SE value pack is back down at Walmart. For a fan who already has plenty of LEGO, AirPods Pro 3 are discounted at Walmart too."
-      ],
-      "who_for": "A Star Wars fan, teen or adult, who likes building something to keep on a shelf.",
-      "skip_if": "The gift is for a young child who wants a toy to play with rather than a display model.",
-      "related": [
-        "fujifilm-instax-mini-se-walmart",
-        "apple-airpods-pro-3-walmart",
-        "marshall-emberton-iii-bestbuy"
-      ]
-    },
-    {
       "id": "bissell-little-green-mini-bestbuy",
       "title": "BISSELL Little Green Mini Portable Carpet Cleaner (Tea)",
       "short_name": "Bissell Little Green Mini",
@@ -168,35 +106,6 @@
         "instant-pot-rio-6qt-walmart",
         "oura-ring-5-bestbuy-dec"
       ]
-    },
-    {
-      "id": "beats-solo-4-walmart",
-      "title": "Beats Solo 4 On-Ear Wireless Headphones (Sandstone)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/BEATS-SOLO-4-WIRELESS-SANDSTONE/20647960787",
-      "category": "tech",
-      "blurb": "Beats' foldable on-ear headphones, which work with both iPhone and Android. Walmart has the Sandstone colour well below its listed earlier price, sold and shipped by Walmart.",
-      "label": "Gift idea",
-      "added": "2026-12-01",
-      "expires": "2026-12-04",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/BEATS-SOLO-4-WIRELESS-SANDSTONE/20647960787",
-      "price": 129,
-      "price_checked": "2026-12-04"
-    },
-    {
-      "id": "instant-pot-rio-6qt-walmart",
-      "title": "Instant Pot RIO Chef Series 6-Quart 7-in-1 Multi-Cooker",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Instant-Pot-RIO-Chef-Series-6-Qt-Pressure-Cooker-and-Multi-Cooker/2211902662",
-      "category": "home",
-      "blurb": "A Walmart-only version of the Instant Pot pressure cooker, with a ceramic-coated pot and a dishwasher-safe lid. Big enough for a family of six, and marked down at Walmart, sold and shipped by Walmart.",
-      "label": "Walmart only",
-      "added": "2026-12-01",
-      "expires": "2026-12-04",
-      "source": "https://www.walmart.com/ip/Instant-Pot-RIO-Chef-Series-6-Qt-Pressure-Cooker-and-Multi-Cooker/2211902662",
-      "price": 89,
-      "price_checked": "2026-12-04"
     },
     {
       "id": "sony-wh-1000xm6-bestbuy",
@@ -494,49 +403,6 @@
         "sony-wh-1000xm6-bestbuy",
         "lego-millennium-falcon-75375-walmart"
       ]
-    },
-    {
-      "id": "tcl-55-m8lf-bestbuy",
-      "title": "TCL 55\" Class M8LF Series 4K Mini LED Fire TV (2026)",
-      "short_name": "TCL 55\" M8LF Mini LED TV",
-      "hook": "Deal of the Day",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/tcl-55-class-m8lf-series-4k-uhd-hdr-mini-led-smart-tv-with-fire-tv-2026/J36QYTHZTT",
-      "category": "tech",
-      "blurb": "TCL's 2026 Mini LED set in the 55-inch size, with Fire TV built in. It's Best Buy's bonus Deal of the Day, so the price is for today only.",
-      "label": "Today only",
-      "added": "2026-12-04",
-      "expires": "2026-12-04",
-      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
-      "price": 329.99,
-      "price_checked": "2026-12-04",
-      "write_up": [
-        "Best Buy has the 55-inch TCL M8LF, a 2026 Mini LED TV with Fire TV built in, as one of its bonus Deals of the Day. The product page showed $329.99 this morning against a comparable value of $699.99, with a countdown saying the deal ends tonight. Tomorrow it goes back up, so this is a decide-today buy.",
-        "Mini LED is the feature to care about here. Instead of a handful of large backlight zones, the panel uses many small LEDs that can dim separately, which helps with contrast and brightness in a lit living room. At this size and price that is unusual; most 55-inch sets this cheap use a plain LED backlight.",
-        "It suits a bedroom, a games room or a first proper TV for someone who mostly streams. Fire TV is the built-in system, which is a plus if you already use Alexa or Prime Video and a minus if your household lives in Google or Apple apps; a streaming stick fixes that cheaply. If you want deep blacks for films in a dark room, an OLED is still better, and the LG 65-inch C6 OLED is on our site from Best Buy's Cyber Week sale.",
-        "Before you buy, check that the listing reads M8LF and 55 inches, since TCL sells several Mini LED lines with similar names. It is sold by Best Buy, so its holiday return window applies; read the TV return terms on the page, as large TVs can carry different rules from small electronics."
-      ],
-      "who_for": "Anyone after a bright, good-contrast 55-inch TV for streaming who can decide today.",
-      "skip_if": "You watch films in a dark room and want OLED blacks, or you need a screen bigger than 55 inches.",
-      "related": [
-        "lg-65-c6-oled-bestbuy",
-        "google-nest-wifi-pro-bestbuy",
-        "ps5-dualsense-midnight-black-walmart"
-      ]
-    },
-    {
-      "id": "samsung-gas-range-nx60a6511sg-bestbuy",
-      "title": "Samsung 30\" 5-Burner 6.0 cu. ft. Gas Range with Air Fry (NX60A6511SG)",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/samsung-30-in-wide-5-burner-6-0-cu-ft-freestanding-gas-range-with-no-preheat-air-fry-convection-black-stainless-steel/J3ZYGC4QGZ",
-      "category": "home",
-      "blurb": "A widely reviewed Samsung freestanding gas range with convection and an air-fry mode built into the oven. It's in Best Buy's Deal of the Day list, so the price ends tonight; check delivery and install fees for your area.",
-      "label": "Today only",
-      "added": "2026-12-04",
-      "expires": "2026-12-04",
-      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
-      "price": 799.99,
-      "price_checked": "2026-12-04"
     },
     {
       "id": "lego-pokemon-pikachu-training-house-walmart",
