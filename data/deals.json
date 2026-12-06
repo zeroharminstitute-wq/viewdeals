@@ -79,35 +79,6 @@
       ]
     },
     {
-      "id": "bissell-little-green-mini-bestbuy",
-      "title": "BISSELL Little Green Mini Portable Carpet Cleaner (Tea)",
-      "short_name": "Bissell Little Green Mini",
-      "hook": "Spot Cleaner",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/bissell-little-green-mini-portable-carpet-cleaner-tea/J7JZ6T5ZQG/sku/6635023",
-      "category": "home",
-      "blurb": "The smallest of Bissell's Little Green spot cleaners, for spills and pet accidents on carpets, sofas and car seats. Best Buy has it in its Cyber Week sale through December 6, sold by Best Buy.",
-      "label": "Ends Dec 5",
-      "added": "2026-12-01",
-      "expires": "2026-12-05",
-      "source": "https://www.bestbuy.com/product/bissell-little-green-mini-portable-carpet-cleaner-tea/J7JZ6T5ZQG/sku/6635023",
-      "price": 79.99,
-      "price_checked": "2026-12-04",
-      "write_up": [
-        "Best Buy has the Bissell Little Green Mini in the Tea colour at $79.99 in its Cyber Week sale, $20 under its comparable value of $99.99, sold by Best Buy, with the sale running through December 6. NBC Selected's list of deals still live after Cyber Monday shows the same price at Amazon and Target and says it matches the October Prime Big Deal Days price. It is a fair discount rather than a dramatic one, on something people buy a lot of.",
-        "A spot cleaner is not a vacuum. You fill one tank with water and cleaning formula, spray it on a stain, scrub with the nozzle and suck the dirty water into a second tank. Best Buy's listing says the Mini weighs 7 pounds, has a 4-inch cleaning path and a 12-foot cord, and comes with a trial bottle of Little Green formula. It is for homes with pets, small children, light carpet or a car that sees a lot of food.",
-        "Know what it isn't. It is corded, so you need an outlet nearby, and a 4-inch path makes it slow for a whole room; for that you want a full-size carpet cleaner or a rental. Bissell sells several Little Green models with similar names, including larger Pet Deluxe and cordless versions, so check that the listing says Little Green Mini. Best Buy is the seller, so its normal returns apply.",
-        "For everyday floors, the Bissell PowerForce Helix upright is discounted at Walmart and is on our site. For a different kind of help in the kitchen, the Instant Pot RIO 6-quart is marked down at Walmart too."
-      ],
-      "who_for": "A household with pets, kids or light carpet that needs to deal with spills quickly.",
-      "skip_if": "You want to deep-clean whole rooms of carpet; a full-size machine or a rental does that better.",
-      "related": [
-        "bissell-powerforce-helix-walmart",
-        "instant-pot-rio-6qt-walmart",
-        "oura-ring-5-bestbuy-dec"
-      ]
-    },
-    {
       "id": "sony-wh-1000xm6-bestbuy",
       "title": "Sony WH-1000XM6 Wireless Noise Cancelling Headphones (Black)",
       "short_name": "Sony WH-1000XM6",
