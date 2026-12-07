@@ -1378,6 +1378,380 @@
         "instant-pot-rio-6qt-walmart",
         "oura-ring-5-bestbuy-dec"
       ]
+    },
+    {
+      "id": "marshall-emberton-iii-bestbuy",
+      "title": "Marshall Emberton III Portable Bluetooth Speaker (Brown)",
+      "short_name": "Marshall Emberton III",
+      "hook": "Rugged Retro Speaker",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/marshall-emberton-iii-portable-bluetooth-speaker-with-rugged-waterproof-dust-proof-wireless-design-brown/CFCR4H5JV6/sku/6685681",
+      "category": "tech",
+      "blurb": "Marshall's small travel speaker pairs a retro look with a rubber-armoured, water-resistant body. Best Buy has carried the brown colour's Cyber Deal into its Cyber Week sale, still below the price NBC Selected called a record low on Cyber Monday.",
+      "label": "Ends Dec 6",
+      "added": "2026-11-30",
+      "expires": "2026-12-06",
+      "event": "cyber-monday",
+      "source": "https://www.nbcnews.com/select/shopping/cyber-monday-deals-lowest-price-ever-2026-rcna611893",
+      "price": 89.99,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the brown Marshall Emberton III at $89.99 in its Cyber Week sale, which runs through December 6, against a comparable value of $179.99, and it is sold by Best Buy. That is $10 more than on Cyber Monday itself, but NBC Selected's Cyber Monday list of record lows gave $119.99 as the lowest price it had tracked for this speaker, so this colour is still well under that.",
+        "The Emberton III is a speaker you can throw in a bag. It is about the size of a hardback book, has a rubberised shell that copes with knocks, and is rated to survive rain and dust. It looks like a tiny Marshall guitar amp, which is a big part of why people buy it as a gift. It suits a kitchen counter, a desk, a hotel room or a picnic, for someone who wants decent sound without fuss.",
+        "Check the colour before you pay. The Cyber Deal price is on the brown version; other colours may be listed at a different price, so look at the total in the cart. Make sure the listing says Emberton III, as older Emberton II stock and the larger Middleton sit nearby. Best Buy is the seller here, so its normal returns apply; read the return window on the page, since holiday terms change through December.",
+        "If you want a speaker that goes louder and longer between charges, the JBL Charge 6 is also on sale at Best Buy and is on our site. For a gift that is about pictures instead of sound, the Fujifilm Instax Mini SE pack at Walmart is still discounted."
+      ],
+      "who_for": "Anyone who wants a good-looking portable speaker for the kitchen, desk or travel bag.",
+      "skip_if": "You need a speaker loud enough for a big backyard party, or you only care about the lowest price per watt.",
+      "related": [
+        "jbl-charge-6-bestbuy",
+        "apple-airpods-pro-3-walmart",
+        "fujifilm-instax-mini-se-walmart"
+      ]
+    },
+    {
+      "id": "jbl-charge-6-bestbuy",
+      "title": "JBL Charge 6 Portable Wireless Speaker (Black)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/jbl-charge-6-portable-wireless-speaker-2025-black/J7LXFW3J5H/sku/6611485",
+      "category": "tech",
+      "blurb": "JBL's mid-size waterproof speaker is built for outdoor use and long listening sessions on one charge. Best Buy has the black model marked down for Cyber Monday, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-11-30",
+      "expires": "2026-12-06",
+      "event": "cyber-monday",
+      "source": "https://www.nbcnews.com/select/shopping/cyber-monday-deals-lowest-price-ever-2026-rcna611893",
+      "price": 139.95,
+      "price_checked": "2026-12-04"
+    },
+    {
+      "id": "oura-ring-5-bestbuy-dec",
+      "product": "oura-ring-5",
+      "title": "Oura Ring 5 Smart Ring (Silver)",
+      "short_name": "Oura Ring 5",
+      "hook": "Sleep Tracker, No Watch",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/oura-ring-5-smart-ring-fitness-tracker-size-before-you-buy-with-or5-sizing-kit-size-8-silver-2026/CT296X7JX7",
+      "category": "tech",
+      "blurb": "Oura's newest ring tracks sleep, activity and heart data without a screen on your wrist. Best Buy has it marked down in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "featured": true,
+      "added": "2026-12-01",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/oura-ring-5-smart-ring-fitness-tracker-size-before-you-buy-with-or5-sizing-kit-size-8-silver-2026/CT296X7JX7",
+      "price": 299,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the silver Oura Ring 5 at $299 in its Cyber Week sale, $100 under its comparable value of $399, sold by Best Buy, with the sale running through December 6. NBC Selected's list of deals still live after Cyber Monday, updated this morning, shows the same $299 at Target and Ulta and calls it the lowest price it has tracked for this ring, so Best Buy is matching the best price around rather than beating it.",
+        "The Oura Ring 5 is for people who want sleep and recovery data but don't want to wear a watch, especially to bed. Best Buy's listing says it is 40% smaller than the previous generation, made of titanium, and lasts six to nine days on a charge. It tracks sleep, activity, stress and heart metrics and shows them in the Oura app. Skip it if you want notifications, a screen or GPS on your wrist; a smartwatch does more.",
+        "Check two things before you pay. First, sizing: Oura says Ring 5 sizes differ from normal jewellery sizes and from older Oura rings, and Best Buy's listing tells you to use the Ring 5 sizing kit before buying. Order the kit first if you are unsure, because each listing is a single size and finish, and other finishes may cost more. Second, the running cost: the first month of membership is included for new members, then it is $5.99 a month or $69.99 a year, according to the listing. Best Buy is the seller, so its normal return policy applies.",
+        "If you'd rather have a screen, the Apple Watch Series 11 is discounted at Walmart and is on our site. For a cheaper wellness gift around the house, the Bissell Little Green Mini spot cleaner is at Best Buy this week too."
+      ],
+      "who_for": "Someone who wants sleep and recovery tracking in a small ring rather than a watch.",
+      "skip_if": "You want a screen, notifications and GPS, or you don't want another monthly subscription.",
+      "related": [
+        "apple-watch-series-11-42mm-walmart",
+        "apple-airpods-pro-3-walmart",
+        "bissell-little-green-mini-bestbuy"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm6-bestbuy",
+      "title": "Sony WH-1000XM6 Wireless Noise Cancelling Headphones (Black)",
+      "short_name": "Sony WH-1000XM6",
+      "hook": "Flagship ANC Headphones",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF/sku/6620467",
+      "category": "tech",
+      "blurb": "Sony's current flagship over-ear headphones, with some of the strongest noise cancelling you can buy. Best Buy has the black pair in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "featured": true,
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.techradar.com/seasonal-sales/best-buys-huge-cyber-week-sale-still-has-excellent-deals-record-low-prices-on-samsung-nintendo-lg-google-and-more",
+      "price": 348,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the black Sony WH-1000XM6 at $348 in its Cyber Week sale, against a comparable value of $458, and the listing says it is sold by Best Buy. The sale runs through Sunday, December 6. TechRadar's December 1 round-up of Best Buy's extended sale called this a record-low price for these headphones, and the page also listed two free gifts with purchase when we checked this morning.",
+        "The XM6 is the model to get if you fly, commute or work somewhere loud and want the noise to go away. It is Sony's top over-ear pair, the successor to the long-popular XM5, and it folds into its case, which the XM5 did not. It suits someone who will wear headphones for hours at a time and cares about comfort and call quality as much as sound.",
+        "Before you buy, make sure the listing says WH-1000XM6, not the XM5 or the cheaper WH-CH730N that sit beside it in search results. Colours can be priced differently, so check the total in the cart. Best Buy is the seller, so its standard return policy applies; holiday purchases usually get a longer window, but read the dates on the page before you count on it.",
+        "If you want something smaller, the AirPods Pro 3 at Walmart are on our site and are the easier pick for iPhone owners who want earbuds. For music around the house rather than on your head, the Marshall Emberton III speaker is also in Best Buy's Cyber Week sale."
+      ],
+      "who_for": "Frequent flyers, commuters and open-office workers who want the strongest noise cancelling in a comfortable over-ear pair.",
+      "skip_if": "You want small earbuds for the gym, or you already own the WH-1000XM5 and are happy with it.",
+      "related": [
+        "apple-airpods-pro-3-walmart",
+        "marshall-emberton-iii-bestbuy",
+        "lg-65-c6-oled-bestbuy"
+      ]
+    },
+    {
+      "id": "lg-65-c6-oled-bestbuy",
+      "title": "LG 65\" Class C6 OLED evo 4K Smart TV (2026)",
+      "short_name": "LG 65-Inch C6 OLED",
+      "hook": "Big-Screen OLED Cut",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/lg-65-class-c6-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-2026/JJ8VPZKZ8H/sku/6673112",
+      "category": "tech",
+      "blurb": "LG's 2026 mid-range OLED in the 65-inch size, the one most living rooms suit. Best Buy has it in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "source": "https://www.techradar.com/seasonal-sales/best-buys-huge-cyber-week-sale-still-has-excellent-deals-record-low-prices-on-samsung-nintendo-lg-google-and-more",
+      "price": 1399.99,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the 65-inch LG C6 OLED (model OLED65C6PUA) at $1,399.99 in its Cyber Week sale, against a comparable value of $2,699.99, sold by Best Buy, through Sunday, December 6. TechRadar's December 1 round-up of the extended sale said this was a record-low price for the C6, the successor to the C5 that TechRadar rates as its best TV.",
+        "The C-series is the OLED most people should buy: you get the deep blacks and wide viewing angles OLED is known for, and gaming features that suit modern consoles, without paying for the brighter G-series. Sixty-five inches is the size that fits most living rooms when you sit about eight to ten feet away. It is a good fit for film watchers and gamers with a PS5, Xbox or Switch 2.",
+        "Check the model number before you pay. Best Buy also lists a C6 package with an extended warranty, plus the cheaper B6 and pricier G6 in the same size, and they show up next to each other. Measure your stand or wall space, since a 65-inch set is about 57 inches wide. Best Buy is the seller; TVs often have a shorter return window than other products and may carry a restocking rule, so read the return terms on the page.",
+        "If you want a smaller, cheaper screen, our guide to the best time to buy a TV explains how prices usually move after the holidays. For sound to go with it, the Sony WH-1000XM6 headphones are on sale at the same store, and are handy for late-night watching."
+      ],
+      "who_for": "Anyone who wants a 65-inch OLED for films and gaming and has been waiting for a big price cut.",
+      "skip_if": "Your room is very bright and sunny, or you only watch the news and would be happy with a cheaper LED set.",
+      "related": [
+        "sony-wh-1000xm6-bestbuy",
+        "google-nest-wifi-pro-bestbuy",
+        "marshall-emberton-iii-bestbuy"
+      ]
+    },
+    {
+      "id": "shark-flexstyle-hd433-bestbuy",
+      "product": "shark-flexstyle-hd433",
+      "title": "Shark FlexStyle Air Styling & Drying System HD433 (Copper)",
+      "short_name": "Shark FlexStyle",
+      "hook": "Dryer-and-Styler in One",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/shark-flexstyle-air-styling-drying-system-hair-dryer-auto-wrap-curlers-oval-brush-concentrator-storage-bag-copper/JXJVXL27R7",
+      "category": "beauty",
+      "blurb": "A hair dryer that turns into a curler and smoothing brush, with a storage bag for the attachments. Best Buy has the copper set in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.techradar.com/seasonal-sales/best-buys-huge-cyber-week-sale-still-has-excellent-deals-record-low-prices-on-samsung-nintendo-lg-google-and-more",
+      "price": 199.99,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the copper Shark FlexStyle set (model HD433) at $199.99, against a comparable value of $329.99, sold by Best Buy, in a Cyber Week sale that runs through Sunday, December 6. TechRadar put it on its December 1 list of Best Buy deals worth buying and has long rated the FlexStyle among the best hair stylers it has tested.",
+        "The FlexStyle is a hair dryer whose barrel twists so it can be used upright, plus attachments that clip on: two auto-wrap curlers, an oval brush and a concentrator, and this set adds a storage bag. It suits someone who wants a blowout and some curl at home without buying three separate tools, and it makes a tidy gift because everything arrives in one case.",
+        "Check what comes in the box. Shark sells many FlexStyle sets with different attachments (some are for curly or coily hair, some for straight and wavy), and colours can carry different prices, so match the model number HD433 and the list of parts to what the person actually needs. Best Buy is the seller, so its return policy applies; personal-care items can have stricter return rules once opened, so read the terms on the page.",
+        "For a cheaper hot tool, the Shark Glossi at Walmart is on our site, and it is a simpler one-piece smoothing brush. If you are shopping for a fitness-minded person instead, the Oura Ring 5 is still in Best Buy's Cyber Week sale."
+      ],
+      "who_for": "Anyone who wants to dry, curl and smooth their hair with one tool, or is shopping for a beauty gift.",
+      "skip_if": "You only need a basic hair dryer, or you already own a FlexStyle and just want new attachments.",
+      "related": [
+        "shark-glossi-walmart",
+        "oura-ring-5-bestbuy-dec",
+        "kitchenaid-5-5qt-bowl-lift-bestbuy"
+      ]
+    },
+    {
+      "id": "kitchenaid-5-5qt-bowl-lift-bestbuy",
+      "title": "KitchenAid 5.5 Quart Bowl-Lift Stand Mixer (Ink Blue)",
+      "short_name": "KitchenAid 5.5-Qt Bowl-Lift",
+      "hook": "Baker's Mixer",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/kitchenaid-5-5-quart-bowl-lift-stand-mixer-ink-blue/J3KHVGJ3XJ",
+      "category": "home",
+      "blurb": "A bigger, sturdier KitchenAid with a bowl that lifts up to the beater, built for bread dough and double batches. It's in Best Buy's Cyber Week sale, sold and shipped by KitchenAid.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/kitchenaid-5-5-quart-bowl-lift-stand-mixer-ink-blue/J3KHVGJ3XJ",
+      "price": 299.99,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy lists the Ink Blue KitchenAid 5.5 Quart Bowl-Lift Stand Mixer (model KSM55SXBXIB) at $299.99 as a Cyber Week deal, against a comparable value of $499.99. The listing is sold and shipped by KitchenAid itself through Best Buy's site, not by Best Buy, and the Cyber Week sale runs through Sunday, December 6.",
+        "A bowl-lift mixer is a step up from the familiar tilt-head KitchenAid. The head stays fixed and a lever raises the bowl to the beater, which keeps the machine steadier with heavy loads. The 5.5-quart bowl holds more than the classic 4.5- and 5-quart tilt-head models. It suits people who bake bread, bake for a crowd or make cookie dough in double batches.",
+        "Before you buy, check three things. First, the seller: because KitchenAid sells and ships this one, its return policy applies rather than Best Buy's, so read it on the page. Second, the space: bowl-lift models are taller than tilt-heads, so measure the gap under your cabinets if you want to leave it on the counter. Third, the colour and model: other colours and the 6- and 7-quart bowl-lift models may be priced differently.",
+        "If a stand mixer is more than you need, the Instant Pot RIO 6-quart at Walmart is a cheaper kitchen gift on our site. For cleaning up after baking, the Bissell Little Green Mini is still on sale at Best Buy."
+      ],
+      "who_for": "Keen home bakers who make bread or big batches and want a sturdier mixer than a tilt-head.",
+      "skip_if": "You bake a few times a year, or your counter sits under low wall cabinets.",
+      "related": [
+        "instant-pot-rio-6qt-walmart",
+        "bissell-little-green-mini-bestbuy",
+        "shark-flexstyle-hd433-bestbuy"
+      ]
+    },
+    {
+      "id": "ring-wired-doorbell-2k-bestbuy",
+      "title": "Ring Smart Wired Doorbell 2K (2026) with Chime",
+      "short_name": "Ring Wired Doorbell 2K",
+      "hook": "Low-Cost Upgrade",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/ring-smart-wired-doorbell-2k-2026-retinal-2k-wide-angle-video-up-to-6x-enhanced-zoom-two-way-talk-chime-newest-gray-white/J39TLSP55G/sku/6672875",
+      "category": "smart-home",
+      "blurb": "Ring's newest wired video doorbell, with 2K video, two-way talk and a plug-in chime in the box. Best Buy has it in its Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "source": "https://www.bestbuy.com/site/all-electronics-on-sale/all-smart-home-security-wi-fi-on-sale/pcmcat1508178961713.c?id=pcmcat1508178961713",
+      "price": 49.99,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the 2026 Ring Smart Wired Doorbell 2K at $49.99, half its $99.99 comparable value, sold by Best Buy, in a Cyber Week sale that runs through Sunday, December 6. It was one of the featured picks on Best Buy's smart home deals page this morning.",
+        "This is the doorbell to get if your house already has doorbell wiring and you want video without charging a battery. It records in 2K with a wide view of the porch, lets you talk to whoever is at the door from your phone, and comes with a plug-in chime so you hear it inside. It suits renters and owners who want to see deliveries and visitors, and the low price makes it an easy gift for parents.",
+        "Check your wiring first: this model needs existing doorbell wires, so if you have none, look at a battery model instead. Ring's most useful features, such as saved video history, need a paid Ring Home plan, so budget for that if you want to look back at clips. Best Buy is the seller, so its return policy applies; read the window on the page. Make sure the listing says Wired Doorbell 2K (2026), as older and Pro models sit beside it.",
+        "For more cameras around the house, the Arlo Pro 6 three-camera kit is also on sale at Best Buy and on our site. If your Wi-Fi does not reach the front door well, the Google Nest Wifi Pro deal can help with that too."
+      ],
+      "who_for": "Homeowners and renters with existing doorbell wiring who want a cheap, simple video doorbell.",
+      "skip_if": "Your door has no doorbell wiring, or you don't want to pay a monthly fee for recorded video.",
+      "related": [
+        "arlo-pro-6-3cam-bestbuy",
+        "google-nest-wifi-pro-bestbuy",
+        "sony-wh-1000xm6-bestbuy"
+      ]
+    },
+    {
+      "id": "arlo-pro-6-3cam-bestbuy",
+      "title": "Arlo Pro 6 Outdoor Security Camera, 3-Camera Kit (White)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/arlo-pro-outdoor-security-camera-6th-gen-2025-release-wireless-rechargeable-battery-with-charging-station-3-cam-white/JJ8QV849S9/sku/6642634",
+      "category": "smart-home",
+      "blurb": "Three wire-free outdoor cameras with rechargeable batteries and a charging station, so you can cover the front, back and driveway at once. In Best Buy's Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "source": "https://www.bestbuy.com/site/all-electronics-on-sale/all-smart-home-security-wi-fi-on-sale/pcmcat1508178961713.c?id=pcmcat1508178961713",
+      "price": 149.99,
+      "price_checked": "2026-12-04"
+    },
+    {
+      "id": "google-nest-wifi-pro-bestbuy",
+      "title": "Google Nest Wifi Pro 6E Mesh Router, 1-Pack (Snow)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/google-nest-wifi-pro-6e-axe5400-mesh-router-snow/JJ8T5CC73T",
+      "category": "smart-home",
+      "blurb": "Google's Wi-Fi 6E mesh router, which doubles as a smart home hub for Matter and Thread devices. One unit covers a small home and more can be added later. In Best Buy's Cyber Week sale, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-02",
+      "expires": "2026-12-06",
+      "source": "https://www.bestbuy.com/site/all-electronics-on-sale/all-smart-home-security-wi-fi-on-sale/pcmcat1508178961713.c?id=pcmcat1508178961713",
+      "price": 69.99,
+      "price_checked": "2026-12-04"
+    },
+    {
+      "id": "apple-airpods-max-2-walmart",
+      "title": "Apple AirPods Max 2 (Starlight)",
+      "short_name": "AirPods Max 2",
+      "hook": "Apple's Over-Ear Pick",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/AirPods-Max-2-Starlight/19864722288",
+      "category": "tech",
+      "blurb": "Apple's over-ear noise-cancelling headphones, the second generation, are marked down at Walmart in Starlight and sold by Walmart itself. A big gift for an iPhone owner who lives in headphones.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-03",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/AirPods-Max-2-Starlight/19864722288",
+      "price": 449,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Walmart has the AirPods Max 2 in Starlight at $449 this morning, down from a listed $549, and the page says the pair is sold and shipped by Walmart.com. The Shortcut reported a lower Walmart price during Cyber Week; that offer has gone, and what is on the page now is the price we recorded. There is no announced end date, so treat it as a price that could move at any time.",
+        "These are Apple's over-ear headphones, and they make most sense for someone already deep in Apple's world: they switch between an iPhone, iPad and Mac without fuss, and the noise cancelling and transparency modes work the way AirPods owners expect. They are heavier than most over-ear pairs, so they suit long sessions at a desk or on a plane more than a jog.",
+        "Before you buy, check that the listing says AirPods Max 2 and the colour you want; the original AirPods Max sits right beside it in Walmart's search results, and Walmart also lists restored units on the same page. Choose \"New\". Walmart's page shows free holiday returns until January 31, which makes this a safe early gift.",
+        "If the giftee uses Android, or you want the strongest noise cancelling for less, the Sony WH-1000XM6 at Best Buy is the better pick. The Sonos Ace at Walmart is a cheaper premium over-ear pair, and the AirPods Pro 3 cover the same Apple features in earbuds."
+      ],
+      "who_for": "iPhone, iPad and Mac owners who want Apple's own over-ear headphones as a big holiday gift.",
+      "skip_if": "The person uses Android, wants something light for workouts, or would be just as happy with earbuds.",
+      "related": [
+        "sony-wh-1000xm6-bestbuy",
+        "sonos-ace-walmart",
+        "apple-airpods-pro-3-walmart"
+      ]
+    },
+    {
+      "id": "sonos-ace-walmart",
+      "title": "Sonos Ace Wireless Noise Cancelling Headphones (Black)",
+      "short_name": "Sonos Ace",
+      "hook": "Premium Over-Ear ANC",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Sonos-Ace-Wireless-Noise-Canceling-Over-Ear-Headphones-with-Bluetooth-Black/5902797595",
+      "category": "tech",
+      "blurb": "Sonos's first over-ear headphones, in black, are marked down on Walmart's site from World Wide Stereo, an authorized Sonos dealer. A natural add-on for anyone with a Sonos soundbar.",
+      "label": "Gift idea",
+      "added": "2026-12-03",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Sonos-Ace-Wireless-Noise-Canceling-Over-Ear-Headphones-with-Bluetooth-Black/5902797595",
+      "write_up": [
+        "The black Sonos Ace is marked down on Walmart's site today, well below the price The Shortcut listed for it during Cyber Week. The listing is new, not open-box, and it is sold and shipped by World Wide Stereo, which Walmart labels as an authorized Sonos seller, rather than by Walmart itself. We have not recorded a price because of that, but the deal itself is live on the page.",
+        "The Ace is Sonos's first pair of headphones: an over-ear design with noise cancelling, a transparency mode and a carrying case. Its party trick is for Sonos homes: with a compatible Sonos soundbar you can swap the TV's sound to the headphones and watch late at night without waking anyone. If there is a Sonos Arc, Beam or Ray in the house, that alone makes it a smart gift.",
+        "Check two things before you buy. First, this is the original Ace; Sonos now also sells a newer Ace Ultra, which shows up in the same search, so make sure the name matches what you want. Second, because a marketplace seller ships it, read the seller's return terms on the page; Walmart's page currently shows free holiday returns until January 31, but confirm it applies at checkout.",
+        "For the strongest noise cancelling, the Sony WH-1000XM6 at Best Buy is the benchmark. iPhone households should compare the AirPods Max 2 at Walmart, and for a lower budget the Beats Solo 4 is still on sale."
+      ],
+      "who_for": "Sonos owners who want headphones that pair with their soundbar for quiet late-night TV.",
+      "skip_if": "You want the very best noise cancelling, or you would rather buy from Walmart directly than from a marketplace seller.",
+      "related": [
+        "sony-wh-1000xm6-bestbuy",
+        "apple-airpods-max-2-walmart",
+        "marshall-emberton-iii-bestbuy"
+      ]
+    },
+    {
+      "id": "ninja-luxe-cafe-premier-bestbuy",
+      "title": "Ninja Luxe Café Premier Series 3-in-1 Espresso, Coffee and Cold Brew Machine",
+      "short_name": "Ninja Luxe Café",
+      "hook": "All-in-One Espresso Bar",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/ninja-luxe-cafe-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-and-scale-and-hands-free-frother-stainless-steel/JXJVXGVH8Q",
+      "category": "home",
+      "blurb": "Espresso, drip-style coffee and cold brew from one machine, with a built-in grinder, scale and hands-free frother. It's in Best Buy's Cyber Week sale through December 6, sold by Best Buy.",
+      "label": "Ends Dec 6",
+      "added": "2026-12-03",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
+      "price": 499.99,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Best Buy has the stainless-steel Ninja Luxe Café Premier Series at $499.99 in its Cyber Week sale, against a comparable value of $599.99. The page says it is sold by Best Buy, and the sale banner says Cyber Week deals end Sunday, December 6.",
+        "This is a machine for a household that drinks coffee several ways. It pulls espresso, brews a regular cup and makes cold brew, and it has its own grinder, a built-in scale that weighs the grounds for you, and a frother that steams milk without you holding the jug. For someone who has wanted a café drink at home but finds a separate grinder, scale and espresso machine too fiddly, that all-in-one setup is the point.",
+        "Before you buy, measure the counter: with a grinder and bean hopper on top, it is a big appliance. Make sure the listing says Premier Series in stainless steel; Ninja sells other Luxe Café models at different prices. Best Buy is the seller, so its return policy applies, and holiday purchases usually get extra time; check the dates on the page.",
+        "If you only drink regular coffee, this is more machine than you need, and a drip maker or pod machine will cost far less. For a different big kitchen gift, the KitchenAid bowl-lift stand mixer is also in Best Buy's Cyber Week sale, and the Instant Pot RIO at Walmart suits someone who cooks more than they brew."
+      ],
+      "who_for": "Coffee drinkers who want espresso, regular coffee and cold brew from one machine with the grinding and weighing done for them.",
+      "skip_if": "You only drink plain drip coffee, or your counter has no room for a large machine.",
+      "related": [
+        "kitchenaid-5-5qt-bowl-lift-bestbuy",
+        "bissell-little-green-mini-bestbuy",
+        "lego-millennium-falcon-75375-walmart"
+      ]
+    },
+    {
+      "id": "ps5-dualsense-midnight-black-walmart",
+      "title": "PlayStation 5 DualSense Wireless Controller (Midnight Black)",
+      "short_name": "PS5 DualSense Controller",
+      "hook": "Second-Pad Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Sony-PS5-DualSense-Wireless-Controller-Midnight-Black/18288610344",
+      "category": "tech",
+      "blurb": "Sony's official PS5 controller in Midnight Black, sold by Walmart. An easy stocking-sized gift for any PS5 home that only has the controller that came in the box.",
+      "label": "Gift idea",
+      "added": "2026-12-03",
+      "expires": "2026-12-06",
+      "event": "holiday-gifts",
+      "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
+      "price": 54,
+      "price_checked": "2026-12-04",
+      "write_up": [
+        "Walmart has the official PlayStation 5 DualSense controller in Midnight Black at $54 this morning, down from a listed $74.99, and the page says it is sold and shipped by Walmart.com. NBC Select listed the same price in its Walmart round-up on December 1, and it has held since. There is no announced end date.",
+        "A second controller is one of the most useful gifts for a PS5 household. Most consoles ship with a single pad, so a second one means two people can play together, or one can charge while the other is in use. The DualSense also works with PCs and Macs, and with phones for cloud and remote play.",
+        "Before you buy, check that the listing is the official Sony DualSense and not the more expensive DualSense Edge or a third-party pad. Midnight Black is one of several colours, and they are often priced differently, so look at the final price after picking a colour. Walmart is the seller, so its standard returns apply; electronics windows can be shorter than Walmart's usual policy, so read the page.",
+        "If the gamer already has two controllers, a good headset makes a better gift; the Sony WH-1000XM6 at Best Buy and the AirPods Max 2 at Walmart are on our site for music and travel rather than gaming. For a family gift that isn't a screen, the LEGO Millennium Falcon set at Walmart is still on sale."
+      ],
+      "who_for": "PS5 households that only have the controller from the box and want a second player or a spare.",
+      "skip_if": "The gamer already has two controllers or wants the pro-level DualSense Edge.",
+      "related": [
+        "apple-airpods-max-2-walmart",
+        "sony-wh-1000xm6-bestbuy",
+        "lego-millennium-falcon-75375-walmart"
+      ]
     }
   ]
 }
