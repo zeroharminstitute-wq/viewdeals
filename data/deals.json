@@ -1,4 +1,215 @@
 {
-  "updated": "2026-12-04",
-  "deals": []
+  "updated": "2026-12-09",
+  "deals": [
+    {
+      "id": "apple-airpods-pro-3-walmart-dec",
+      "product": "apple-airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "short_name": "AirPods Pro 3",
+      "hook": "ANC Earbuds Gift Pick",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "category": "tech",
+      "blurb": "Apple's current noise-cancelling earbuds, sold and shipped by Walmart. A safe gift for any iPhone owner, and Walmart's holiday return window runs to January 31.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "price": 149,
+      "price_checked": "2026-12-09",
+      "write_up": [
+        "Walmart has AirPods Pro 3 at $149 this morning, against a listed was-price of $249. It sits near the top of Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com. When we last listed these earbuds at Walmart, on December 1, they were $199, so today's price is $50 below what we saw a week ago.",
+        "These are Apple's current in-ear noise-cancelling earbuds. They pair instantly with an iPhone, switch between Apple devices on the same account, and support Transparency mode for hearing traffic or announcements without taking them out. For anyone already in Apple's world, they are the easiest earbuds to live with.",
+        "They suit iPhone owners who want strong noise cancelling in a pocketable case. Android users should skip them: many of the best features depend on an Apple device, and Android-first earbuds will do more for them. If you only want simple Apple earbuds without the in-ear seal, AirPods 4 are a cheaper route, and if you'd rather have over-ear headphones, Best Buy's deal of the day on Beats Studio Pro is on our site today.",
+        "Before you buy, check the listing says AirPods Pro 3, not AirPods Pro 2, which Walmart still sells in places. Make sure you are buying the Walmart.com offer and not one of the resold offers further down the page, which can be cheaper but are not new from Walmart. The page shows free holiday returns until January 31, which makes these a low-risk early gift."
+      ],
+      "who_for": "iPhone owners who want strong noise cancelling in small earbuds, or anyone buying for one.",
+      "skip_if": "You use Android; much of what makes AirPods Pro good depends on an Apple device.",
+      "related": [
+        "beats-studio-pro-bestbuy",
+        "samsung-85-m70hb-walmart",
+        "toniebox-2-bluey-walmart-dec"
+      ]
+    },
+    {
+      "id": "samsung-85-m70hb-walmart",
+      "title": "Samsung 85\" Class M70HB Mini LED 4K Smart TV (2026, UN85M70HBFXZA)",
+      "short_name": "Samsung 85in M70HB",
+      "hook": "Huge Mini LED Screen",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
+      "category": "tech",
+      "blurb": "An 85-inch 2026 Samsung TV with a Mini LED backlight, sold and shipped by Walmart. A very large screen from a major brand for a big living room or a basement den.",
+      "label": "Rollback",
+      "featured": true,
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "source": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
+      "price": 798,
+      "price_checked": "2026-12-09",
+      "write_up": [
+        "Walmart has Samsung's 85-inch M70HB, a 2026 model, on Rollback at $798 this morning, down from a listed $998. The product page says it is sold and shipped by Walmart.com, with free shipping and free holiday returns until January 31.",
+        "The draw is size from a brand you know. Mini LED backlighting uses many small lights behind the panel, which usually gives better brightness and contrast control than an ordinary LED TV at this size. It runs Samsung's Tizen smart TV system, so the usual streaming apps are built in and you won't need a separate streaming stick.",
+        "It suits a large living room, a basement den or anyone who sits far from the screen and wants it to fill the wall. Skip it if your room is small; at normal couch distances in a small room, a 65-inch set is easier on the eyes and on the wallet. It is also not an OLED: if you watch mostly in a dark room and care most about deep blacks, an OLED is the better (and much pricier) choice.",
+        "Before you buy, measure the wall or stand: an 85-inch TV is close to 75 inches wide, and you'll want a stand rated for its weight or a proper wall mount. Check the model number ends in M70HBFXZA and that the size selector reads 85 inches, since the same listing covers smaller sizes at different prices. Plan for delivery, too: a box this big is hard to fit in most cars."
+      ],
+      "who_for": "Anyone with a big room who wants an 85-inch screen from a major brand without paying premium-TV money.",
+      "skip_if": "Your room is small or you mostly watch in the dark and want OLED-level black levels.",
+      "related": [
+        "apple-airpods-pro-3-walmart-dec",
+        "beats-studio-pro-bestbuy",
+        "ninja-slushi-fs300-walmart-dec"
+      ]
+    },
+    {
+      "id": "beats-studio-pro-bestbuy",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8",
+      "category": "tech",
+      "blurb": "Best Buy's deal of the day: Beats' over-ear noise-cancelling headphones in Duotone Gray. They work with both iPhone and Android, and the deal ends tonight.",
+      "label": "Ends today",
+      "added": "2026-12-09",
+      "expires": "2026-12-09",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
+      "price": 129.99,
+      "price_checked": "2026-12-09"
+    },
+    {
+      "id": "ninja-slushi-fs300-walmart-dec",
+      "product": "ninja-slushi-fs300",
+      "title": "Ninja SLUSHi 72-Oz Frozen Drink Machine (FS300, Gray)",
+      "short_name": "Ninja SLUSHi",
+      "hook": "Frozen Drinks at Home",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
+      "category": "home",
+      "blurb": "Ninja's countertop slush machine, sold by Walmart. It freezes drinks without ice or blending, so a gift for the family that wants slushies or frozen cocktails at home.",
+      "label": "Gift idea",
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
+      "price": 199,
+      "price_checked": "2026-12-09",
+      "write_up": [
+        "Walmart has the gray Ninja SLUSHi (model FS300) on Rollback at $199 today, against a listed $249. It is sold and shipped by Walmart.com, and the page shows free 90-day returns. That matches the price we recorded at Walmart on November 25, so this is the same deal that ran over Black Friday week, back again.",
+        "The SLUSHi is a countertop machine that chills drinks inside its own vessel rather than crushing ice. You pour in juice, soda, coffee or a cocktail mix, pick a preset, and it churns the liquid until it turns to slush. Ninja says it can keep drinks frozen for up to 12 hours, which makes it a party machine as much as a kitchen one.",
+        "It suits families with kids who love slushies, and hosts who make frozen drinks for a crowd. Skip it if counter space is tight or you'd use it twice a year: it is a big, single-purpose appliance, and a good blender makes smoothies and frozen drinks too. If the person you're buying for wants a more everyday kitchen helper, the Bissell Little Green cleaner and Shark Navigator vacuum on our site today are more practical gifts.",
+        "Before you buy, check the model reads FS300 and the color is the one you want; Walmart lists other SLUSHi colors on separate pages, some sold by marketplace sellers. Keep the box and accessories until after the holidays in case it goes back."
+      ],
+      "who_for": "Families and hosts who want slushies and frozen drinks on tap at home.",
+      "skip_if": "Counter space is tight or a blender already covers the frozen drinks you make.",
+      "related": [
+        "shark-navigator-nv380-walmart",
+        "bissell-little-green-3369-walmart",
+        "toniebox-2-bluey-walmart-dec"
+      ]
+    },
+    {
+      "id": "shark-navigator-nv380-walmart",
+      "title": "Shark Navigator Lift-Away Upright Vacuum, Pet Friendly (NV380, Teal)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
+      "category": "home",
+      "blurb": "Shark's long-running corded upright, sold by Walmart, with a pod that lifts off for stairs and furniture. A dependable vacuum for pet hair that doesn't need charging.",
+      "label": "Rollback",
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
+      "price": 118,
+      "price_checked": "2026-12-09"
+    },
+    {
+      "id": "bissell-little-green-3369-walmart",
+      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+      "category": "home",
+      "blurb": "Bissell's compact spot cleaner for carpets, couches and car seats, sold by Walmart. Handy for pet accidents and the holiday spills that come with guests.",
+      "label": "Rollback",
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "source": "https://www.walmart.com/shop/deals",
+      "price": 74.62,
+      "price_checked": "2026-12-09"
+    },
+    {
+      "id": "toniebox-2-bluey-walmart-dec",
+      "product": "toniebox-2-bluey-starter-set",
+      "title": "tonies Toniebox 2 Starter Set with Bluey (Sky Blue)",
+      "short_name": "Toniebox 2 Bluey Set",
+      "hook": "Screen-Free Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+      "category": "toys",
+      "blurb": "The second-generation Toniebox with a Bluey figure, sold by Walmart. Kids put a figure on top to play stories and songs, with no screen and no phone needed.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+      "price": 109,
+      "price_checked": "2026-12-09",
+      "write_up": [
+        "Walmart has the Toniebox 2 starter set with a Bluey Tonie, in Sky Blue, on Rollback at $109 today, down from a listed $149.99. It is sold and shipped by Walmart.com, with free 90-day returns. To be straight about it: our own record shows this set at $99.97 at Walmart on November 27, so it was a little cheaper over Black Friday. If you missed that, this is still well under the list price with two weeks to go before Christmas.",
+        "The Toniebox is a soft, padded speaker cube for young children. They put a character figure, called a Tonie, on top and it plays that character's stories or songs; they squeeze the ears for volume and tip the box to skip. Version 2 adds Tonieplay interactive games and bedtime features that parents can set from the app.",
+        "It suits kids from about three upward and parents who want listening time without a tablet. Skip it if the child already has a first-generation Toniebox: the figures they own still matter more than the box, and extra Tonies may be the better gift. Families who'd rather build something together can look at the LEGO Pokémon Mewtwo set on our site today.",
+        "Before you buy, check the listing says Toniebox 2 and includes the Bluey Tonie; Walmart has several Toniebox 2 bundles in different colors and age groups. Setup needs Wi-Fi and the tonies app once, so if it's a gift, it is worth unboxing and connecting it before the big morning."
+      ],
+      "who_for": "Parents of kids aged three and up who want screen-free stories and songs the child can run alone.",
+      "skip_if": "The child already has a first-generation Toniebox; more Tonie figures are the better gift.",
+      "related": [
+        "lego-pokemon-mewtwo-lab-walmart",
+        "apple-airpods-pro-3-walmart-dec",
+        "ninja-slushi-fs300-walmart-dec"
+      ]
+    },
+    {
+      "id": "lego-pokemon-mewtwo-lab-walmart",
+      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+      "category": "toys",
+      "blurb": "A LEGO SMART Play Pokémon set with a brick-built Mewtwo, sold by Walmart. It works with the SMART Brick from the Pikachu starter set, so it's a good add-on for kids who have one.",
+      "label": "Gift idea",
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals",
+      "price": 56,
+      "price_checked": "2026-12-09"
+    },
+    {
+      "id": "crocs-baya-clogs-walmart",
+      "title": "Crocs Adult Baya Clogs",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Crocs-Adult-Baya-Clogs/19887514383",
+      "category": "fashion",
+      "blurb": "Crocs' Baya clog, a vented take on the Classic, sold by Walmart and marked down in several colors. Easy stocking-stuffer shoes; price varies by color and size.",
+      "label": "Stocking stuffer",
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/savings/clothing-and-accessories"
+    },
+    {
+      "id": "wyze-battery-doorbell-walmart",
+      "title": "Wyze Battery Video Doorbell with 1 Month Cam Plus",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Wyze-Battery-Video-Doorbell-Wireless-Security-Camera-HD-Plus-1-Month-Cam-Plus/17867219802",
+      "category": "smart-home",
+      "blurb": "Wyze's battery video doorbell, sold by Walmart. Its tall head-to-toe view shows packages on the step, and it can run on battery or on existing doorbell wiring.",
+      "label": "Rollback",
+      "added": "2026-12-09",
+      "expires": "2026-12-12",
+      "source": "https://www.walmart.com/shop/savings/electronics",
+      "price": 49.98,
+      "price_checked": "2026-12-09"
+    }
+  ]
 }

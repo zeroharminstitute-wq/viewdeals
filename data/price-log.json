@@ -72,6 +72,12 @@
           "retailer": "walmart",
           "price": 199,
           "deal": "apple-airpods-pro-3-walmart"
+        },
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec"
         }
       ]
     },
@@ -152,6 +158,28 @@
           "retailer": "walmart",
           "price": 129,
           "deal": "beats-solo-4-walmart"
+        }
+      ]
+    },
+    "beats-studio-pro-bestbuy": {
+      "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
+      "points": [
+        {
+          "date": "2026-12-09",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "beats-studio-pro-bestbuy"
+        }
+      ]
+    },
+    "bissell-little-green-3369-walmart": {
+      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
+      "points": [
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 74.62,
+          "deal": "bissell-little-green-3369-walmart"
         }
       ]
     },
@@ -636,6 +664,17 @@
         }
       ]
     },
+    "lego-pokemon-mewtwo-lab-walmart": {
+      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
+      "points": [
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 56,
+          "deal": "lego-pokemon-mewtwo-lab-walmart"
+        }
+      ]
+    },
     "lego-pokemon-pikachu-training-house-walmart": {
       "title": "LEGO Pokémon Pikachu Set",
       "points": [
@@ -810,6 +849,12 @@
           "retailer": "walmart",
           "price": 199,
           "deal": "ninja-slushi-fs300"
+        },
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "ninja-slushi-fs300-walmart-dec"
         }
       ]
     },
@@ -973,6 +1018,17 @@
         }
       ]
     },
+    "samsung-85-m70hb-walmart": {
+      "title": "Samsung 85in M70HB",
+      "points": [
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 798,
+          "deal": "samsung-85-m70hb-walmart"
+        }
+      ]
+    },
     "samsung-gas-range-nx60a6511sg-bestbuy": {
       "title": "Samsung 30\" 5-Burner 6.0 cu. ft. Gas Range with Air Fry (NX60A6511SG)",
       "points": [
@@ -1072,6 +1128,17 @@
           "retailer": "walmart",
           "price": 124.99,
           "deal": "shark-navigator-nv360-walmart"
+        }
+      ]
+    },
+    "shark-navigator-nv380-walmart": {
+      "title": "Shark Navigator Lift-Away Upright Vacuum, Pet Friendly (NV380, Teal)",
+      "points": [
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 118,
+          "deal": "shark-navigator-nv380-walmart"
         }
       ]
     },
@@ -1191,6 +1258,12 @@
           "retailer": "walmart",
           "price": 99.97,
           "deal": "toniebox-2-bluey-starter-set"
+        },
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "toniebox-2-bluey-walmart-dec"
         }
       ]
     },
@@ -1202,6 +1275,17 @@
           "retailer": "walmart",
           "price": 59.99,
           "deal": "ue-wonderboom-4"
+        }
+      ]
+    },
+    "wyze-battery-doorbell-walmart": {
+      "title": "Wyze Battery Video Doorbell with 1 Month Cam Plus",
+      "points": [
+        {
+          "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 49.98,
+          "deal": "wyze-battery-doorbell-walmart"
         }
       ]
     }

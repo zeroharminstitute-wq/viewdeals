@@ -5,5 +5,116 @@
  "feed_url": "https://viewdeals.com/feed.json",
  "description": "Hand-picked deals, refreshed every day.",
  "language": "en-US",
- "items": []
+ "items": [
+  {
+   "id": "https://viewdeals.com/deals/apple-airpods-pro-3-walmart-dec/",
+   "url": "https://viewdeals.com/deals/apple-airpods-pro-3-walmart-dec/",
+   "external_url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+   "title": "Apple AirPods Pro 3",
+   "content_text": "Apple’s current noise-cancelling earbuds, sold and shipped by Walmart. A safe gift for any iPhone owner, and Walmart’s holiday return window runs to January 31.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/samsung-85-m70hb-walmart/",
+   "url": "https://viewdeals.com/deals/samsung-85-m70hb-walmart/",
+   "external_url": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
+   "title": "Samsung 85” Class M70HB Mini LED 4K Smart TV (2026, UN85M70HBFXZA)",
+   "content_text": "An 85-inch 2026 Samsung TV with a Mini LED backlight, sold and shipped by Walmart. A very large screen from a major brand for a big living room or a basement den.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/toniebox-2-bluey-walmart-dec/",
+   "url": "https://viewdeals.com/deals/toniebox-2-bluey-walmart-dec/",
+   "external_url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+   "title": "tonies Toniebox 2 Starter Set with Bluey (Sky Blue)",
+   "content_text": "The second-generation Toniebox with a Bluey figure, sold by Walmart. Kids put a figure on top to play stories and songs, with no screen and no phone needed.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
+   "id": "viewdeals-beats-studio-pro-bestbuy",
+   "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8",
+   "external_url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8",
+   "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
+   "content_text": "Best Buy’s deal of the day: Beats’ over-ear noise-cancelling headphones in Duotone Gray. They work with both iPhone and Android, and the deal ends tonight.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/ninja-slushi-fs300-walmart-dec/",
+   "url": "https://viewdeals.com/deals/ninja-slushi-fs300-walmart-dec/",
+   "external_url": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
+   "title": "Ninja SLUSHi 72-Oz Frozen Drink Machine (FS300, Gray)",
+   "content_text": "Ninja’s countertop slush machine, sold by Walmart. It freezes drinks without ice or blending, so a gift for the family that wants slushies or frozen cocktails at home.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-shark-navigator-nv380-walmart",
+   "url": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
+   "external_url": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
+   "title": "Shark Navigator Lift-Away Upright Vacuum, Pet Friendly (NV380, Teal)",
+   "content_text": "Shark’s long-running corded upright, sold by Walmart, with a pod that lifts off for stairs and furniture. A dependable vacuum for pet hair that doesn’t need charging.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-bissell-little-green-3369-walmart",
+   "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+   "external_url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+   "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
+   "content_text": "Bissell’s compact spot cleaner for carpets, couches and car seats, sold by Walmart. Handy for pet accidents and the holiday spills that come with guests.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-lego-pokemon-mewtwo-lab-walmart",
+   "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+   "external_url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+   "title": "LEGO Pokémon SMART Play: Mewtwo’s Lab Break (72163)",
+   "content_text": "A LEGO SMART Play Pokémon set with a brick-built Mewtwo, sold by Walmart. It works with the SMART Brick from the Pikachu starter set, so it’s a good add-on for kids who have one.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
+   "id": "viewdeals-crocs-baya-clogs-walmart",
+   "url": "https://www.walmart.com/ip/Crocs-Adult-Baya-Clogs/19887514383",
+   "external_url": "https://www.walmart.com/ip/Crocs-Adult-Baya-Clogs/19887514383",
+   "title": "Crocs Adult Baya Clogs",
+   "content_text": "Crocs’ Baya clog, a vented take on the Classic, sold by Walmart and marked down in several colors. Easy stocking-stuffer shoes; price varies by color and size.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Fashion"
+   ]
+  },
+  {
+   "id": "viewdeals-wyze-battery-doorbell-walmart",
+   "url": "https://www.walmart.com/ip/Wyze-Battery-Video-Doorbell-Wireless-Security-Camera-HD-Plus-1-Month-Cam-Plus/17867219802",
+   "external_url": "https://www.walmart.com/ip/Wyze-Battery-Video-Doorbell-Wireless-Security-Camera-HD-Plus-1-Month-Cam-Plus/17867219802",
+   "title": "Wyze Battery Video Doorbell with 1 Month Cam Plus",
+   "content_text": "Wyze’s battery video doorbell, sold by Walmart. Its tall head-to-toe view shows packages on the step, and it can run on battery or on existing doorbell wiring.",
+   "date_published": "2026-12-09T06:00:00Z",
+   "tags": [
+    "Smart Home"
+   ]
+  }
+ ]
 }
