@@ -1855,6 +1855,21 @@
       "source": "https://www.walmart.com/shop/deals",
       "price": 49.97,
       "price_checked": "2026-12-04"
+    },
+    {
+      "id": "beats-studio-pro-bestbuy",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8",
+      "category": "tech",
+      "blurb": "Best Buy's deal of the day: Beats' over-ear noise-cancelling headphones in Duotone Gray. They work with both iPhone and Android, and the deal ends tonight.",
+      "label": "Ends today",
+      "added": "2026-12-09",
+      "expires": "2026-12-09",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
+      "price": 129.99,
+      "price_checked": "2026-12-09"
     }
   ]
 }

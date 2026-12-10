@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "deals": [
     {
       "id": "apple-airpods-pro-3-walmart-dec",
@@ -18,7 +18,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
       "price": 149,
-      "price_checked": "2026-12-09",
+      "price_checked": "2026-12-10",
       "write_up": [
         "Walmart has AirPods Pro 3 at $149 this morning, against a listed was-price of $249. It sits near the top of Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com. When we last listed these earbuds at Walmart, on December 1, they were $199, so today's price is $50 below what we saw a week ago.",
         "These are Apple's current in-ear noise-cancelling earbuds. They pair instantly with an iPhone, switch between Apple devices on the same account, and support Transparency mode for hearing traffic or announcements without taking them out. For anyone already in Apple's world, they are the easiest earbuds to live with.",
@@ -48,7 +48,7 @@
       "expires": "2026-12-12",
       "source": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
       "price": 798,
-      "price_checked": "2026-12-09",
+      "price_checked": "2026-12-10",
       "write_up": [
         "Walmart has Samsung's 85-inch M70HB, a 2026 model, on Rollback at $798 this morning, down from a listed $998. The product page says it is sold and shipped by Walmart.com, with free shipping and free holiday returns until January 31.",
         "The draw is size from a brand you know. Mini LED backlighting uses many small lights behind the panel, which usually gives better brightness and contrast control than an ordinary LED TV at this size. It runs Samsung's Tizen smart TV system, so the usual streaming apps are built in and you won't need a separate streaming stick.",
@@ -62,21 +62,6 @@
         "beats-studio-pro-bestbuy",
         "ninja-slushi-fs300-walmart-dec"
       ]
-    },
-    {
-      "id": "beats-studio-pro-bestbuy",
-      "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8",
-      "category": "tech",
-      "blurb": "Best Buy's deal of the day: Beats' over-ear noise-cancelling headphones in Duotone Gray. They work with both iPhone and Android, and the deal ends tonight.",
-      "label": "Ends today",
-      "added": "2026-12-09",
-      "expires": "2026-12-09",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
-      "price": 129.99,
-      "price_checked": "2026-12-09"
     },
     {
       "id": "ninja-slushi-fs300-walmart-dec",
@@ -94,7 +79,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
       "price": 199,
-      "price_checked": "2026-12-09",
+      "price_checked": "2026-12-10",
       "write_up": [
         "Walmart has the gray Ninja SLUSHi (model FS300) on Rollback at $199 today, against a listed $249. It is sold and shipped by Walmart.com, and the page shows free 90-day returns. That matches the price we recorded at Walmart on November 25, so this is the same deal that ran over Black Friday week, back again.",
         "The SLUSHi is a countertop machine that chills drinks inside its own vessel rather than crushing ice. You pour in juice, soda, coffee or a cocktail mix, pick a preset, and it churns the liquid until it turns to slush. Ninja says it can keep drinks frozen for up to 12 hours, which makes it a party machine as much as a kitchen one.",
@@ -121,7 +106,7 @@
       "expires": "2026-12-12",
       "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
       "price": 118,
-      "price_checked": "2026-12-09"
+      "price_checked": "2026-12-10"
     },
     {
       "id": "bissell-little-green-3369-walmart",
@@ -135,7 +120,7 @@
       "expires": "2026-12-12",
       "source": "https://www.walmart.com/shop/deals",
       "price": 74.62,
-      "price_checked": "2026-12-09"
+      "price_checked": "2026-12-10"
     },
     {
       "id": "toniebox-2-bluey-walmart-dec",
@@ -154,7 +139,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
       "price": 109,
-      "price_checked": "2026-12-09",
+      "price_checked": "2026-12-10",
       "write_up": [
         "Walmart has the Toniebox 2 starter set with a Bluey Tonie, in Sky Blue, on Rollback at $109 today, down from a listed $149.99. It is sold and shipped by Walmart.com, with free 90-day returns. To be straight about it: our own record shows this set at $99.97 at Walmart on November 27, so it was a little cheaper over Black Friday. If you missed that, this is still well under the list price with two weeks to go before Christmas.",
         "The Toniebox is a soft, padded speaker cube for young children. They put a character figure, called a Tonie, on top and it plays that character's stories or songs; they squeeze the ears for volume and tip the box to skip. Version 2 adds Tonieplay interactive games and bedtime features that parents can set from the app.",
@@ -182,7 +167,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/shop/deals",
       "price": 56,
-      "price_checked": "2026-12-09"
+      "price_checked": "2026-12-10"
     },
     {
       "id": "crocs-baya-clogs-walmart",
@@ -209,7 +194,173 @@
       "expires": "2026-12-12",
       "source": "https://www.walmart.com/shop/savings/electronics",
       "price": 49.98,
-      "price_checked": "2026-12-09"
+      "price_checked": "2026-12-10"
+    },
+    {
+      "id": "sony-wh-1000xm6-bestbuy-dec",
+      "product": "sony-wh-1000xm6-bestbuy",
+      "title": "Sony WH-1000XM6 Wireless Noise Cancelling Headphones (Black)",
+      "short_name": "Sony WH-1000XM6",
+      "hook": "Cyber Week Price Is Back",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF",
+      "category": "tech",
+      "blurb": "Sony's current flagship noise-cancelling headphones are back at the price Best Buy charged over Cyber Week. Best Buy's holiday deals end tonight, so this is a today-only call.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF",
+      "price": 348,
+      "price_checked": "2026-12-10",
+      "write_up": [
+        "Best Buy has the black Sony WH-1000XM6 at $348 today, $110 under the $458 it shows as the regular price. That is the same price we recorded at Best Buy on December 2, 3 and 4, during Cyber Week, so if you missed it then, this is the second chance. Best Buy's banner says its current holiday deals end December 10, so treat this as a one-day window.",
+        "The XM6 is Sony's current top model, the successor to the long-popular XM5. Its strengths are the ones people buy Sony for: strong noise cancelling, long battery life, a comfortable fit for long flights, and a case it now folds into. It works with iPhone and Android alike.",
+        "It suits commuters, frequent flyers and anyone who works in a noisy home or office. Skip it if the person you're buying for lives in the Apple world and switches between an iPhone, iPad and Mac all day; the AirPods Pro 3 at Walmart on our site do that switching more smoothly and fit in a pocket.",
+        "Before you buy, check the listing says WH-1000XM6 and not XM5, which Best Buy also sells, and pick the color you want. Make sure it's sold by Best Buy rather than a marketplace seller, and check the return window on the page before you wrap it."
+      ],
+      "who_for": "Commuters and frequent flyers who want top-tier noise cancelling in an over-ear pair.",
+      "skip_if": "They live in Apple's world and would rather have earbuds that switch between devices on their own.",
+      "related": [
+        "apple-airpods-pro-3-walmart-dec",
+        "ipad-air-11-m4-bestbuy",
+        "samsung-85-m70hb-walmart"
+      ]
+    },
+    {
+      "id": "ipad-air-11-m4-bestbuy",
+      "title": "Apple 11-inch iPad Air (M4, Wi-Fi, 128GB, Space Gray)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/apple-11-inch-ipad-air-m4-chip-wi-fi-128gb-space-gray/JJGCQYCTW2",
+      "category": "tech",
+      "blurb": "The current iPad Air with Apple's M4 chip, part of Best Buy's Apple sale that ends tonight. A strong gift for a student or anyone who has outgrown a basic iPad.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/searchpage.jsp?st=ipad+air+m4+11+inch",
+      "price": 599,
+      "price_checked": "2026-12-10"
+    },
+    {
+      "id": "logitech-mk850-bestbuy",
+      "title": "Logitech MK850 Performance Wireless Keyboard and Mouse Combo",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/logitech-mk850-performance-full-size-wireless-membrane-keyboard-and-mouse-combo-for-pc-and-mac-black/J7H7ZYCFZQ",
+      "category": "tech",
+      "blurb": "A full-size Logitech keyboard and mouse that pair with up to three devices and switch at a button press. It's a Day 10 pick in Best Buy's 24 Days of Deals, so it ends tonight.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/searchpage.jsp?st=logitech+mk850",
+      "price": 59.99,
+      "price_checked": "2026-12-10"
+    },
+    {
+      "id": "dyson-v15-detect-dok-bestbuy",
+      "title": "Dyson V15 Detect + Dok Cordless Vacuum (Yellow/Nickel)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/dyson-v15-detect-dok-newest-model-cordless-vacuum-yellow-nickel/J3ZCSY25Y6",
+      "category": "home",
+      "blurb": "Dyson's laser-lit cordless vacuum with a charging dock, in Best Buy's holiday sale that ends tonight. Worth a look for homes with pets or lots of hard floors.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/dyson-v15-detect-dok-newest-model-cordless-vacuum-yellow-nickel/J3ZCSY25Y6",
+      "price": 549.99,
+      "price_checked": "2026-12-10"
+    },
+    {
+      "id": "oral-b-io-series-6-walmart",
+      "title": "Oral-B iO Series 6 Electric Toothbrush (Black Lava)",
+      "short_name": "Oral-B iO Series 6",
+      "hook": "Smart Brush Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Oral-B-iO-Series-6-Electric-Toothbrush-with-1-Brush-Head-Black-Lava-for-Adults-Children-3/663760398",
+      "category": "beauty",
+      "blurb": "A mid-range model in Oral-B's iO line, on Rollback and sold by Walmart. It gets the quiet magnetic motor and pressure warning of the pricier iO brushes without paying for extras most people skip.",
+      "label": "Rollback",
+      "added": "2026-12-10",
+      "expires": "2026-12-13",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Oral-B-iO-Series-6-Electric-Toothbrush-with-1-Brush-Head-Black-Lava-for-Adults-Children-3/663760398",
+      "price": 119.97,
+      "price_checked": "2026-12-10",
+      "write_up": [
+        "Walmart has the Oral-B iO Series 6 in Black Lava on Rollback at $119.97 today, against a listed $147.99. It is sold and shipped by Walmart.com and comes with one brush head. This is the first time we've tracked this model, so we can't tell you how it compares with earlier prices; what we can say is that it sits in the middle of the iO range, below the Series 9 and 10 that carry most of the marketing.",
+        "Every iO brush uses Oral-B's magnetic drive, which is noticeably quieter and smoother than older Oral-B models, and a light that warns you when you press too hard. The Series 6 adds several cleaning modes and a small display. Those are the features most people use every day; the extras on the top models, such as more modes and a fancier charging case, matter less.",
+        "It suits someone still using a manual toothbrush or an older electric one, and it's a practical gift that gets used twice a day. Skip it if the person is happy with a basic brush, or if replacement heads are a sticking point: iO heads cost more than standard Oral-B heads and don't fit older Oral-B handles.",
+        "Before you buy, check the listing says iO Series 6 and the color you want, and that Walmart.com is the seller rather than a marketplace store. Toothbrushes often have stricter return rules once opened, so read the return terms on the page. For a smaller grooming gift, the Philips OneBlade 360 Face on our site today is a stocking-stuffer option."
+      ],
+      "who_for": "Someone ready to move up from a manual or older electric toothbrush.",
+      "skip_if": "They're happy with a basic brush or don't want to pay more for iO-only replacement heads.",
+      "related": [
+        "philips-oneblade-360-face-walmart",
+        "solo-stove-mesa-xl-walmart",
+        "toniebox-2-bluey-walmart-dec"
+      ]
+    },
+    {
+      "id": "philips-oneblade-360-face-walmart",
+      "title": "Philips OneBlade 360 Face Hybrid Trimmer and Shaver (QP2724/70)",
+      "short_name": "Philips OneBlade 360 Face",
+      "hook": "Stocking Stuffer",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Philips-Norelco-Oneblade-360-Face-Hybrid-Electric-Trimmer-and-Shaver-QP2724-70/1218599001",
+      "category": "beauty",
+      "blurb": "Philips' OneBlade trims, edges and shaves with one tool, wet or dry. This Face version with a 5-in-1 comb is on Rollback at Walmart and small enough for a stocking.",
+      "label": "Stocking stuffer",
+      "added": "2026-12-10",
+      "expires": "2026-12-13",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Philips-Norelco-Oneblade-360-Face-Hybrid-Electric-Trimmer-and-Shaver-QP2724-70/1218599001",
+      "price": 29.96,
+      "price_checked": "2026-12-10",
+      "write_up": [
+        "Walmart has the Philips OneBlade 360 Face (model QP2724/70) on Rollback at $29.96 today, against a listed $39.96. It is sold and shipped by Walmart.com. It's a small price for a tool that does three jobs, which is why it works as a stocking stuffer rather than a main present.",
+        "The OneBlade isn't a traditional foil shaver or a clipper. It has a single small blade that moves quickly behind a guard, so it can trim stubble to an even length, line up the edges of a beard and take hair down close to the skin, without the nicks of a razor. The 360 blade flexes to follow the jaw, and this kit includes a 5-in-1 adjustable comb. It works wet or dry, so it can be used in the shower.",
+        "It suits anyone who keeps stubble or a short beard, and people with sensitive skin who find razors irritating. Skip it if the person wants a baby-smooth shave every morning; a foil or rotary shaver gets closer. It's also not built for long beards or head hair.",
+        "Before you buy, check the model number. Walmart lists several OneBlade versions, including Face + Body kits with extra combs and a body guard, which cost a little more and suit someone who grooms more than their face. Replacement blades are sold separately and need changing every few months. For a bigger grooming gift, compare the Oral-B iO Series 6 on our site today."
+      ],
+      "who_for": "Anyone with stubble or a short beard who wants one tool to trim, edge and shave.",
+      "skip_if": "They want the closest possible daily shave, or need a clipper for long hair.",
+      "related": [
+        "oral-b-io-series-6-walmart",
+        "crocs-baya-clogs-walmart",
+        "lego-pokemon-mewtwo-lab-walmart"
+      ]
+    },
+    {
+      "id": "solo-stove-mesa-xl-walmart",
+      "title": "Solo Stove Mesa XL Tabletop Fire Pit with Stand (Ash)",
+      "short_name": "Solo Stove Mesa XL",
+      "hook": "Tabletop Fire Pit Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Solo-Stove-Mesa-XL-Outdoor-Patio-Tabletop-Fire-Pit-with-Stand-Wood-or-Pellet-Bonfire-Ash/3911690869",
+      "category": "outdoors",
+      "blurb": "Solo Stove's largest tabletop fire pit, which burns wood or pellets, on Rollback and sold by Walmart. A patio gift that doesn't need a backyard-sized fire pit.",
+      "label": "Rollback",
+      "added": "2026-12-10",
+      "expires": "2026-12-13",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Solo-Stove-Mesa-XL-Outdoor-Patio-Tabletop-Fire-Pit-with-Stand-Wood-or-Pellet-Bonfire-Ash/3911690869",
+      "price": 69.97,
+      "price_checked": "2026-12-10",
+      "write_up": [
+        "Walmart has the Solo Stove Mesa XL in the Ash color on Rollback at $69.97 today, against a listed $99.97. It is sold and shipped by Walmart.com and comes with a stand. Other colors appear on the same page at slightly higher prices, so the Ash finish is the one to pick if price is the point.",
+        "The Mesa line is Solo Stove's tabletop fire pit: a small stainless steel burner that sits on a patio table and burns wood or pellets. It uses the same double-wall design as the company's larger Bonfire and Ranger pits, which pulls air in to burn the smoke off, so it puts out much less smoke than an open bowl. The XL is the biggest Mesa, and the stand lifts it off the table so the surface underneath stays cooler.",
+        "It suits people with a balcony, small patio or deck who want a fire to sit around but have no room for a full fire pit. It's also an easy gift for someone who already owns a bigger Solo Stove. Skip it if you're expecting real warmth for a group on a cold night: a tabletop fire is mainly for atmosphere, and a full-size pit throws far more heat.",
+        "Before you buy, check your building or HOA rules on open flames, especially on apartment balconies. Confirm the listing says Mesa XL, not the smaller Mesa, and that Walmart.com is the seller. You'll need pellets or small pieces of wood, which are sold separately."
+      ],
+      "who_for": "Someone with a small patio or balcony who wants a low-smoke fire to sit around.",
+      "skip_if": "Open flames aren't allowed where they live, or they want real heat for a group.",
+      "related": [
+        "oral-b-io-series-6-walmart",
+        "ninja-slushi-fs300-walmart-dec",
+        "samsung-85-m70hb-walmart"
+      ]
     }
   ]
 }

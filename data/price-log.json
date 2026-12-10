@@ -78,6 +78,12 @@
           "retailer": "walmart",
           "price": 149,
           "deal": "apple-airpods-pro-3-walmart-dec"
+        },
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec"
         }
       ]
     },
@@ -177,6 +183,12 @@
       "points": [
         {
           "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 74.62,
+          "deal": "bissell-little-green-3369-walmart"
+        },
+        {
+          "date": "2026-12-10",
           "retailer": "walmart",
           "price": 74.62,
           "deal": "bissell-little-green-3369-walmart"
@@ -324,6 +336,17 @@
           "retailer": "walmart",
           "price": 79,
           "deal": "delonghi-stilosa-walmart"
+        }
+      ]
+    },
+    "dyson-v15-detect-dok-bestbuy": {
+      "title": "Dyson V15 Detect + Dok Cordless Vacuum (Yellow/Nickel)",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "retailer": "bestbuy",
+          "price": 549.99,
+          "deal": "dyson-v15-detect-dok-bestbuy"
         }
       ]
     },
@@ -490,6 +513,17 @@
           "retailer": "walmart",
           "price": 89,
           "deal": "instant-pot-rio-6qt-walmart"
+        }
+      ]
+    },
+    "ipad-air-11-m4-bestbuy": {
+      "title": "Apple 11-inch iPad Air (M4, Wi-Fi, 128GB, Space Gray)",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "retailer": "bestbuy",
+          "price": 599,
+          "deal": "ipad-air-11-m4-bestbuy"
         }
       ]
     },
@@ -672,6 +706,12 @@
           "retailer": "walmart",
           "price": 56,
           "deal": "lego-pokemon-mewtwo-lab-walmart"
+        },
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 56,
+          "deal": "lego-pokemon-mewtwo-lab-walmart"
         }
       ]
     },
@@ -723,6 +763,17 @@
           "retailer": "bestbuy",
           "price": 1399.99,
           "deal": "lg-65-c6-oled-bestbuy"
+        }
+      ]
+    },
+    "logitech-mk850-bestbuy": {
+      "title": "Logitech MK850 Performance Wireless Keyboard and Mouse Combo",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "retailer": "bestbuy",
+          "price": 59.99,
+          "deal": "logitech-mk850-bestbuy"
         }
       ]
     },
@@ -855,6 +906,12 @@
           "retailer": "walmart",
           "price": 199,
           "deal": "ninja-slushi-fs300-walmart-dec"
+        },
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "ninja-slushi-fs300-walmart-dec"
         }
       ]
     },
@@ -878,6 +935,17 @@
           "retailer": "bestbuy",
           "price": 499.99,
           "deal": "nintendo-switch-2-mario-kart-world-bundle"
+        }
+      ]
+    },
+    "oral-b-io-series-6-walmart": {
+      "title": "Oral-B iO Series 6",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 119.97,
+          "deal": "oral-b-io-series-6-walmart"
         }
       ]
     },
@@ -947,6 +1015,17 @@
           "retailer": "walmart",
           "price": 23.99,
           "deal": "owala-freesip-24oz-walmart"
+        }
+      ]
+    },
+    "philips-oneblade-360-face-walmart": {
+      "title": "Philips OneBlade 360 Face",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 29.96,
+          "deal": "philips-oneblade-360-face-walmart"
         }
       ]
     },
@@ -1023,6 +1102,12 @@
       "points": [
         {
           "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 798,
+          "deal": "samsung-85-m70hb-walmart"
+        },
+        {
+          "date": "2026-12-10",
           "retailer": "walmart",
           "price": 798,
           "deal": "samsung-85-m70hb-walmart"
@@ -1139,6 +1224,12 @@
           "retailer": "walmart",
           "price": 118,
           "deal": "shark-navigator-nv380-walmart"
+        },
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 118,
+          "deal": "shark-navigator-nv380-walmart"
         }
       ]
     },
@@ -1150,6 +1241,17 @@
           "retailer": "bestbuy",
           "price": 89.99,
           "deal": "skullcandy-crusher-evo-bestbuy"
+        }
+      ]
+    },
+    "solo-stove-mesa-xl-walmart": {
+      "title": "Solo Stove Mesa XL",
+      "points": [
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 69.97,
+          "deal": "solo-stove-mesa-xl-walmart"
         }
       ]
     },
@@ -1190,6 +1292,12 @@
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy"
+        },
+        {
+          "date": "2026-12-10",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy-dec"
         }
       ]
     },
@@ -1264,6 +1372,12 @@
           "retailer": "walmart",
           "price": 109,
           "deal": "toniebox-2-bluey-walmart-dec"
+        },
+        {
+          "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "toniebox-2-bluey-walmart-dec"
         }
       ]
     },
@@ -1283,6 +1397,12 @@
       "points": [
         {
           "date": "2026-12-09",
+          "retailer": "walmart",
+          "price": 49.98,
+          "deal": "wyze-battery-doorbell-walmart"
+        },
+        {
+          "date": "2026-12-10",
           "retailer": "walmart",
           "price": 49.98,
           "deal": "wyze-battery-doorbell-walmart"
