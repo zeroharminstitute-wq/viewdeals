@@ -1870,6 +1870,82 @@
       "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
       "price": 129.99,
       "price_checked": "2026-12-09"
+    },
+    {
+      "id": "sony-wh-1000xm6-bestbuy-dec",
+      "product": "sony-wh-1000xm6-bestbuy",
+      "title": "Sony WH-1000XM6 Wireless Noise Cancelling Headphones (Black)",
+      "short_name": "Sony WH-1000XM6",
+      "hook": "Cyber Week Price Is Back",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF",
+      "category": "tech",
+      "blurb": "Sony's current flagship noise-cancelling headphones are back at the price Best Buy charged over Cyber Week. Best Buy's holiday deals end tonight, so this is a today-only call.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF",
+      "price": 348,
+      "price_checked": "2026-12-10",
+      "write_up": [
+        "Best Buy has the black Sony WH-1000XM6 at $348 today, $110 under the $458 it shows as the regular price. That is the same price we recorded at Best Buy on December 2, 3 and 4, during Cyber Week, so if you missed it then, this is the second chance. Best Buy's banner says its current holiday deals end December 10, so treat this as a one-day window.",
+        "The XM6 is Sony's current top model, the successor to the long-popular XM5. Its strengths are the ones people buy Sony for: strong noise cancelling, long battery life, a comfortable fit for long flights, and a case it now folds into. It works with iPhone and Android alike.",
+        "It suits commuters, frequent flyers and anyone who works in a noisy home or office. Skip it if the person you're buying for lives in the Apple world and switches between an iPhone, iPad and Mac all day; the AirPods Pro 3 at Walmart on our site do that switching more smoothly and fit in a pocket.",
+        "Before you buy, check the listing says WH-1000XM6 and not XM5, which Best Buy also sells, and pick the color you want. Make sure it's sold by Best Buy rather than a marketplace seller, and check the return window on the page before you wrap it."
+      ],
+      "who_for": "Commuters and frequent flyers who want top-tier noise cancelling in an over-ear pair.",
+      "skip_if": "They live in Apple's world and would rather have earbuds that switch between devices on their own.",
+      "related": [
+        "apple-airpods-pro-3-walmart-dec",
+        "ipad-air-11-m4-bestbuy",
+        "samsung-85-m70hb-walmart"
+      ]
+    },
+    {
+      "id": "ipad-air-11-m4-bestbuy",
+      "title": "Apple 11-inch iPad Air (M4, Wi-Fi, 128GB, Space Gray)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/apple-11-inch-ipad-air-m4-chip-wi-fi-128gb-space-gray/JJGCQYCTW2",
+      "category": "tech",
+      "blurb": "The current iPad Air with Apple's M4 chip, part of Best Buy's Apple sale that ends tonight. A strong gift for a student or anyone who has outgrown a basic iPad.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/searchpage.jsp?st=ipad+air+m4+11+inch",
+      "price": 599,
+      "price_checked": "2026-12-10"
+    },
+    {
+      "id": "logitech-mk850-bestbuy",
+      "title": "Logitech MK850 Performance Wireless Keyboard and Mouse Combo",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/logitech-mk850-performance-full-size-wireless-membrane-keyboard-and-mouse-combo-for-pc-and-mac-black/J7H7ZYCFZQ",
+      "category": "tech",
+      "blurb": "A full-size Logitech keyboard and mouse that pair with up to three devices and switch at a button press. It's a Day 10 pick in Best Buy's 24 Days of Deals, so it ends tonight.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/searchpage.jsp?st=logitech+mk850",
+      "price": 59.99,
+      "price_checked": "2026-12-10"
+    },
+    {
+      "id": "dyson-v15-detect-dok-bestbuy",
+      "title": "Dyson V15 Detect + Dok Cordless Vacuum (Yellow/Nickel)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/dyson-v15-detect-dok-newest-model-cordless-vacuum-yellow-nickel/J3ZCSY25Y6",
+      "category": "home",
+      "blurb": "Dyson's laser-lit cordless vacuum with a charging dock, in Best Buy's holiday sale that ends tonight. Worth a look for homes with pets or lots of hard floors.",
+      "label": "Ends today",
+      "added": "2026-12-10",
+      "expires": "2026-12-10",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/dyson-v15-detect-dok-newest-model-cordless-vacuum-yellow-nickel/J3ZCSY25Y6",
+      "price": 549.99,
+      "price_checked": "2026-12-10"
     }
   ]
 }

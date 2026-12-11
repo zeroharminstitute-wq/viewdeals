@@ -84,6 +84,12 @@
           "retailer": "walmart",
           "price": 149,
           "deal": "apple-airpods-pro-3-walmart-dec"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec"
         }
       ]
     },
@@ -112,6 +118,17 @@
           "retailer": "walmart",
           "price": 279.3,
           "deal": "apple-watch-series-11-42mm-walmart"
+        }
+      ]
+    },
+    "apple-watch-series-12-42mm-bestbuy": {
+      "title": "Apple Watch Series 12",
+      "points": [
+        {
+          "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 329,
+          "deal": "apple-watch-series-12-42mm-bestbuy"
         }
       ]
     },
@@ -189,6 +206,12 @@
         },
         {
           "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 74.62,
+          "deal": "bissell-little-green-3369-walmart"
+        },
+        {
+          "date": "2026-12-11",
           "retailer": "walmart",
           "price": 74.62,
           "deal": "bissell-little-green-3369-walmart"
@@ -712,6 +735,12 @@
           "retailer": "walmart",
           "price": 56,
           "deal": "lego-pokemon-mewtwo-lab-walmart"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 56,
+          "deal": "lego-pokemon-mewtwo-lab-walmart"
         }
       ]
     },
@@ -746,6 +775,17 @@
           "retailer": "bestbuy",
           "price": 599.99,
           "deal": "lg-48-b6-oled-2026"
+        }
+      ]
+    },
+    "lg-55-b6e-oled-bestbuy": {
+      "title": "LG 55\" B6E OLED",
+      "points": [
+        {
+          "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-55-b6e-oled-bestbuy"
         }
       ]
     },
@@ -846,6 +886,17 @@
         }
       ]
     },
+    "nex-playground-bestbuy": {
+      "title": "Nex Playground Interactive Game System 64GB",
+      "points": [
+        {
+          "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 199,
+          "deal": "nex-playground-bestbuy"
+        }
+      ]
+    },
     "ninja-dualzone-dz100-walmart": {
       "title": "Ninja DualZone Air Fryer",
       "points": [
@@ -912,6 +963,12 @@
           "retailer": "walmart",
           "price": 199,
           "deal": "ninja-slushi-fs300-walmart-dec"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "ninja-slushi-fs300-walmart-dec"
         }
       ]
     },
@@ -943,6 +1000,12 @@
       "points": [
         {
           "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 119.97,
+          "deal": "oral-b-io-series-6-walmart"
+        },
+        {
+          "date": "2026-12-11",
           "retailer": "walmart",
           "price": 119.97,
           "deal": "oral-b-io-series-6-walmart"
@@ -1026,6 +1089,12 @@
           "retailer": "walmart",
           "price": 29.96,
           "deal": "philips-oneblade-360-face-walmart"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 29.96,
+          "deal": "philips-oneblade-360-face-walmart"
         }
       ]
     },
@@ -1097,6 +1166,17 @@
         }
       ]
     },
+    "samsung-65-s84h-oled-bestbuy": {
+      "title": "Samsung 65\" Class S84H OLED 4K Smart Tizen TV (2026)",
+      "points": [
+        {
+          "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 899.99,
+          "deal": "samsung-65-s84h-oled-bestbuy"
+        }
+      ]
+    },
     "samsung-85-m70hb-walmart": {
       "title": "Samsung 85in M70HB",
       "points": [
@@ -1108,6 +1188,12 @@
         },
         {
           "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 798,
+          "deal": "samsung-85-m70hb-walmart"
+        },
+        {
+          "date": "2026-12-11",
           "retailer": "walmart",
           "price": 798,
           "deal": "samsung-85-m70hb-walmart"
@@ -1205,6 +1291,17 @@
         }
       ]
     },
+    "shark-matrix-ur2350s-bestbuy": {
+      "title": "Shark Matrix UR2350S",
+      "points": [
+        {
+          "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-matrix-ur2350s-bestbuy"
+        }
+      ]
+    },
     "shark-navigator-nv360-walmart": {
       "title": "Shark Navigator NV360",
       "points": [
@@ -1230,6 +1327,12 @@
           "retailer": "walmart",
           "price": 118,
           "deal": "shark-navigator-nv380-walmart"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 118,
+          "deal": "shark-navigator-nv380-walmart"
         }
       ]
     },
@@ -1249,6 +1352,12 @@
       "points": [
         {
           "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 69.97,
+          "deal": "solo-stove-mesa-xl-walmart"
+        },
+        {
+          "date": "2026-12-11",
           "retailer": "walmart",
           "price": 69.97,
           "deal": "solo-stove-mesa-xl-walmart"
@@ -1298,6 +1407,12 @@
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy-dec"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy-gift"
         }
       ]
     },
@@ -1378,6 +1493,12 @@
           "retailer": "walmart",
           "price": 109,
           "deal": "toniebox-2-bluey-walmart-dec"
+        },
+        {
+          "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "toniebox-2-bluey-walmart-dec"
         }
       ]
     },
@@ -1403,6 +1524,12 @@
         },
         {
           "date": "2026-12-10",
+          "retailer": "walmart",
+          "price": 49.98,
+          "deal": "wyze-battery-doorbell-walmart"
+        },
+        {
+          "date": "2026-12-11",
           "retailer": "walmart",
           "price": 49.98,
           "deal": "wyze-battery-doorbell-walmart"
