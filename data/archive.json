@@ -1946,6 +1946,36 @@
       "source": "https://www.bestbuy.com/product/dyson-v15-detect-dok-newest-model-cordless-vacuum-yellow-nickel/J3ZCSY25Y6",
       "price": 549.99,
       "price_checked": "2026-12-10"
+    },
+    {
+      "id": "samsung-65-s84h-oled-bestbuy",
+      "title": "Samsung 65\" Class S84H OLED 4K Smart Tizen TV (2026)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/samsung-65-class-s84h-series-oled-4k-uhd-samsungvision-ai-smart-tizen-tv-2026/JJGRF87Q6W",
+      "category": "tech",
+      "blurb": "Best Buy's Samsung one-day sale drops this 65-inch 2026 OLED well below its listed price. It is the deal of the day and ends tonight, so it only suits someone ready to buy now.",
+      "label": "Ends today",
+      "added": "2026-12-11",
+      "expires": "2026-12-11",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
+      "price": 899.99,
+      "price_checked": "2026-12-11"
+    },
+    {
+      "id": "nex-playground-bestbuy",
+      "title": "Nex Playground Interactive Game System 64GB",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
+      "category": "toys",
+      "blurb": "A motion-game console that plugs into the TV and uses a camera instead of controllers, so the whole family plays by moving. Best Buy has it $100 under its regular price.",
+      "label": "Gift idea",
+      "added": "2026-12-11",
+      "expires": "2026-12-11",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals",
+      "price": 199,
+      "price_checked": "2026-12-11"
     }
   ]
 }

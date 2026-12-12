@@ -90,6 +90,12 @@
           "retailer": "walmart",
           "price": 149,
           "deal": "apple-airpods-pro-3-walmart-dec"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec"
         }
       ]
     },
@@ -110,6 +116,17 @@
         }
       ]
     },
+    "apple-watch-se-3-40mm-walmart": {
+      "title": "Apple Watch SE 3",
+      "points": [
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 179,
+          "deal": "apple-watch-se-3-40mm-walmart"
+        }
+      ]
+    },
     "apple-watch-series-11-42mm-walmart": {
       "title": "Apple Watch Series 11",
       "points": [
@@ -126,6 +143,12 @@
       "points": [
         {
           "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 329,
+          "deal": "apple-watch-series-12-42mm-bestbuy"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "bestbuy",
           "price": 329,
           "deal": "apple-watch-series-12-42mm-bestbuy"
@@ -212,6 +235,12 @@
         },
         {
           "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 74.62,
+          "deal": "bissell-little-green-3369-walmart"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "walmart",
           "price": 74.62,
           "deal": "bissell-little-green-3369-walmart"
@@ -399,6 +428,12 @@
           "retailer": "walmart",
           "price": 269.95,
           "deal": "dyson-v9-motorbar-walmart"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "bestbuy",
+          "price": 269.99,
+          "deal": "dyson-v9-motorbar-bestbuy-dec"
         }
       ]
     },
@@ -585,6 +620,17 @@
         }
       ]
     },
+    "keurig-k-duo-essentials-walmart": {
+      "title": "Keurig K-Duo Essentials Hot & Iced Single-Serve and Carafe Coffee Maker",
+      "points": [
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "keurig-k-duo-essentials-walmart"
+        }
+      ]
+    },
     "kindle-scribe-colorsoft-bestbuy": {
       "title": "Kindle Scribe Colorsoft",
       "points": [
@@ -741,6 +787,12 @@
           "retailer": "walmart",
           "price": 56,
           "deal": "lego-pokemon-mewtwo-lab-walmart"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 56,
+          "deal": "lego-pokemon-mewtwo-lab-walmart"
         }
       ]
     },
@@ -783,6 +835,12 @@
       "points": [
         {
           "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-55-b6e-oled-bestbuy"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "bestbuy",
           "price": 699.99,
           "deal": "lg-55-b6e-oled-bestbuy"
@@ -897,6 +955,17 @@
         }
       ]
     },
+    "ninja-creami-deluxe-nc501-bestbuy": {
+      "title": "Ninja CREAMi Deluxe",
+      "points": [
+        {
+          "date": "2026-12-12",
+          "retailer": "bestbuy",
+          "price": 179.99,
+          "deal": "ninja-creami-deluxe-nc501-bestbuy"
+        }
+      ]
+    },
     "ninja-dualzone-dz100-walmart": {
       "title": "Ninja DualZone Air Fryer",
       "points": [
@@ -969,6 +1038,12 @@
           "retailer": "walmart",
           "price": 199,
           "deal": "ninja-slushi-fs300-walmart-dec"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 199,
+          "deal": "ninja-slushi-fs300-walmart-dec"
         }
       ]
     },
@@ -1006,6 +1081,12 @@
         },
         {
           "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 119.97,
+          "deal": "oral-b-io-series-6-walmart"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "walmart",
           "price": 119.97,
           "deal": "oral-b-io-series-6-walmart"
@@ -1095,6 +1176,12 @@
           "retailer": "walmart",
           "price": 29.96,
           "deal": "philips-oneblade-360-face-walmart"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 29.96,
+          "deal": "philips-oneblade-360-face-walmart"
         }
       ]
     },
@@ -1106,6 +1193,17 @@
           "retailer": "walmart",
           "price": 49.96,
           "deal": "philips-sonicare-5100-walmart"
+        }
+      ]
+    },
+    "pioneer-woman-40pc-cookware-walmart": {
+      "title": "The Pioneer Woman 40-Piece Nonstick Cookware and Bakeware Set, Vintage Speckle Cream",
+      "points": [
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 97,
+          "deal": "pioneer-woman-40pc-cookware-walmart"
         }
       ]
     },
@@ -1123,6 +1221,17 @@
           "retailer": "walmart",
           "price": 54,
           "deal": "ps5-dualsense-midnight-black-walmart"
+        }
+      ]
+    },
+    "razor-mx650-dirt-rocket-walmart": {
+      "title": "Razor MX650 Dirt Rocket",
+      "points": [
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 398,
+          "deal": "razor-mx650-dirt-rocket-walmart"
         }
       ]
     },
@@ -1194,6 +1303,12 @@
         },
         {
           "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 798,
+          "deal": "samsung-85-m70hb-walmart"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "walmart",
           "price": 798,
           "deal": "samsung-85-m70hb-walmart"
@@ -1299,6 +1414,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-matrix-ur2350s-bestbuy"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-matrix-ur2350s-bestbuy"
         }
       ]
     },
@@ -1333,6 +1454,12 @@
           "retailer": "walmart",
           "price": 118,
           "deal": "shark-navigator-nv380-walmart"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 118,
+          "deal": "shark-navigator-nv380-walmart"
         }
       ]
     },
@@ -1358,6 +1485,12 @@
         },
         {
           "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 69.97,
+          "deal": "solo-stove-mesa-xl-walmart"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "walmart",
           "price": 69.97,
           "deal": "solo-stove-mesa-xl-walmart"
@@ -1410,6 +1543,12 @@
         },
         {
           "date": "2026-12-11",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy-gift"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy-gift"
@@ -1499,6 +1638,12 @@
           "retailer": "walmart",
           "price": 109,
           "deal": "toniebox-2-bluey-walmart-dec"
+        },
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "toniebox-2-bluey-walmart-dec"
         }
       ]
     },
@@ -1510,6 +1655,17 @@
           "retailer": "walmart",
           "price": 59.99,
           "deal": "ue-wonderboom-4"
+        }
+      ]
+    },
+    "vizio-50-quantum-qled-walmart": {
+      "title": "VIZIO 50\" Class Quantum 4K QLED HDR Smart TV (VQD50M-08)",
+      "points": [
+        {
+          "date": "2026-12-12",
+          "retailer": "walmart",
+          "price": 187,
+          "deal": "vizio-50-quantum-qled-walmart"
         }
       ]
     },
@@ -1530,6 +1686,12 @@
         },
         {
           "date": "2026-12-11",
+          "retailer": "walmart",
+          "price": 49.98,
+          "deal": "wyze-battery-doorbell-walmart"
+        },
+        {
+          "date": "2026-12-12",
           "retailer": "walmart",
           "price": 49.98,
           "deal": "wyze-battery-doorbell-walmart"
