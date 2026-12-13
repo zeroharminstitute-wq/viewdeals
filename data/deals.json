@@ -1,199 +1,6 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "deals": [
-    {
-      "id": "apple-airpods-pro-3-walmart-dec",
-      "product": "apple-airpods-pro-3",
-      "title": "Apple AirPods Pro 3",
-      "short_name": "AirPods Pro 3",
-      "hook": "ANC Earbuds Gift Pick",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "category": "tech",
-      "blurb": "Apple's current noise-cancelling earbuds, sold and shipped by Walmart. A safe gift for any iPhone owner, and Walmart's holiday return window runs to January 31.",
-      "label": "Gift idea",
-      "featured": true,
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "price": 149,
-      "price_checked": "2026-12-12",
-      "write_up": [
-        "Walmart has AirPods Pro 3 at $149 this morning, against a listed was-price of $249. It sits near the top of Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com. When we last listed these earbuds at Walmart, on December 1, they were $199, so today's price is $50 below what we saw a week ago.",
-        "These are Apple's current in-ear noise-cancelling earbuds. They pair instantly with an iPhone, switch between Apple devices on the same account, and support Transparency mode for hearing traffic or announcements without taking them out. For anyone already in Apple's world, they are the easiest earbuds to live with.",
-        "They suit iPhone owners who want strong noise cancelling in a pocketable case. Android users should skip them: many of the best features depend on an Apple device, and Android-first earbuds will do more for them. If you only want simple Apple earbuds without the in-ear seal, AirPods 4 are a cheaper route, and if you'd rather have over-ear headphones, Best Buy's deal of the day on Beats Studio Pro is on our site today.",
-        "Before you buy, check the listing says AirPods Pro 3, not AirPods Pro 2, which Walmart still sells in places. Make sure you are buying the Walmart.com offer and not one of the resold offers further down the page, which can be cheaper but are not new from Walmart. The page shows free holiday returns until January 31, which makes these a low-risk early gift."
-      ],
-      "who_for": "iPhone owners who want strong noise cancelling in small earbuds, or anyone buying for one.",
-      "skip_if": "You use Android; much of what makes AirPods Pro good depends on an Apple device.",
-      "related": [
-        "beats-studio-pro-bestbuy",
-        "samsung-85-m70hb-walmart",
-        "toniebox-2-bluey-walmart-dec"
-      ]
-    },
-    {
-      "id": "samsung-85-m70hb-walmart",
-      "title": "Samsung 85\" Class M70HB Mini LED 4K Smart TV (2026, UN85M70HBFXZA)",
-      "short_name": "Samsung 85in M70HB",
-      "hook": "Huge Mini LED Screen",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
-      "category": "tech",
-      "blurb": "An 85-inch 2026 Samsung TV with a Mini LED backlight, sold and shipped by Walmart. A very large screen from a major brand for a big living room or a basement den.",
-      "label": "Rollback",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "source": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
-      "price": 798,
-      "price_checked": "2026-12-12",
-      "write_up": [
-        "Walmart has Samsung's 85-inch M70HB, a 2026 model, on Rollback at $798 this morning, down from a listed $998. The product page says it is sold and shipped by Walmart.com, with free shipping and free holiday returns until January 31.",
-        "The draw is size from a brand you know. Mini LED backlighting uses many small lights behind the panel, which usually gives better brightness and contrast control than an ordinary LED TV at this size. It runs Samsung's Tizen smart TV system, so the usual streaming apps are built in and you won't need a separate streaming stick.",
-        "It suits a large living room, a basement den or anyone who sits far from the screen and wants it to fill the wall. Skip it if your room is small; at normal couch distances in a small room, a 65-inch set is easier on the eyes and on the wallet. It is also not an OLED: if you watch mostly in a dark room and care most about deep blacks, an OLED is the better (and much pricier) choice.",
-        "Before you buy, measure the wall or stand: an 85-inch TV is close to 75 inches wide, and you'll want a stand rated for its weight or a proper wall mount. Check the model number ends in M70HBFXZA and that the size selector reads 85 inches, since the same listing covers smaller sizes at different prices. Plan for delivery, too: a box this big is hard to fit in most cars."
-      ],
-      "who_for": "Anyone with a big room who wants an 85-inch screen from a major brand without paying premium-TV money.",
-      "skip_if": "Your room is small or you mostly watch in the dark and want OLED-level black levels.",
-      "related": [
-        "apple-airpods-pro-3-walmart-dec",
-        "beats-studio-pro-bestbuy",
-        "ninja-slushi-fs300-walmart-dec"
-      ]
-    },
-    {
-      "id": "ninja-slushi-fs300-walmart-dec",
-      "product": "ninja-slushi-fs300",
-      "title": "Ninja SLUSHi 72-Oz Frozen Drink Machine (FS300, Gray)",
-      "short_name": "Ninja SLUSHi",
-      "hook": "Frozen Drinks at Home",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
-      "category": "home",
-      "blurb": "Ninja's countertop slush machine, sold by Walmart. It freezes drinks without ice or blending, so a gift for the family that wants slushies or frozen cocktails at home.",
-      "label": "Gift idea",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
-      "price": 199,
-      "price_checked": "2026-12-12",
-      "write_up": [
-        "Walmart has the gray Ninja SLUSHi (model FS300) on Rollback at $199 today, against a listed $249. It is sold and shipped by Walmart.com, and the page shows free 90-day returns. That matches the price we recorded at Walmart on November 25, so this is the same deal that ran over Black Friday week, back again.",
-        "The SLUSHi is a countertop machine that chills drinks inside its own vessel rather than crushing ice. You pour in juice, soda, coffee or a cocktail mix, pick a preset, and it churns the liquid until it turns to slush. Ninja says it can keep drinks frozen for up to 12 hours, which makes it a party machine as much as a kitchen one.",
-        "It suits families with kids who love slushies, and hosts who make frozen drinks for a crowd. Skip it if counter space is tight or you'd use it twice a year: it is a big, single-purpose appliance, and a good blender makes smoothies and frozen drinks too. If the person you're buying for wants a more everyday kitchen helper, the Bissell Little Green cleaner and Shark Navigator vacuum on our site today are more practical gifts.",
-        "Before you buy, check the model reads FS300 and the color is the one you want; Walmart lists other SLUSHi colors on separate pages, some sold by marketplace sellers. Keep the box and accessories until after the holidays in case it goes back."
-      ],
-      "who_for": "Families and hosts who want slushies and frozen drinks on tap at home.",
-      "skip_if": "Counter space is tight or a blender already covers the frozen drinks you make.",
-      "related": [
-        "shark-navigator-nv380-walmart",
-        "bissell-little-green-3369-walmart",
-        "toniebox-2-bluey-walmart-dec"
-      ]
-    },
-    {
-      "id": "shark-navigator-nv380-walmart",
-      "title": "Shark Navigator Lift-Away Upright Vacuum, Pet Friendly (NV380, Teal)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
-      "category": "home",
-      "blurb": "Shark's long-running corded upright, sold by Walmart, with a pod that lifts off for stairs and furniture. A dependable vacuum for pet hair that doesn't need charging.",
-      "label": "Rollback",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
-      "price": 118,
-      "price_checked": "2026-12-12"
-    },
-    {
-      "id": "bissell-little-green-3369-walmart",
-      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
-      "category": "home",
-      "blurb": "Bissell's compact spot cleaner for carpets, couches and car seats, sold by Walmart. Handy for pet accidents and the holiday spills that come with guests.",
-      "label": "Rollback",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "source": "https://www.walmart.com/shop/deals",
-      "price": 74.62,
-      "price_checked": "2026-12-12"
-    },
-    {
-      "id": "toniebox-2-bluey-walmart-dec",
-      "product": "toniebox-2-bluey-starter-set",
-      "title": "tonies Toniebox 2 Starter Set with Bluey (Sky Blue)",
-      "short_name": "Toniebox 2 Bluey Set",
-      "hook": "Screen-Free Gift",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
-      "category": "toys",
-      "blurb": "The second-generation Toniebox with a Bluey figure, sold by Walmart. Kids put a figure on top to play stories and songs, with no screen and no phone needed.",
-      "label": "Gift idea",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
-      "price": 109,
-      "price_checked": "2026-12-12",
-      "write_up": [
-        "Walmart has the Toniebox 2 starter set with a Bluey Tonie, in Sky Blue, on Rollback at $109 today, down from a listed $149.99. It is sold and shipped by Walmart.com, with free 90-day returns. To be straight about it: our own record shows this set at $99.97 at Walmart on November 27, so it was a little cheaper over Black Friday. If you missed that, this is still well under the list price with two weeks to go before Christmas.",
-        "The Toniebox is a soft, padded speaker cube for young children. They put a character figure, called a Tonie, on top and it plays that character's stories or songs; they squeeze the ears for volume and tip the box to skip. Version 2 adds Tonieplay interactive games and bedtime features that parents can set from the app.",
-        "It suits kids from about three upward and parents who want listening time without a tablet. Skip it if the child already has a first-generation Toniebox: the figures they own still matter more than the box, and extra Tonies may be the better gift. Families who'd rather build something together can look at the LEGO Pokémon Mewtwo set on our site today.",
-        "Before you buy, check the listing says Toniebox 2 and includes the Bluey Tonie; Walmart has several Toniebox 2 bundles in different colors and age groups. Setup needs Wi-Fi and the tonies app once, so if it's a gift, it is worth unboxing and connecting it before the big morning."
-      ],
-      "who_for": "Parents of kids aged three and up who want screen-free stories and songs the child can run alone.",
-      "skip_if": "The child already has a first-generation Toniebox; more Tonie figures are the better gift.",
-      "related": [
-        "lego-pokemon-mewtwo-lab-walmart",
-        "apple-airpods-pro-3-walmart-dec",
-        "ninja-slushi-fs300-walmart-dec"
-      ]
-    },
-    {
-      "id": "lego-pokemon-mewtwo-lab-walmart",
-      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
-      "category": "toys",
-      "blurb": "A LEGO SMART Play Pokémon set with a brick-built Mewtwo, sold by Walmart. It works with the SMART Brick from the Pikachu starter set, so it's a good add-on for kids who have one.",
-      "label": "Gift idea",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/shop/deals",
-      "price": 56,
-      "price_checked": "2026-12-12"
-    },
-    {
-      "id": "crocs-baya-clogs-walmart",
-      "title": "Crocs Adult Baya Clogs",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Crocs-Adult-Baya-Clogs/19887514383",
-      "category": "fashion",
-      "blurb": "Crocs' Baya clog, a vented take on the Classic, sold by Walmart and marked down in several colors. Easy stocking-stuffer shoes; price varies by color and size.",
-      "label": "Stocking stuffer",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/shop/savings/clothing-and-accessories"
-    },
-    {
-      "id": "wyze-battery-doorbell-walmart",
-      "title": "Wyze Battery Video Doorbell with 1 Month Cam Plus",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Wyze-Battery-Video-Doorbell-Wireless-Security-Camera-HD-Plus-1-Month-Cam-Plus/17867219802",
-      "category": "smart-home",
-      "blurb": "Wyze's battery video doorbell, sold by Walmart. Its tall head-to-toe view shows packages on the step, and it can run on battery or on existing doorbell wiring.",
-      "label": "Rollback",
-      "added": "2026-12-09",
-      "expires": "2026-12-12",
-      "source": "https://www.walmart.com/shop/savings/electronics",
-      "price": 49.98,
-      "price_checked": "2026-12-12"
-    },
     {
       "id": "oral-b-io-series-6-walmart",
       "title": "Oral-B iO Series 6 Electric Toothbrush (Black Lava)",
@@ -209,7 +16,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Oral-B-iO-Series-6-Electric-Toothbrush-with-1-Brush-Head-Black-Lava-for-Adults-Children-3/663760398",
       "price": 119.97,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Walmart has the Oral-B iO Series 6 in Black Lava on Rollback at $119.97 today, against a listed $147.99. It is sold and shipped by Walmart.com and comes with one brush head. This is the first time we've tracked this model, so we can't tell you how it compares with earlier prices; what we can say is that it sits in the middle of the iO range, below the Series 9 and 10 that carry most of the marketing.",
         "Every iO brush uses Oral-B's magnetic drive, which is noticeably quieter and smoother than older Oral-B models, and a light that warns you when you press too hard. The Series 6 adds several cleaning modes and a small display. Those are the features most people use every day; the extras on the top models, such as more modes and a fancier charging case, matter less.",
@@ -239,7 +46,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Philips-Norelco-Oneblade-360-Face-Hybrid-Electric-Trimmer-and-Shaver-QP2724-70/1218599001",
       "price": 29.96,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Walmart has the Philips OneBlade 360 Face (model QP2724/70) on Rollback at $29.96 today, against a listed $39.96. It is sold and shipped by Walmart.com. It's a small price for a tool that does three jobs, which is why it works as a stocking stuffer rather than a main present.",
         "The OneBlade isn't a traditional foil shaver or a clipper. It has a single small blade that moves quickly behind a guard, so it can trim stubble to an even length, line up the edges of a beard and take hair down close to the skin, without the nicks of a razor. The 360 blade flexes to follow the jaw, and this kit includes a 5-in-1 adjustable comb. It works wet or dry, so it can be used in the shower.",
@@ -269,7 +76,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Solo-Stove-Mesa-XL-Outdoor-Patio-Tabletop-Fire-Pit-with-Stand-Wood-or-Pellet-Bonfire-Ash/3911690869",
       "price": 69.97,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Walmart has the Solo Stove Mesa XL in the Ash color on Rollback at $69.97 today, against a listed $99.97. It is sold and shipped by Walmart.com and comes with a stand. Other colors appear on the same page at slightly higher prices, so the Ash finish is the one to pick if price is the point.",
         "The Mesa line is Solo Stove's tabletop fire pit: a small stainless steel burner that sits on a patio table and burns wood or pellets. It uses the same double-wall design as the company's larger Bonfire and Ranger pits, which pulls air in to burn the smoke off, so it puts out much less smoke than an open bowl. The XL is the biggest Mesa, and the stand lifts it off the table so the surface underneath stays cooler.",
@@ -294,13 +101,12 @@
       "category": "tech",
       "blurb": "A 55-inch 2026 OLED from LG, sold by Best Buy at half its listed comparable value as part of the Gift-Ready Deals sale. The deal is set to run through next Thursday.",
       "label": "Ends Dec 17",
-      "featured": true,
       "added": "2026-12-11",
       "expires": "2026-12-17",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ",
       "price": 699.99,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Best Buy has the 55-inch LG B6E, model OLED55B6EUA, at $699.99 this morning against a comparable value of $1,399.99. The page tags it as a Gift Ready Deal, and Best Buy's banner says that sale ends December 17, so unlike the one-day TV deals this week, there is time to measure the wall before ordering. It is sold by Best Buy and marked Only at Best Buy.",
         "The B6E is a Best Buy version of LG's entry OLED range. The reason to buy any OLED is the picture in a dark room: every pixel makes its own light, so black is truly black and bright highlights don't bloom into the shadows around them. At 55 inches it fits most living rooms and bedrooms, and it is a strong screen for movies and console gaming.",
@@ -331,7 +137,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF/sku/6620467",
       "price": 348,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Best Buy still has the black Sony WH-1000XM6 at $348, $110 under its regular price. Yesterday we listed it as a one-day chance because Best Buy's previous sale was ending; this morning the same price is back under the new Gift-Ready Deals banner, which Best Buy says runs through December 17. Our own price record shows $348 at Best Buy all four times we checked it in December, so this is a steady price rather than a flash drop.",
         "The XM6 is Sony's current top over-ear model and the successor to the XM5. It is built around strong noise cancelling, long battery life and a fit made for long flights, and it now folds into its case. It works the same with iPhone and Android phones.",
@@ -361,7 +167,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/shark-matrix-robot-vacuum-with-30-day-self-empty-base-precision-home-mapping-pet-friendly-ur2350s-gray/JXJVXGVW43",
       "price": 199.99,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Best Buy has the Shark Matrix UR2350S at $199.99 this morning, against a regular price of $599.99. It is tagged as a Gift Ready Deal, part of the sale Best Buy says runs through December 17, and Best Buy's own page marks it as one of the best-selling robot vacuums it carries. It is sold by Best Buy.",
         "The appeal is how little it asks of you. It maps the home so you can send it to clean a single room, and after each run it empties its bin into the base, which Shark says holds about a month of debris. Pet owners get the most out of that, because fur fills a robot's own small bin quickly. At this price it costs less than many robots that still need emptying by hand.",
@@ -391,7 +197,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/apple-watch-series-12-gps-42mm-aluminum-case-with-sand-sport-band-s-m-light-gold-2026/JJGCQP9FS8",
       "price": 329,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Best Buy has the 42mm Apple Watch Series 12 in light gold with a sand sport band at $329 this morning, $70 under its regular price. The page tags it as a Gift Ready Deal, the sale Best Buy says runs through December 17. 9to5Toys listed the 42mm Series 12 at $299 on December 11 and called that an all-time low, so $329 at Best Buy is a good price but not the lowest one reported.",
         "The Series 12 is Apple's current main watch, the 2026 model. For an iPhone owner it handles notifications, workouts, sleep tracking, Apple Pay and finding a lost phone, and it is the watch most people should buy unless they want the bigger Ultra.",
@@ -435,7 +241,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
       "price": 179,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Walmart has the Apple Watch SE 3 in the 40mm GPS size at $179 this morning, against a listed regular price of $249, and it is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date for the cut, so treat it as a price that could move any day.",
         "The SE is Apple's entry watch. It does the everyday things most people buy an Apple Watch for: notifications on the wrist, Apple Pay, workout and step tracking, sleep tracking and fall detection, all paired to an iPhone. What it gives up against the Series 12 are some of the premium extras, and that is why the gap in price is so large.",
@@ -465,7 +271,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
       "price": 398,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Walmart has the Razor Dirt Rocket MX650 on Rollback at $398 this morning, down from a listed $749, sold and shipped by Walmart.com. That is close to half off one of the bigger ride-on gifts you can still order before Christmas. Walmart doesn't list an end date.",
         "The MX650 is the top model in Razor's Dirt Rocket line. Walmart's page lists a top speed of up to 17 mph and about 40 minutes of continuous riding from a 36V sealed lead-acid battery, with the charger included and an electrical system certified to the UL 2272 safety standard. It looks and rides like a small motocross bike, with no gas and no engine noise.",
@@ -492,7 +298,7 @@
       "expires": "2026-12-15",
       "source": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
       "price": 109,
-      "price_checked": "2026-12-12"
+      "price_checked": "2026-12-13"
     },
     {
       "id": "vizio-50-quantum-qled-walmart",
@@ -506,7 +312,7 @@
       "expires": "2026-12-15",
       "source": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878",
       "price": 187,
-      "price_checked": "2026-12-12"
+      "price_checked": "2026-12-13"
     },
     {
       "id": "pioneer-woman-40pc-cookware-walmart",
@@ -520,7 +326,7 @@
       "expires": "2026-12-15",
       "source": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692",
       "price": 97,
-      "price_checked": "2026-12-12"
+      "price_checked": "2026-12-13"
     },
     {
       "id": "ninja-creami-deluxe-nc501-bestbuy",
@@ -538,7 +344,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/ninja-creami-deluxe-11-in-1-ice-cream-and-frozen-treat-maker-xl-24oz-pints-sorbet-gelato-milkshakes-frozen-yogurt-navy/JXJVXLGLPK",
       "price": 179.99,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Best Buy has the Ninja CREAMi Deluxe, model NC501, at $179.99 this morning against a comparable value of $249.99. The page tags it as a Gift Ready Deal, and Best Buy's banner says that sale ends December 17, so there is time to order and still have it arrive before Christmas. It is sold by Best Buy.",
         "The CREAMi works differently from a churn-style ice cream maker. You freeze a base in its pint tub overnight, then the machine shaves and spins it into ice cream, sorbet, gelato, a milkshake or frozen yogurt in a few minutes. The Deluxe is the bigger version: Best Buy's page says its 24-ounce tubs hold half again as much as the original CREAMi, and it adds programs such as Italian ice and frozen yogurt.",
@@ -568,7 +374,7 @@
       "expires": "2026-12-15",
       "source": "https://www.bestbuy.com/product/dyson-v9-motorbar-newest-model-lightweight-cordless-vacuum-cleaner-nickel-nickel/J3ZCSY25LR",
       "price": 269.99,
-      "price_checked": "2026-12-12",
+      "price_checked": "2026-12-13",
       "write_up": [
         "Best Buy has the Dyson V9 Motorbar, model 626426-01, at $269.99 this morning against a comparable value of $599.99, sold by Best Buy. Our own price record shows Walmart selling the same vacuum for $269.95 on each of our checks from November 26 to 29, over Black Friday week, so this is that Black Friday level back again at a different store. Best Buy gives no end date.",
         "The V9 is a cordless stick vacuum that converts into a handheld with one click, so the same machine does floors, stairs, the car and the tops of shelves. The Motorbar head is built to keep long hair from wrapping around the brush bar, which is the main chore with most stick vacuums in homes with pets or long-haired people. Best Buy's page lists a two-year limited warranty.",
@@ -582,6 +388,172 @@
         "shark-navigator-nv380-walmart",
         "ninja-creami-deluxe-nc501-bestbuy"
       ]
+    },
+    {
+      "id": "apple-airpods-pro-3-walmart-dec13",
+      "product": "apple-airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "short_name": "AirPods Pro 3",
+      "hook": "Gift-Worthy ANC Earbuds",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "category": "tech",
+      "blurb": "Apple's current noise-cancelling earbuds, sold and shipped by Walmart at a big cut from their regular price. The easy gift for anyone with an iPhone who still uses wired or older buds.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-13",
+      "expires": "2026-12-16",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "price": 149,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Walmart lists the AirPods Pro 3 at $149 this morning, against a regular price of $249 shown on the same page, and the listing is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date, so treat it as a price that could change before Christmas.",
+        "These are Apple's top in-ear model: active noise cancellation, a transparency mode for hearing the room, and quick pairing with an iPhone, iPad or Mac signed into the same Apple account. Walmart's listing quotes up to 10 hours of listening per charge. For someone moving up from AirPods 2 or a cheap pair of buds, the jump in quiet on a plane or a train is the main reason to buy.",
+        "They suit iPhone owners best. Skip them if the person uses an Android phone, because many of the Apple-only conveniences go away, or if they prefer over-ear headphones for long sessions. For that, the Sony WH-1000XM6 on our site at Best Buy is the over-ear pick, and its Gift-Ready price runs through December 17.",
+        "Before you buy, check that the page says AirPods Pro 3 and not an earlier generation, and that the seller line still reads Walmart.com. Earbuds are personal items, so read Walmart's return rules for opened headphones on the page and keep the box sealed until the day it is given."
+      ],
+      "who_for": "An iPhone owner who wants proper noise cancelling in a pocket-sized case.",
+      "skip_if": "The person uses an Android phone or would rather wear over-ear headphones.",
+      "related": [
+        "sony-wh-1000xm6-bestbuy-gift",
+        "apple-watch-se-3-40mm-walmart",
+        "apple-watch-series-12-42mm-bestbuy"
+      ]
+    },
+    {
+      "id": "amazon-echo-show-8-bestbuy",
+      "title": "Amazon Echo Show 8 (newest model), 8.7\" HD display, Graphite",
+      "short_name": "Echo Show 8",
+      "hook": "Kitchen Screen Gift Pick",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
+      "category": "smart-home",
+      "blurb": "The newest 8.7-inch Echo Show, sold by Best Buy for about half its comparable value in the Gift-Ready sale. A kitchen or bedside screen for timers, recipes, video calls and smart-home controls.",
+      "label": "Ends Dec 17",
+      "added": "2026-12-13",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
+      "price": 99.99,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Best Buy has the newest Echo Show 8 at $99.99 in its Gift-Ready Deals sale, which Best Buy says ends December 17. The page lists a comparable value of $199.99, and the unit is sold by Best Buy itself.",
+        "The Show 8 is the middle size of Amazon's smart displays: an 8.7-inch HD screen with speakers Amazon describes as spatial audio, built for its newer Alexa+ assistant. In practice it is a screen you talk to: kitchen timers and recipes, a photo frame, video calls, a look at a doorbell camera, and a control panel for lights and plugs.",
+        "It suits a kitchen counter, a home office or a grandparent who wants simple video calls. Skip it if the household is built around Google or Apple smart-home gear, or if someone is uneasy about a camera and microphones in the room; the camera has a physical cover, but the device is still always listening for its wake word.",
+        "Check the model name on the page says newest model rather than an earlier Show 8, and pick the colour before checkout. If a screen is more than needed, the Echo Dot Max listed today on our site is the speaker-only choice, and the Ring doorbell bundle pairs well with any Echo Show for seeing who is at the door."
+      ],
+      "who_for": "A household that already uses Alexa and wants a screen for the kitchen or a bedside table.",
+      "skip_if": "The home runs on Google or Apple smart-home gear, or nobody wants a camera in the room.",
+      "related": [
+        "amazon-echo-dot-max-bestbuy",
+        "ring-battery-doorbell-2k-indoor-cam-bestbuy",
+        "shark-matrix-ur2350s-bestbuy"
+      ]
+    },
+    {
+      "id": "ring-battery-doorbell-2k-indoor-cam-bestbuy",
+      "title": "Ring Smart Battery Doorbell 2K (2026) + Indoor Cam Plus, Silver",
+      "short_name": "Ring Battery Doorbell 2K",
+      "hook": "Bundle With Cam",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/ring-smart-battery-doorbell-2k-2026-retinal-2k-wide-video-6x-zoom-two-way-talk-built-in-battery-indoor-cam-plus-silver/J39TLSPKF8",
+      "category": "smart-home",
+      "blurb": "Ring's 2026 battery video doorbell bundled with an Indoor Cam Plus, sold by Best Buy in the Gift-Ready sale. No doorbell wiring needed, so it works for renters and older homes.",
+      "label": "Ends Dec 17",
+      "added": "2026-12-13",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/ring-smart-battery-doorbell-2k-2026-retinal-2k-wide-video-6x-zoom-two-way-talk-built-in-battery-indoor-cam-plus-silver/J39TLSPKF8",
+      "price": 59.99,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Best Buy is selling this Ring bundle, the 2026 Smart Battery Doorbell 2K plus an Indoor Cam Plus, for $59.99 in its Gift-Ready Deals sale, which runs through December 17. The page shows $80 off and lists Best Buy as the seller.",
+        "The doorbell runs on a built-in rechargeable battery, so it does not need existing doorbell wiring. Best Buy's listing describes 2K video with a wide view, 6x zoom and two-way talk. The indoor camera that comes with it covers an entryway, a pet's corner or a front room, all in the same Ring app as the doorbell.",
+        "It is a good fit for renters, people in older homes without doorbell wiring, and anyone who wants to see deliveries arrive. Skip it if you are not willing to pay for a subscription: like most Ring cameras, saving and reviewing recorded clips needs a Ring plan, which is a monthly cost on top of the hardware. Also skip it if you would rather not use an Amazon-owned camera service.",
+        "Check the exact bundle on the page before buying, because Best Buy lists the same doorbell on its own and in other colours at different prices. Plan for recharging the battery every so often. For a screen to answer the door from the kitchen, the Echo Show 8 listed today on our site works with Ring."
+      ],
+      "who_for": "A renter or homeowner without doorbell wiring who wants a video doorbell and one indoor camera.",
+      "skip_if": "You won't pay a monthly plan for saved clips, or would rather avoid Amazon-owned camera services.",
+      "related": [
+        "amazon-echo-show-8-bestbuy",
+        "amazon-echo-dot-max-bestbuy",
+        "shark-matrix-ur2350s-bestbuy"
+      ]
+    },
+    {
+      "id": "amazon-echo-dot-max-bestbuy",
+      "title": "Amazon Echo Dot Max (2025) smart speaker, Graphite",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/amazon-echo-dot-max-2025-alexa-speaker-w-room-filling-sound-and-built-in-smart-home-hub-designed-for-alexa-graphite/J39TLS9KPV",
+      "category": "smart-home",
+      "blurb": "Amazon's larger-sounding Echo Dot with a built-in smart-home hub, sold by Best Buy in the Gift-Ready sale. A step up from a basic Dot for music in a bedroom or office.",
+      "label": "Ends Dec 17",
+      "added": "2026-12-13",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/amazon-echo-dot-max-2025-alexa-speaker-w-room-filling-sound-and-built-in-smart-home-hub-designed-for-alexa-graphite/J39TLS9KPV",
+      "price": 49.99,
+      "price_checked": "2026-12-13"
+    },
+    {
+      "id": "segway-e2-pro-bestbuy",
+      "title": "Segway E2 Pro Electric Scooter, Black",
+      "short_name": "Segway E2 Pro",
+      "hook": "Commuter Scooter Gift",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
+      "category": "outdoors",
+      "blurb": "Segway's commuter scooter with a quoted 21.7-mile range, 18.6 mph top speed and Apple Find My tracking, sold by Best Buy in the Gift-Ready sale. A big gift from a brand with real service support.",
+      "label": "Ends Dec 17",
+      "added": "2026-12-13",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
+      "price": 399.99,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Best Buy has the Segway E2 Pro at $399.99 in its Gift-Ready Deals sale, $200 under the comparable value shown on the page, and Best Buy is the seller. The sale runs through December 17.",
+        "The E2 Pro is Segway's entry commuter model. Best Buy's listing quotes up to 21.7 miles of range and an 18.6 mph top speed, and it works with Apple's Find My network, so an iPhone owner can see where the scooter was last parked. Segway is one of the better-known scooter makers, which matters for parts and repairs after the first year.",
+        "It suits a teen or adult with a short ride to school, a train station or campus on paved paths. Skip it for a younger child: the Segway C2 Pro kids' scooter at Best Buy is the safer fit for that age. Also skip it if the rider has steep hills or long daily trips, since quoted range drops with rider weight, cold weather and climbs.",
+        "Before you buy, check your local rules on electric scooters and helmets, and the age and weight limits on the page. Confirm the model reads E2 Pro rather than the cheaper E2. Read Best Buy's holiday return window, and leave room in the budget for a helmet and a lock. For a younger rider who wants something louder, the Razor MX650 dirt bike at Walmart on our site is the off-road alternative."
+      ],
+      "who_for": "A teen or adult with a short, mostly flat ride to school, work or a train station.",
+      "skip_if": "The rider is a young child, or the daily route is long and hilly.",
+      "related": [
+        "razor-mx650-dirt-rocket-walmart",
+        "apple-watch-series-12-42mm-bestbuy",
+        "apple-airpods-pro-3-walmart-dec13"
+      ]
+    },
+    {
+      "id": "asus-rog-strix-g16-rtx5060-walmart",
+      "title": "ASUS ROG Strix G16 Gaming Laptop, Ryzen 9 9955HX, RTX 5060, 16GB, 1TB",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-Gaming-Laptop-16-WUXGA-165Hz-AMD-Ryzen-9-9955HX-NVIDIA-GeForce-RTX-5060-16GB-1TB-SSD-Windows-11-Eclipse-Gray/13567365941",
+      "category": "tech",
+      "blurb": "A 16-inch 165Hz gaming laptop with a Ryzen 9 9955HX and RTX 5060, sold and shipped by Walmart as a Rollback. Fast enough for current games at sensible settings, with a full terabyte of storage.",
+      "label": "Rollback",
+      "added": "2026-12-13",
+      "expires": "2026-12-16",
+      "source": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-Gaming-Laptop-16-WUXGA-165Hz-AMD-Ryzen-9-9955HX-NVIDIA-GeForce-RTX-5060-16GB-1TB-SSD-Windows-11-Eclipse-Gray/13567365941",
+      "price": 1399,
+      "price_checked": "2026-12-13"
+    },
+    {
+      "id": "lego-pokemon-umbreon-garchomp-walmart",
+      "title": "LEGO Pokémon SMART Play: Umbreon vs Garchomp Championship Battle (72165)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
+      "category": "toys",
+      "blurb": "A LEGO Pokémon battle set with two brick-built figures and two SMART Tags, sold and shipped by Walmart as a Rollback. Note it needs a SMART Brick from another set to light up and make sounds.",
+      "label": "Gift idea",
+      "added": "2026-12-13",
+      "expires": "2026-12-16",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
+      "price": 64,
+      "price_checked": "2026-12-13"
     }
   ]
 }
