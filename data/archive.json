@@ -2169,6 +2169,110 @@
       "source": "https://www.walmart.com/shop/savings/electronics",
       "price": 49.98,
       "price_checked": "2026-12-12"
+    },
+    {
+      "id": "oral-b-io-series-6-walmart",
+      "title": "Oral-B iO Series 6 Electric Toothbrush (Black Lava)",
+      "short_name": "Oral-B iO Series 6",
+      "hook": "Smart Brush Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Oral-B-iO-Series-6-Electric-Toothbrush-with-1-Brush-Head-Black-Lava-for-Adults-Children-3/663760398",
+      "category": "beauty",
+      "blurb": "A mid-range model in Oral-B's iO line, on Rollback and sold by Walmart. It gets the quiet magnetic motor and pressure warning of the pricier iO brushes without paying for extras most people skip.",
+      "label": "Rollback",
+      "added": "2026-12-10",
+      "expires": "2026-12-13",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Oral-B-iO-Series-6-Electric-Toothbrush-with-1-Brush-Head-Black-Lava-for-Adults-Children-3/663760398",
+      "price": 119.97,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Walmart has the Oral-B iO Series 6 in Black Lava on Rollback at $119.97 today, against a listed $147.99. It is sold and shipped by Walmart.com and comes with one brush head. This is the first time we've tracked this model, so we can't tell you how it compares with earlier prices; what we can say is that it sits in the middle of the iO range, below the Series 9 and 10 that carry most of the marketing.",
+        "Every iO brush uses Oral-B's magnetic drive, which is noticeably quieter and smoother than older Oral-B models, and a light that warns you when you press too hard. The Series 6 adds several cleaning modes and a small display. Those are the features most people use every day; the extras on the top models, such as more modes and a fancier charging case, matter less.",
+        "It suits someone still using a manual toothbrush or an older electric one, and it's a practical gift that gets used twice a day. Skip it if the person is happy with a basic brush, or if replacement heads are a sticking point: iO heads cost more than standard Oral-B heads and don't fit older Oral-B handles.",
+        "Before you buy, check the listing says iO Series 6 and the color you want, and that Walmart.com is the seller rather than a marketplace store. Toothbrushes often have stricter return rules once opened, so read the return terms on the page. For a smaller grooming gift, the Philips OneBlade 360 Face on our site today is a stocking-stuffer option."
+      ],
+      "who_for": "Someone ready to move up from a manual or older electric toothbrush.",
+      "skip_if": "They're happy with a basic brush or don't want to pay more for iO-only replacement heads.",
+      "related": [
+        "philips-oneblade-360-face-walmart",
+        "solo-stove-mesa-xl-walmart",
+        "toniebox-2-bluey-walmart-dec"
+      ]
+    },
+    {
+      "id": "philips-oneblade-360-face-walmart",
+      "title": "Philips OneBlade 360 Face Hybrid Trimmer and Shaver (QP2724/70)",
+      "short_name": "Philips OneBlade 360 Face",
+      "hook": "Stocking Stuffer",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Philips-Norelco-Oneblade-360-Face-Hybrid-Electric-Trimmer-and-Shaver-QP2724-70/1218599001",
+      "category": "beauty",
+      "blurb": "Philips' OneBlade trims, edges and shaves with one tool, wet or dry. This Face version with a 5-in-1 comb is on Rollback at Walmart and small enough for a stocking.",
+      "label": "Stocking stuffer",
+      "added": "2026-12-10",
+      "expires": "2026-12-13",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Philips-Norelco-Oneblade-360-Face-Hybrid-Electric-Trimmer-and-Shaver-QP2724-70/1218599001",
+      "price": 29.96,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Walmart has the Philips OneBlade 360 Face (model QP2724/70) on Rollback at $29.96 today, against a listed $39.96. It is sold and shipped by Walmart.com. It's a small price for a tool that does three jobs, which is why it works as a stocking stuffer rather than a main present.",
+        "The OneBlade isn't a traditional foil shaver or a clipper. It has a single small blade that moves quickly behind a guard, so it can trim stubble to an even length, line up the edges of a beard and take hair down close to the skin, without the nicks of a razor. The 360 blade flexes to follow the jaw, and this kit includes a 5-in-1 adjustable comb. It works wet or dry, so it can be used in the shower.",
+        "It suits anyone who keeps stubble or a short beard, and people with sensitive skin who find razors irritating. Skip it if the person wants a baby-smooth shave every morning; a foil or rotary shaver gets closer. It's also not built for long beards or head hair.",
+        "Before you buy, check the model number. Walmart lists several OneBlade versions, including Face + Body kits with extra combs and a body guard, which cost a little more and suit someone who grooms more than their face. Replacement blades are sold separately and need changing every few months. For a bigger grooming gift, compare the Oral-B iO Series 6 on our site today."
+      ],
+      "who_for": "Anyone with stubble or a short beard who wants one tool to trim, edge and shave.",
+      "skip_if": "They want the closest possible daily shave, or need a clipper for long hair.",
+      "related": [
+        "oral-b-io-series-6-walmart",
+        "crocs-baya-clogs-walmart",
+        "lego-pokemon-mewtwo-lab-walmart"
+      ]
+    },
+    {
+      "id": "solo-stove-mesa-xl-walmart",
+      "title": "Solo Stove Mesa XL Tabletop Fire Pit with Stand (Ash)",
+      "short_name": "Solo Stove Mesa XL",
+      "hook": "Tabletop Fire Pit Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Solo-Stove-Mesa-XL-Outdoor-Patio-Tabletop-Fire-Pit-with-Stand-Wood-or-Pellet-Bonfire-Ash/3911690869",
+      "category": "outdoors",
+      "blurb": "Solo Stove's largest tabletop fire pit, which burns wood or pellets, on Rollback and sold by Walmart. A patio gift that doesn't need a backyard-sized fire pit.",
+      "label": "Rollback",
+      "added": "2026-12-10",
+      "expires": "2026-12-13",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Solo-Stove-Mesa-XL-Outdoor-Patio-Tabletop-Fire-Pit-with-Stand-Wood-or-Pellet-Bonfire-Ash/3911690869",
+      "price": 69.97,
+      "price_checked": "2026-12-13",
+      "write_up": [
+        "Walmart has the Solo Stove Mesa XL in the Ash color on Rollback at $69.97 today, against a listed $99.97. It is sold and shipped by Walmart.com and comes with a stand. Other colors appear on the same page at slightly higher prices, so the Ash finish is the one to pick if price is the point.",
+        "The Mesa line is Solo Stove's tabletop fire pit: a small stainless steel burner that sits on a patio table and burns wood or pellets. It uses the same double-wall design as the company's larger Bonfire and Ranger pits, which pulls air in to burn the smoke off, so it puts out much less smoke than an open bowl. The XL is the biggest Mesa, and the stand lifts it off the table so the surface underneath stays cooler.",
+        "It suits people with a balcony, small patio or deck who want a fire to sit around but have no room for a full fire pit. It's also an easy gift for someone who already owns a bigger Solo Stove. Skip it if you're expecting real warmth for a group on a cold night: a tabletop fire is mainly for atmosphere, and a full-size pit throws far more heat.",
+        "Before you buy, check your building or HOA rules on open flames, especially on apartment balconies. Confirm the listing says Mesa XL, not the smaller Mesa, and that Walmart.com is the seller. You'll need pellets or small pieces of wood, which are sold separately."
+      ],
+      "who_for": "Someone with a small patio or balcony who wants a low-smoke fire to sit around.",
+      "skip_if": "Open flames aren't allowed where they live, or they want real heat for a group.",
+      "related": [
+        "oral-b-io-series-6-walmart",
+        "ninja-slushi-fs300-walmart-dec",
+        "samsung-85-m70hb-walmart"
+      ]
+    },
+    {
+      "id": "asus-rog-strix-g16-rtx5060-walmart",
+      "title": "ASUS ROG Strix G16 Gaming Laptop, Ryzen 9 9955HX, RTX 5060, 16GB, 1TB",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-Gaming-Laptop-16-WUXGA-165Hz-AMD-Ryzen-9-9955HX-NVIDIA-GeForce-RTX-5060-16GB-1TB-SSD-Windows-11-Eclipse-Gray/13567365941",
+      "category": "tech",
+      "blurb": "A 16-inch 165Hz gaming laptop with a Ryzen 9 9955HX and RTX 5060, sold and shipped by Walmart as a Rollback. Fast enough for current games at sensible settings, with a full terabyte of storage.",
+      "label": "Rollback",
+      "added": "2026-12-13",
+      "expires": "2026-12-13",
+      "source": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-Gaming-Laptop-16-WUXGA-165Hz-AMD-Ryzen-9-9955HX-NVIDIA-GeForce-RTX-5060-16GB-1TB-SSD-Windows-11-Eclipse-Gray/13567365941",
+      "price": 1399,
+      "price_checked": "2026-12-13"
     }
   ]
 }
