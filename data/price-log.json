@@ -14,6 +14,12 @@
           "retailer": "bestbuy",
           "price": 49.99,
           "deal": "amazon-echo-dot-max-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 49.99,
+          "deal": "amazon-echo-dot-max-bestbuy"
         }
       ]
     },
@@ -28,6 +34,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 99.99,
+          "deal": "amazon-echo-show-8-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 99.99,
           "deal": "amazon-echo-show-8-bestbuy"
@@ -80,6 +92,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 429,
+          "deal": "apple-airpods-max-2-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 429,
           "deal": "apple-airpods-max-2-bestbuy"
@@ -148,6 +166,12 @@
           "retailer": "walmart",
           "price": 149,
           "deal": "apple-airpods-pro-3-walmart-dec13"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec13"
         }
       ]
     },
@@ -188,6 +212,12 @@
           "retailer": "walmart",
           "price": 179,
           "deal": "apple-watch-se-3-40mm-walmart"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 179,
+          "deal": "apple-watch-se-3-40mm-walmart"
         }
       ]
     },
@@ -225,6 +255,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 329,
+          "deal": "apple-watch-series-12-42mm-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 329,
           "deal": "apple-watch-series-12-42mm-bestbuy"
@@ -270,6 +306,12 @@
       "points": [
         {
           "date": "2026-12-14",
+          "retailer": "walmart",
+          "price": 134,
+          "deal": "barbie-dreamhouse-jkg84-walmart"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "walmart",
           "price": 134,
           "deal": "barbie-dreamhouse-jkg84-walmart"
@@ -472,6 +514,28 @@
         }
       ]
     },
+    "cuisinart-ctoa-122nas-target": {
+      "title": "Cuisinart CTOA-122",
+      "points": [
+        {
+          "date": "2026-12-15",
+          "retailer": "target",
+          "price": 99.99,
+          "deal": "cuisinart-ctoa-122nas-target"
+        }
+      ]
+    },
+    "dell-15-dc15250-i5-walmart": {
+      "title": "Dell 15 DC15250 15.6\" FHD Touchscreen Laptop, Core i5-1334U, 8GB, 512GB SSD",
+      "points": [
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 449,
+          "deal": "dell-15-dc15250-i5-walmart"
+        }
+      ]
+    },
     "delonghi-stilosa-walmart": {
       "title": "De'Longhi Stilosa",
       "points": [
@@ -541,6 +605,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 269.99,
+          "deal": "dyson-v9-motorbar-bestbuy-dec"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 269.99,
           "deal": "dyson-v9-motorbar-bestbuy-dec"
@@ -663,6 +733,12 @@
           "retailer": "walmart",
           "price": 98,
           "deal": "huffy-spider-man-16-bike-walmart"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 95.99,
+          "deal": "huffy-spider-man-16-bike-walmart"
         }
       ]
     },
@@ -761,6 +837,23 @@
           "retailer": "walmart",
           "price": 109,
           "deal": "keurig-k-duo-essentials-walmart"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "keurig-k-duo-essentials-walmart"
+        }
+      ]
+    },
+    "keurig-k-mini-go-target": {
+      "title": "Keurig K-Mini Go Single-Serve K-Cup Pod Coffee Maker (Gray)",
+      "points": [
+        {
+          "date": "2026-12-15",
+          "retailer": "target",
+          "price": 49.99,
+          "deal": "keurig-k-mini-go-target"
         }
       ]
     },
@@ -795,6 +888,12 @@
           "retailer": "bestbuy",
           "price": 299.99,
           "deal": "kitchenaid-5-5qt-bowl-lift-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "target",
+          "price": 299.99,
+          "deal": "kitchenaid-ksm55-target-dec"
         }
       ]
     },
@@ -954,6 +1053,12 @@
           "retailer": "walmart",
           "price": 64,
           "deal": "lego-pokemon-umbreon-garchomp-walmart"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 64,
+          "deal": "lego-pokemon-umbreon-garchomp-walmart"
         }
       ]
     },
@@ -1006,6 +1111,12 @@
           "retailer": "bestbuy",
           "price": 699.99,
           "deal": "lg-55-b6e-oled-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-55-b6e-oled-bestbuy"
         }
       ]
     },
@@ -1026,6 +1137,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 1399.99,
+          "deal": "lg-65-c6-oled-bestbuy-dec14"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 1399.99,
           "deal": "lg-65-c6-oled-bestbuy-dec14"
@@ -1143,6 +1260,12 @@
           "retailer": "bestbuy",
           "price": 179.99,
           "deal": "ninja-creami-deluxe-nc501-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 179.99,
+          "deal": "ninja-creami-deluxe-nc501-bestbuy"
         }
       ]
     },
@@ -1162,6 +1285,12 @@
       "points": [
         {
           "date": "2026-12-14",
+          "retailer": "walmart",
+          "price": 119,
+          "deal": "ninja-hyperheat-pc200-walmart"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "walmart",
           "price": 119,
           "deal": "ninja-hyperheat-pc200-walmart"
@@ -1321,6 +1450,12 @@
           "retailer": "target",
           "price": 119.99,
           "deal": "oral-b-io7-target"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "target",
+          "price": 119.99,
+          "deal": "oral-b-io7-target"
         }
       ]
     },
@@ -1430,6 +1565,12 @@
           "retailer": "walmart",
           "price": 97,
           "deal": "pioneer-woman-40pc-cookware-walmart"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 97,
+          "deal": "pioneer-woman-40pc-cookware-walmart"
         }
       ]
     },
@@ -1470,6 +1611,12 @@
           "retailer": "walmart",
           "price": 398,
           "deal": "razor-mx650-dirt-rocket-walmart"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 398,
+          "deal": "razor-mx650-dirt-rocket-walmart"
         }
       ]
     },
@@ -1501,6 +1648,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 59.99,
+          "deal": "ring-battery-doorbell-2k-indoor-cam-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 59.99,
           "deal": "ring-battery-doorbell-2k-indoor-cam-bestbuy"
@@ -1606,6 +1759,12 @@
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "segway-e2-pro-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "segway-e2-pro-bestbuy"
         }
       ]
     },
@@ -1646,6 +1805,17 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-flexstyle-hd433-bestbuy"
+        }
+      ]
+    },
+    "shark-glam-hd6051-bestbuy": {
+      "title": "Shark Glam",
+      "points": [
+        {
+          "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 349.99,
+          "deal": "shark-glam-hd6051-bestbuy"
         }
       ]
     },
@@ -1704,6 +1874,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-matrix-ur2350s-bestbuy"
+        },
+        {
+          "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-matrix-ur2350s-bestbuy"
         }
       ]
     },
@@ -1747,6 +1923,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "walmart",
+          "price": 118,
+          "deal": "shark-navigator-nv380-walmart-dec14"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "walmart",
           "price": 118,
           "deal": "shark-navigator-nv380-walmart-dec14"
@@ -1857,6 +2039,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy-gift"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy-gift"
@@ -1983,6 +2171,12 @@
         },
         {
           "date": "2026-12-14",
+          "retailer": "walmart",
+          "price": 187,
+          "deal": "vizio-50-quantum-qled-walmart"
+        },
+        {
+          "date": "2026-12-15",
           "retailer": "walmart",
           "price": 187,
           "deal": "vizio-50-quantum-qled-walmart"
