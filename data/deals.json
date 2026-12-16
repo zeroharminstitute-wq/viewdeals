@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "deals": [
     {
       "id": "lg-55-b6e-oled-bestbuy",
@@ -16,7 +16,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ",
       "price": 699.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has the 55-inch LG B6E, model OLED55B6EUA, at $699.99 this morning against a comparable value of $1,399.99. The page tags it as a Gift Ready Deal, and Best Buy's banner says that sale ends December 17, so unlike the one-day TV deals this week, there is time to measure the wall before ordering. It is sold by Best Buy and marked Only at Best Buy.",
         "The B6E is a Best Buy version of LG's entry OLED range. The reason to buy any OLED is the picture in a dark room: every pixel makes its own light, so black is truly black and bright highlights don't bloom into the shadows around them. At 55 inches it fits most living rooms and bedrooms, and it is a strong screen for movies and console gaming.",
@@ -47,7 +47,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/sony-wh-1000xm6-best-wireless-noise-cancelling-headphones-black/J7XSRH5RCF/sku/6620467",
       "price": 348,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy still has the black Sony WH-1000XM6 at $348, $110 under its regular price. Yesterday we listed it as a one-day chance because Best Buy's previous sale was ending; this morning the same price is back under the new Gift-Ready Deals banner, which Best Buy says runs through December 17. Our own price record shows $348 at Best Buy all four times we checked it in December, so this is a steady price rather than a flash drop.",
         "The XM6 is Sony's current top over-ear model and the successor to the XM5. It is built around strong noise cancelling, long battery life and a fit made for long flights, and it now folds into its case. It works the same with iPhone and Android phones.",
@@ -60,36 +60,6 @@
         "apple-airpods-pro-3-walmart-dec",
         "lg-55-b6e-oled-bestbuy",
         "apple-watch-series-12-42mm-bestbuy"
-      ]
-    },
-    {
-      "id": "shark-matrix-ur2350s-bestbuy",
-      "title": "Shark Matrix Robot Vacuum with 30-Day Self-Empty Base (UR2350S)",
-      "short_name": "Shark Matrix UR2350S",
-      "hook": "Self-Emptying Robot",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/shark-matrix-robot-vacuum-with-30-day-self-empty-base-precision-home-mapping-pet-friendly-ur2350s-gray/JXJVXGVW43",
-      "category": "home",
-      "blurb": "A Shark robot vacuum that maps your home and empties itself into its base, sold by Best Buy for a fraction of its regular price in the Gift-Ready Deals sale.",
-      "label": "Ends Dec 17",
-      "added": "2026-12-11",
-      "expires": "2026-12-17",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/product/shark-matrix-robot-vacuum-with-30-day-self-empty-base-precision-home-mapping-pet-friendly-ur2350s-gray/JXJVXGVW43",
-      "price": 199.99,
-      "price_checked": "2026-12-15",
-      "write_up": [
-        "Best Buy has the Shark Matrix UR2350S at $199.99 this morning, against a regular price of $599.99. It is tagged as a Gift Ready Deal, part of the sale Best Buy says runs through December 17, and Best Buy's own page marks it as one of the best-selling robot vacuums it carries. It is sold by Best Buy.",
-        "The appeal is how little it asks of you. It maps the home so you can send it to clean a single room, and after each run it empties its bin into the base, which Shark says holds about a month of debris. Pet owners get the most out of that, because fur fills a robot's own small bin quickly. At this price it costs less than many robots that still need emptying by hand.",
-        "It suits busy households, pet owners and anyone who wants floors kept tidy between proper cleans. Skip it if your home is mostly deep shag rugs, tight clutter or lots of cords on the floor; robots struggle there. It is a vacuum only, so if you need to wash hard floors, look at a mop model instead. For spills on carpets and car seats, the Bissell Little Green at Walmart on our site is the better tool, and the Shark Navigator upright at Walmart handles the deep cleans a robot can't.",
-        "Before you buy, confirm the model number reads UR2350S and that the base is included. Base bags or filters need replacing in time, so check the price of spares. Choose the new unit sold by Best Buy over open-box, and read the return window on the page."
-      ],
-      "who_for": "Pet owners and busy households who want a robot that maps rooms and empties itself.",
-      "skip_if": "Your floors are mostly cluttered, corded or thick shag, or you need a robot that also mops.",
-      "related": [
-        "shark-navigator-nv380-walmart",
-        "bissell-little-green-3369-walmart",
-        "ninja-slushi-fs300-walmart-dec"
       ]
     },
     {
@@ -107,7 +77,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/apple-watch-series-12-gps-42mm-aluminum-case-with-sand-sport-band-s-m-light-gold-2026/JJGCQP9FS8",
       "price": 329,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has the 42mm Apple Watch Series 12 in light gold with a sand sport band at $329 this morning, $70 under its regular price. The page tags it as a Gift Ready Deal, the sale Best Buy says runs through December 17. 9to5Toys listed the 42mm Series 12 at $299 on December 11 and called that an all-time low, so $329 at Best Buy is a good price but not the lowest one reported.",
         "The Series 12 is Apple's current main watch, the 2026 model. For an iPhone owner it handles notifications, workouts, sleep tracking, Apple Pay and finding a lost phone, and it is the watch most people should buy unless they want the bigger Ultra.",
@@ -136,108 +106,6 @@
       "source": "https://www.bestbuy.com/top-deals"
     },
     {
-      "id": "apple-watch-se-3-40mm-walmart",
-      "title": "Apple Watch SE 3 (GPS, 40mm) Starlight Aluminum, Sand Sport Band S/M",
-      "short_name": "Apple Watch SE 3",
-      "hook": "Entry Watch Gift Pick",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
-      "category": "tech",
-      "blurb": "Apple's lower-priced watch in the 40mm GPS size, sold by Walmart well under its regular price. A first smartwatch for an iPhone owner who doesn't need every Series 12 extra.",
-      "label": "Gift idea",
-      "added": "2026-12-12",
-      "expires": "2026-12-15",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
-      "price": 179,
-      "price_checked": "2026-12-15",
-      "write_up": [
-        "Walmart has the Apple Watch SE 3 in the 40mm GPS size at $179 this morning, against a listed regular price of $249, and it is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date for the cut, so treat it as a price that could move any day.",
-        "The SE is Apple's entry watch. It does the everyday things most people buy an Apple Watch for: notifications on the wrist, Apple Pay, workout and step tracking, sleep tracking and fall detection, all paired to an iPhone. What it gives up against the Series 12 are some of the premium extras, and that is why the gap in price is so large.",
-        "Buy it for a teenager, a parent or anyone getting a first smartwatch who uses an iPhone. Skip it if the person uses an Android phone, because an Apple Watch only pairs with an iPhone. If they want the larger screen and the fuller feature set, the Apple Watch Series 12 at Best Buy on our site is the step up, and its Gift-Ready price runs through December 17.",
-        "Before you buy, check three things on the page: GPS rather than GPS + Cellular, 40mm rather than 44mm, and the band size. This listing is the small/medium band; Walmart sells medium/large and the 44mm case as separate options at different prices. Keep the box sealed until it is opened on the day, and read Walmart's holiday return window on the page."
-      ],
-      "who_for": "An iPhone owner getting a first smartwatch for notifications, workouts, sleep tracking and Apple Pay.",
-      "skip_if": "The person uses an Android phone, or wants the bigger screen and extras of the Series 12.",
-      "related": [
-        "apple-watch-series-12-42mm-bestbuy",
-        "apple-airpods-pro-3-walmart-dec",
-        "sony-wh-1000xm6-bestbuy-gift"
-      ]
-    },
-    {
-      "id": "razor-mx650-dirt-rocket-walmart",
-      "title": "Razor Dirt Rocket MX650 36V Electric Dirt Bike",
-      "short_name": "Razor MX650 Dirt Rocket",
-      "hook": "Teen Ride-On Gift",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
-      "category": "toys",
-      "blurb": "Razor's largest Dirt Rocket electric dirt bike, sold by Walmart on Rollback. A big under-the-tree gift for an older kid or teen who has outgrown scooters.",
-      "label": "Gift idea",
-      "added": "2026-12-12",
-      "expires": "2026-12-15",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
-      "price": 398,
-      "price_checked": "2026-12-15",
-      "write_up": [
-        "Walmart has the Razor Dirt Rocket MX650 on Rollback at $398 this morning, down from a listed $749, sold and shipped by Walmart.com. That is close to half off one of the bigger ride-on gifts you can still order before Christmas. Walmart doesn't list an end date.",
-        "The MX650 is the top model in Razor's Dirt Rocket line. Walmart's page lists a top speed of up to 17 mph and about 40 minutes of continuous riding from a 36V sealed lead-acid battery, with the charger included and an electrical system certified to the UL 2272 safety standard. It looks and rides like a small motocross bike, with no gas and no engine noise.",
-        "It suits an older kid or teen with a yard, a driveway or a private trail to ride on. Skip it if there is nowhere legal and safe to ride, or if the rider is young or small: check Razor's age and weight limits on the page against the rider before you order. Budget for a helmet and pads too. For a younger child, a smaller ride-on or a building set is a far easier gift, and for a teen who would rather have tech, the Apple Watch SE 3 at Walmart on our site costs less than half as much.",
-        "Before you buy, know that lead-acid batteries charge slowly, so plan a full charge before the first ride, and the bike comes in a large, heavy box that needs some assembly. Confirm the model reads MX650 rather than the smaller MX350 or MX400, and read the return window, since bulky items can be harder to send back."
-      ],
-      "who_for": "An older kid or teen with a safe private place to ride who is ready to move up from scooters.",
-      "skip_if": "There is nowhere safe to ride, or the rider is under Razor's stated age and size limits.",
-      "related": [
-        "apple-watch-se-3-40mm-walmart",
-        "ninja-creami-deluxe-nc501-bestbuy",
-        "apple-watch-series-12-42mm-bestbuy"
-      ]
-    },
-    {
-      "id": "keurig-k-duo-essentials-walmart",
-      "title": "Keurig K-Duo Essentials Hot & Iced Single-Serve and Carafe Coffee Maker",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-      "category": "home",
-      "blurb": "Keurig's two-way brewer, sold by Walmart on Rollback. It makes a single cup from a K-Cup pod or a full carafe from ground coffee, which suits a house with guests coming for the holidays.",
-      "label": "Rollback",
-      "added": "2026-12-12",
-      "expires": "2026-12-15",
-      "source": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-      "price": 109,
-      "price_checked": "2026-12-15"
-    },
-    {
-      "id": "vizio-50-quantum-qled-walmart",
-      "title": "VIZIO 50\" Class Quantum 4K QLED HDR Smart TV (VQD50M-08)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878",
-      "category": "tech",
-      "blurb": "A 50-inch 4K QLED from VIZIO, sold by Walmart on Rollback. A low-cost screen for a bedroom, dorm or playroom rather than the main living-room TV.",
-      "label": "Rollback",
-      "added": "2026-12-12",
-      "expires": "2026-12-15",
-      "source": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878",
-      "price": 187,
-      "price_checked": "2026-12-15"
-    },
-    {
-      "id": "pioneer-woman-40pc-cookware-walmart",
-      "title": "The Pioneer Woman 40-Piece Nonstick Cookware and Bakeware Set, Vintage Speckle Cream",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692",
-      "category": "home",
-      "blurb": "A big pots, pans and bakeware set from Walmart's Pioneer Woman line, sold by Walmart on Rollback. A one-box kitchen start for a first apartment, with holiday baking pieces included.",
-      "label": "Rollback",
-      "added": "2026-12-12",
-      "expires": "2026-12-15",
-      "source": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692",
-      "price": 97,
-      "price_checked": "2026-12-15"
-    },
-    {
       "id": "ninja-creami-deluxe-nc501-bestbuy",
       "title": "Ninja CREAMi Deluxe 11-in-1 Ice Cream and Frozen Treat Maker (NC501, Navy)",
       "short_name": "Ninja CREAMi Deluxe",
@@ -253,7 +121,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/ninja-creami-deluxe-11-in-1-ice-cream-and-frozen-treat-maker-xl-24oz-pints-sorbet-gelato-milkshakes-frozen-yogurt-navy/JXJVXLGLPK",
       "price": 179.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has the Ninja CREAMi Deluxe, model NC501, at $179.99 this morning against a comparable value of $249.99. The page tags it as a Gift Ready Deal, and Best Buy's banner says that sale ends December 17, so there is time to order and still have it arrive before Christmas. It is sold by Best Buy.",
         "The CREAMi works differently from a churn-style ice cream maker. You freeze a base in its pint tub overnight, then the machine shaves and spins it into ice cream, sorbet, gelato, a milkshake or frozen yogurt in a few minutes. The Deluxe is the bigger version: Best Buy's page says its 24-ounce tubs hold half again as much as the original CREAMi, and it adds programs such as Italian ice and frozen yogurt.",
@@ -269,36 +137,6 @@
       ]
     },
     {
-      "id": "dyson-v9-motorbar-bestbuy-dec",
-      "product": "dyson-v9-motorbar-walmart",
-      "title": "Dyson V9 Motorbar Lightweight Cordless Vacuum (Nickel/Nickel)",
-      "short_name": "Dyson V9 Motorbar",
-      "hook": "Black Friday Price Again",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/dyson-v9-motorbar-newest-model-lightweight-cordless-vacuum-cleaner-nickel-nickel/J3ZCSY25LR",
-      "category": "home",
-      "blurb": "Dyson's cordless stick vacuum with the anti-tangle Motorbar head, sold by Best Buy for well under its comparable value. It turns into a handheld for stairs, cars and shelves.",
-      "label": "Price drop",
-      "added": "2026-12-12",
-      "expires": "2026-12-15",
-      "source": "https://www.bestbuy.com/product/dyson-v9-motorbar-newest-model-lightweight-cordless-vacuum-cleaner-nickel-nickel/J3ZCSY25LR",
-      "price": 269.99,
-      "price_checked": "2026-12-15",
-      "write_up": [
-        "Best Buy has the Dyson V9 Motorbar, model 626426-01, at $269.99 this morning against a comparable value of $599.99, sold by Best Buy. Our own price record shows Walmart selling the same vacuum for $269.95 on each of our checks from November 26 to 29, over Black Friday week, so this is that Black Friday level back again at a different store. Best Buy gives no end date.",
-        "The V9 is a cordless stick vacuum that converts into a handheld with one click, so the same machine does floors, stairs, the car and the tops of shelves. The Motorbar head is built to keep long hair from wrapping around the brush bar, which is the main chore with most stick vacuums in homes with pets or long-haired people. Best Buy's page lists a two-year limited warranty.",
-        "Buy it for an apartment, a small house, or as a second vacuum for quick upstairs cleanups. Skip it if it has to clean a large carpeted house in one go: battery runtime on a stick vacuum is limited, especially on the strongest setting, and a corded upright such as the Shark Navigator at Walmart on our site has no time limit at all. If you'd rather not push a vacuum at all, the self-emptying Shark Matrix robot at Best Buy on our site runs on a schedule.",
-        "Before you buy, check the name says V9 Motorbar and the model number matches, since Dyson sells several V-series models with similar names at very different prices. Pick the new unit sold by Best Buy, not open-box, and read the return window on the page."
-      ],
-      "who_for": "Apartment dwellers and pet or long-hair households who want a light cordless vacuum that also works as a handheld.",
-      "skip_if": "You need to clean a large carpeted home in one session on a single charge.",
-      "related": [
-        "shark-matrix-ur2350s-bestbuy",
-        "shark-navigator-nv380-walmart",
-        "ninja-creami-deluxe-nc501-bestbuy"
-      ]
-    },
-    {
       "id": "apple-airpods-pro-3-walmart-dec13",
       "product": "apple-airpods-pro-3",
       "title": "Apple AirPods Pro 3",
@@ -309,13 +147,12 @@
       "category": "tech",
       "blurb": "Apple's current noise-cancelling earbuds, sold and shipped by Walmart at a big cut from their regular price. The easy gift for anyone with an iPhone who still uses wired or older buds.",
       "label": "Gift idea",
-      "featured": true,
       "added": "2026-12-13",
       "expires": "2026-12-16",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
       "price": 149,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Walmart lists the AirPods Pro 3 at $149 this morning, against a regular price of $249 shown on the same page, and the listing is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date, so treat it as a price that could change before Christmas.",
         "These are Apple's top in-ear model: active noise cancellation, a transparency mode for hearing the room, and quick pairing with an iPhone, iPad or Mac signed into the same Apple account. Walmart's listing quotes up to 10 hours of listening per charge. For someone moving up from AirPods 2 or a cheap pair of buds, the jump in quiet on a plane or a train is the main reason to buy.",
@@ -345,7 +182,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
       "price": 99.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has the newest Echo Show 8 at $99.99 in its Gift-Ready Deals sale, which Best Buy says ends December 17. The page lists a comparable value of $199.99, and the unit is sold by Best Buy itself.",
         "The Show 8 is the middle size of Amazon's smart displays: an 8.7-inch HD screen with speakers Amazon describes as spatial audio, built for its newer Alexa+ assistant. In practice it is a screen you talk to: kitchen timers and recipes, a photo frame, video calls, a look at a doorbell camera, and a control panel for lights and plugs.",
@@ -375,7 +212,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/ring-smart-battery-doorbell-2k-2026-retinal-2k-wide-video-6x-zoom-two-way-talk-built-in-battery-indoor-cam-plus-silver/J39TLSPKF8",
       "price": 59.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy is selling this Ring bundle, the 2026 Smart Battery Doorbell 2K plus an Indoor Cam Plus, for $59.99 in its Gift-Ready Deals sale, which runs through December 17. The page shows $80 off and lists Best Buy as the seller.",
         "The doorbell runs on a built-in rechargeable battery, so it does not need existing doorbell wiring. Best Buy's listing describes 2K video with a wide view, 6x zoom and two-way talk. The indoor camera that comes with it covers an entryway, a pet's corner or a front room, all in the same Ring app as the doorbell.",
@@ -403,7 +240,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/amazon-echo-dot-max-2025-alexa-speaker-w-room-filling-sound-and-built-in-smart-home-hub-designed-for-alexa-graphite/J39TLS9KPV",
       "price": 49.99,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
     },
     {
       "id": "segway-e2-pro-bestbuy",
@@ -420,7 +257,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
       "price": 399.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has the Segway E2 Pro at $399.99 in its Gift-Ready Deals sale, $200 under the comparable value shown on the page, and Best Buy is the seller. The sale runs through December 17.",
         "The E2 Pro is Segway's entry commuter model. Best Buy's listing quotes up to 21.7 miles of range and an 18.6 mph top speed, and it works with Apple's Find My network, so an iPhone owner can see where the scooter was last parked. Segway is one of the better-known scooter makers, which matters for parts and repairs after the first year.",
@@ -448,7 +285,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
       "price": 64,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "short_name": "LEGO Pokémon Battle Set",
       "hook": "Build for Fans 10+",
       "write_up": [
@@ -482,7 +319,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/apple-airpods-max-2-usb-c-midnight/JJGCQYH99P",
       "price": 429,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has AirPods Max 2 in Midnight at $429 this morning against a listed comparable value of $549, sold by Best Buy as part of its Gift-Ready Deals sale, which the page says ends December 17. Our own price record had this model at $449 at Walmart on December 3, so this is $20 under the last price we logged.",
         "The second-generation Max runs on Apple's H2 chip. Best Buy's listing quotes up to 1.5 times the noise cancelling of the first model, Adaptive Audio and Conversation Awareness, personalised Spatial Audio, Live Translation through Apple Intelligence, lossless audio over a USB-C cable, and up to 20 hours of listening on a charge with noise cancelling on.",
@@ -511,7 +348,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/lg-65-class-c6-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-2026/JJ8VPZKZ8H",
       "price": 1399.99,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
     },
     {
       "id": "oral-b-io7-target",
@@ -528,7 +365,7 @@
       "event": "holiday-gifts",
       "source": "https://www.target.com/p/oral-b-io-series-7-electric-toothbrush-with-2-brush-heads/-/A-84174688",
       "price": 119.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Target has the Oral-B iO Series 7 in Black Onyx at $119.99 this morning, marked down from a regular $219.99 and sold by Target as part of its sale on electric toothbrushes and oral care. The page doesn't give an end date, and the price shown needs no coupon or Circle membership.",
         "The iO7 sits near the top of Oral-B's iO range. Target's listing describes an interactive display for picking cleaning modes and checking time, battery and when to change the head, a pressure sensor that signals when you brush too hard or too gently, and Bluetooth tracking through the Oral-B app. This bundle adds a travel case and a second brush head.",
@@ -553,13 +390,12 @@
       "category": "toys",
       "blurb": "The current Barbie DreamHouse, a three-storey main house plus a second movable house, sold by Walmart on Rollback. The big under-the-tree toy for a Barbie fan, with pools, slides and an elevator.",
       "label": "Rollback",
-      "featured": true,
       "added": "2026-12-14",
       "expires": "2026-12-17",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Barbie-DreamHouse-Dollhouse-2-Pools-2-Slides-2-Houses-Elevator-with-3-Levels-65-Pieces-Including-Furniture-Accessories/19000810825",
       "price": 134,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Walmart has the Barbie DreamHouse, Mattel model JKG84, on Rollback at $134 this morning against a listed $215.99, sold and shipped by Walmart.com. That puts the headline Barbie gift of the year well under its usual price with ten days left before Christmas. Walmart doesn't show an end date.",
         "This version is built around two houses: a three-storey main house and a smaller second structure that moves around and links to it with a bridge. Walmart's listing counts two pools, two slides and an elevator, with more than 65 furniture and accessory pieces, swings and window frames that swap between day and night scenes. Mattel rates it for ages 3 and up.",
@@ -587,7 +423,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/16-Marvel-Spider-Man-Bike-for-Boys-by-Huffy/855073177",
       "price": 95.99,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
     },
     {
       "id": "shark-navigator-nv380-walmart-dec14",
@@ -602,7 +438,7 @@
       "expires": "2026-12-17",
       "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
       "price": 118,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
     },
     {
       "id": "ninja-hyperheat-pc200-walmart",
@@ -616,7 +452,7 @@
       "expires": "2026-12-17",
       "source": "https://www.walmart.com/ip/Ninja-HyperHeat-8-in-1-Electric-Pressure-Cooker-with-SimpliServe-Pot-6-5-Qt-Cooks-Up-to-2X-Faster-1200W-Feeds-8-10-Sage-Leaf/15460009949",
       "price": 119,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
     },
     {
       "id": "shark-glam-hd6051-bestbuy",
@@ -633,7 +469,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/shark-glam-ceramic-powerful-air-styling-hair-dryer-system-for-curling-air-straightening-glossing-frizzfighter-gold/JXJVXL2VSV",
       "price": 349.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Best Buy has the Shark Glam system (model HD6051) in gold at $349.99 this morning, $100 under the comparable value it lists, and sold by Best Buy itself. It's tagged as a Gift-Ready Deal, and Best Buy's sale terms say that event ends Thursday, December 17 at 11:59 p.m. Central, so this is a short window rather than an open-ended markdown.",
         "Glam is Shark's step up from the FlexStyle. Alongside the dryer, the auto-wrap curlers and the FrizzFighter finishing tool, it adds two heated ceramic attachments: one for air straightening and one for glossing. Best Buy's listing also describes a Scalp Shield mode that lowers the temperature near the scalp, three heat settings, five speeds and a cool shot. Shark says it's designed for hair types from 1A to 4C.",
@@ -663,7 +499,7 @@
       "event": "holiday-gifts",
       "source": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
       "price": 99.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Target has the Cuisinart CTOA-122NAS air fryer toaster oven at $99.99 this morning against a regular $229.99, sold by Target and listed in its top deals. Target doesn't show an end date, so treat it as a price that could change any day.",
         "It's a seven-mode countertop oven: air fry, convection bake, convection broil, bake, broil, warm and toast, on simple analog dials, at 1800 watts and up to 450°F. Target lists the inside at 0.6 cubic feet, enough for six slices of bread, a 4 lb chicken or a 12-inch pizza, and the outside at 16 by 15.5 by 14 inches.",
@@ -693,7 +529,7 @@
       "expires": "2026-12-18",
       "source": "https://www.target.com/p/kitchenaid-5-5-quart-bowl-lift-stand-mixer-ksm55/-/A-88857295",
       "price": 299.99,
-      "price_checked": "2026-12-15",
+      "price_checked": "2026-12-16",
       "write_up": [
         "Target has the KitchenAid KSM55 bowl-lift stand mixer in Empire Red at $299.99 this morning, down from a regular $499.99 and sold by Target. There's no end date on the page, so the price may not last the week.",
         "The bowl-lift design is the reason to pick this over KitchenAid's familiar tilt-head models. Target's listing says it puts twice the power into the bowl compared with the KSM150 tilt-head, locks the 5.5-quart steel bowl at three points, and has 11 speeds including a half speed for folding. KitchenAid rates it for about 11 dozen cookies or more than 7 lb of bread dough per batch. A flat beater, dough hook and whisk come in the box, and it takes KitchenAid's hub attachments.",
@@ -721,7 +557,7 @@
       "event": "holiday-gifts",
       "source": "https://www.target.com/p/keurig-k-mini-go-multicup-reservoir-single-serve-k-cup-pod-coffee-maker-with-strong-brew-button/-/A-91466170",
       "price": 49.99,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
     },
     {
       "id": "dell-15-dc15250-i5-walmart",
@@ -735,7 +571,191 @@
       "expires": "2026-12-18",
       "source": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296",
       "price": 449,
-      "price_checked": "2026-12-15"
+      "price_checked": "2026-12-16"
+    },
+    {
+      "id": "kindle-paperwhite-16gb-bestbuy-dec",
+      "product": "kindle-paperwhite-16gb",
+      "title": "Amazon Kindle Paperwhite (16 GB, 2024) - Black",
+      "short_name": "Kindle Paperwhite",
+      "hook": "Gift-Ready Reader Pick",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/amazon-kindle-paperwhite-16-gb-2024-black/J39HW6QL86",
+      "category": "tech",
+      "blurb": "The current-generation Kindle Paperwhite is part of Best Buy's Gift-Ready sale, sold and shipped by Best Buy. A good gift for a reader who still squints at a phone or an older Kindle.",
+      "label": "Ends Dec 17",
+      "featured": true,
+      "added": "2026-12-16",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals",
+      "price": 129.99,
+      "price_checked": "2026-12-16",
+      "write_up": [
+        "Best Buy has the 2024 Kindle Paperwhite with 16 GB of storage at $129.99 this morning, against a comparable value of $199.99 shown on the page. It is one of the items in Best Buy's Gift-Ready Deals, which the store says end Thursday, December 17, and it is sold by Best Buy rather than a marketplace seller.",
+        "This is the current Paperwhite generation, not the older 2021 model that still turns up in some listings, so check that the page title says 2024 before you buy. It is the ad-supported black version with 16 GB, which is plenty for a large e-book library; the Signature Edition and the Colorsoft cost more and are separate listings.",
+        "It suits a reader who reads on a phone or tablet at night, or who still has a Kindle from several years ago. Skip it if the person mostly listens to audiobooks, already owns a recent Paperwhite, or reads comics and magazines, where a colour screen or a tablet does a better job.",
+        "Best Buy's page showed free shipping and store pickup options this morning; check the date for your ZIP code if it has to arrive before Christmas, and look at Best Buy's return window on the page, which is often extended for holiday purchases. If you want a screen that does more than books, the Samsung Galaxy Tab A11+ is also on sale at Best Buy today."
+      ],
+      "who_for": "A regular reader who wants a lighter, glare-free alternative to reading on a phone or an old e-reader.",
+      "skip_if": "They mostly listen to audiobooks, already own a recent Paperwhite, or want colour for comics and magazines.",
+      "related": [
+        "samsung-galaxy-tab-a11-plus-bestbuy",
+        "apple-watch-se-3-40mm-walmart-dec16",
+        "therabody-smartgoggles-2-bestbuy"
+      ]
+    },
+    {
+      "id": "sonos-arc-ultra-bestbuy",
+      "title": "Sonos Arc Ultra 9.1.4 Channel Smart Soundbar with Dolby Atmos - Black",
+      "short_name": "Sonos Arc Ultra",
+      "hook": "Flagship Soundbar Markdown",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/sonos-arc-ultra-9-1-4-channel-smart-soundbar-with-dolby-atmos-black/J39H373F2S",
+      "category": "tech",
+      "blurb": "Sonos's top soundbar is marked down at Best Buy, sold by Best Buy. One bar handles Dolby Atmos and can grow into a full surround setup with a Sonos sub and rear speakers later.",
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals",
+      "price": 849,
+      "price_checked": "2026-12-16",
+      "write_up": [
+        "Best Buy lists the black Sonos Arc Ultra at $849 today, with a comparable value of $1,099 on the page. It sits on Best Buy's Top Deals page and is sold by Best Buy; the page doesn't give an end date, so treat it as a short-lived markdown.",
+        "The Arc Ultra is Sonos's flagship soundbar. Best Buy describes it as a 9.1.4-channel bar with Dolby Atmos, so it is meant to fill a room from one box, and like other Sonos speakers it joins a Sonos system run from the Sonos app. You can add a Sonos sub and a pair of rear speakers later rather than buying everything at once.",
+        "It is for someone with a mid-size or large TV who wants a big step up from TV speakers and either already owns Sonos gear or wants a system that can grow. Skip it if you want a full surround package in one purchase for less money, or if your room is small enough that a compact bar would do; Sonos's smaller bars cost much less.",
+        "Before buying, check that you are on the new-condition listing; Best Buy also shows open-box units on the same page at lower prices, and those have different return terms. Make sure your TV has an HDMI eARC or ARC port, which the bar connects through. If you'd rather spend on the TV itself, the LG 55-inch B6E OLED is also on sale at Best Buy this week."
+      ],
+      "who_for": "Someone with a mid-size or large TV who wants one high-end soundbar that can grow into a Sonos surround system.",
+      "skip_if": "You want a complete surround kit for less, or your room is small enough for a compact soundbar.",
+      "related": [
+        "lg-55-b6e-oled-bestbuy",
+        "lg-65-c6-oled-bestbuy-dec14",
+        "apple-airpods-max-2-bestbuy"
+      ]
+    },
+    {
+      "id": "therabody-smartgoggles-2-bestbuy",
+      "title": "Therabody SmartGoggles (2nd Generation) Heated Eye and Temple Massager - Black",
+      "short_name": "SmartGoggles 2",
+      "hook": "Heated Eye Massager Gift",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/therabody-smartgoggles-2nd-generation-heated-eye-temple-massage-for-relaxation-headache-relief-sleep-black/J39H483VLC",
+      "category": "beauty",
+      "blurb": "Therabody's second-generation SmartGoggles are on sale at Best Buy, sold by Best Buy. A self-care gift for someone who ends the day with tired eyes or tension around the temples.",
+      "label": "Gift idea",
+      "added": "2026-12-16",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals",
+      "price": 169.99,
+      "price_checked": "2026-12-16",
+      "write_up": [
+        "Best Buy has Therabody's SmartGoggles (2nd Generation) at $169.99 today, with a comparable value of $219.99 on the page. They are listed among Best Buy's holiday deals and sold by Best Buy itself, not a marketplace seller.",
+        "SmartGoggles are a wearable eye mask that combines heat, vibration and massage around the eyes and temples. Best Buy's listing pitches them for relaxation, headache relief and winding down before sleep. Make sure you are buying the 2nd Generation model named in the title; the first-generation version is still sold in places and is a different product.",
+        "They make sense as a gift for someone who spends long days at a screen, gets tension headaches, or likes a wind-down routine at night. Skip them if the person wants something for sore muscles elsewhere, where a massage gun or compression boots fit better, or if they find anything pressing on their face uncomfortable.",
+        "Check the delivery date for your ZIP code if it needs to arrive by Christmas, and look at Best Buy's return policy on the page; personal-care items can have different return rules from electronics. For a smaller wellness gift, the Oral-B iO Series 7 is on sale at Target, and the Shark Glam styler is marked down at Best Buy."
+      ],
+      "who_for": "Someone with long screen days or tension headaches who likes a calm wind-down routine.",
+      "skip_if": "They want relief for sore muscles elsewhere, or dislike anything pressing on the face.",
+      "related": [
+        "oral-b-io7-target",
+        "shark-glam-hd6051-bestbuy",
+        "kindle-paperwhite-16gb-bestbuy-dec"
+      ]
+    },
+    {
+      "id": "apple-watch-se-3-40mm-walmart-dec16",
+      "product": "apple-watch-se-3-40mm-walmart",
+      "title": "Apple Watch SE 3 (GPS, 40mm) Starlight Aluminum Case with Sand Sport Band - S/M",
+      "short_name": "Apple Watch SE 3",
+      "hook": "First Smartwatch Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
+      "category": "tech",
+      "blurb": "Walmart has the 40mm GPS Apple Watch SE 3 on Rollback, sold by Walmart.com. It's the cheapest way into a current Apple Watch, and it costs less here than at Best Buy today.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals",
+      "price": 179,
+      "price_checked": "2026-12-16",
+      "write_up": [
+        "Walmart has the 40mm GPS Apple Watch SE 3 in Starlight with the Sand Sport Band (S/M) at $179 today, down from a was-price of $249 on the page. It is a Rollback, sold by Walmart.com, with no end date shown. Best Buy has the same model in its Gift-Ready sale this morning, but at $199, so Walmart is the better buy today.",
+        "The SE 3 is Apple's entry-level watch for the current year. Walmart's listing highlights health and fitness tracking, including sleep score and cycle tracking, Activity rings, and Siri. It lacks some of the extras on the Series 12, but for notifications, workouts and Apple Pay it covers what most people use.",
+        "It is a strong first Apple Watch for an iPhone owner, a teen, or someone who wants fitness tracking without paying Series prices. Skip it if the person uses Android, since Apple Watch needs an iPhone, or if they want the larger screen and added sensors of the Series 12, which is also on sale at Best Buy.",
+        "Before you buy, check the case size and band size: this listing is the 40mm case with the small/medium band, and the 44mm and cellular versions are separate options on the same page at different prices. Walmart's return window for Apple products is shorter than for many other items, so check the terms on the page before gifting."
+      ],
+      "who_for": "An iPhone owner who wants a first smartwatch for fitness, notifications and Apple Pay.",
+      "skip_if": "They use an Android phone, or want the bigger screen and extra sensors of the Series 12.",
+      "related": [
+        "apple-watch-series-12-42mm-bestbuy",
+        "apple-airpods-max-2-bestbuy",
+        "kindle-paperwhite-16gb-bestbuy-dec"
+      ]
+    },
+    {
+      "id": "toniebox-2-bluey-walmart-dec16",
+      "product": "toniebox-2-bluey-starter-set",
+      "title": "tonies Toniebox 2 Screen-Free Audio Player Starter Set with Bluey - Sky Blue",
+      "short_name": "Toniebox 2 Bluey Set",
+      "hook": "Screen-Free Kids Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+      "category": "toys",
+      "blurb": "The Toniebox 2 starter set with a Bluey Tonie is back on Rollback at Walmart, sold by Walmart.com. Kids put a figure on the box to play stories and songs, with no screen involved.",
+      "label": "Gift idea",
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals",
+      "price": 109,
+      "price_checked": "2026-12-16",
+      "write_up": [
+        "Walmart has the Toniebox 2 Starter Set in Sky Blue with a Bluey Tonie at $109 today, against a was-price of $149.99 on the page. It is a Rollback, sold by Walmart.com, and it matches the price we recorded when the set was last on our site earlier this month.",
+        "Toniebox 2 is a soft, kid-proof speaker: a child puts a Tonie figure on top and it plays the stories or songs linked to that figure, with no screen and no app needed once it is set up. Walmart's listing says this starter set includes the box, a Bluey Tonie and what you need to start listening, and describes the box as made for ages 1 to 12-plus.",
+        "It suits preschool and early-school kids who love Bluey, and parents who want something independent for quiet time or the car that isn't a tablet. Skip it if the child already has a first-generation Toniebox; their Tonies should still work, but the upgrade is less exciting than a few new figures.",
+        "Check the colour and bundle before you buy: Walmart groups several Toniebox 2 versions on one page, and some bundles cost more. Extra Tonies are sold separately and add up, so budget for one or two more. For a bigger toy under the tree, the Barbie DreamHouse and the LEGO Pokemon Umbreon vs Garchomp set are also on sale at Walmart."
+      ],
+      "who_for": "Bluey-loving kids around three to seven, and parents who want a screen-free audio player.",
+      "skip_if": "The child already has a Toniebox and would get more out of a few new Tonie figures.",
+      "related": [
+        "barbie-dreamhouse-jkg84-walmart",
+        "beyblade-x-sneak-attack-walmart",
+        "huffy-spider-man-16-bike-walmart"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-a11-plus-bestbuy",
+      "title": "Samsung Galaxy Tab A11+ 11-inch 128GB Wi-Fi - Gray",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/samsung-galaxy-tab-a11-11-128gb-wi-fi-gray/JJGRF3QGQQ",
+      "category": "tech",
+      "blurb": "Samsung's 11-inch Galaxy Tab A11+ with 128GB is in Best Buy's Gift-Ready sale, sold by Best Buy. A sensible family tablet for streaming, reading and homework without iPad prices.",
+      "label": "Ends Dec 17",
+      "added": "2026-12-16",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals",
+      "price": 199.99,
+      "price_checked": "2026-12-16"
+    },
+    {
+      "id": "beyblade-x-sneak-attack-walmart",
+      "title": "Beyblade X Sneak Attack Battle Set with Beystadium, 2 Tops and 2 Launchers",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Beyblade-X-Sneak-Attack-Battle-Set-with-Beystadium-2-Tops-2-Launchers-Yellow-and-Green-Ages-8-and-up/18839256368",
+      "category": "toys",
+      "blurb": "A complete two-player Beyblade X set on Rollback at Walmart, sold by Walmart.com: stadium, two tops and two launchers. An easy stocking-adjacent gift for kids eight and up.",
+      "label": "Gift idea",
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals",
+      "price": 39.97,
+      "price_checked": "2026-12-16"
     }
   ]
 }

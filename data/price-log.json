@@ -20,6 +20,12 @@
           "retailer": "bestbuy",
           "price": 49.99,
           "deal": "amazon-echo-dot-max-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 49.99,
+          "deal": "amazon-echo-dot-max-bestbuy"
         }
       ]
     },
@@ -40,6 +46,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 99.99,
+          "deal": "amazon-echo-show-8-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "bestbuy",
           "price": 99.99,
           "deal": "amazon-echo-show-8-bestbuy"
@@ -98,6 +110,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 429,
+          "deal": "apple-airpods-max-2-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "bestbuy",
           "price": 429,
           "deal": "apple-airpods-max-2-bestbuy"
@@ -172,6 +190,12 @@
           "retailer": "walmart",
           "price": 149,
           "deal": "apple-airpods-pro-3-walmart-dec13"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec13"
         }
       ]
     },
@@ -218,6 +242,12 @@
           "retailer": "walmart",
           "price": 179,
           "deal": "apple-watch-se-3-40mm-walmart"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 179,
+          "deal": "apple-watch-se-3-40mm-walmart-dec16"
         }
       ]
     },
@@ -261,6 +291,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 329,
+          "deal": "apple-watch-series-12-42mm-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "bestbuy",
           "price": 329,
           "deal": "apple-watch-series-12-42mm-bestbuy"
@@ -315,6 +351,12 @@
           "retailer": "walmart",
           "price": 134,
           "deal": "barbie-dreamhouse-jkg84-walmart"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 134,
+          "deal": "barbie-dreamhouse-jkg84-walmart"
         }
       ]
     },
@@ -355,6 +397,17 @@
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "beats-studio-pro-bestbuy"
+        }
+      ]
+    },
+    "beyblade-x-sneak-attack-walmart": {
+      "title": "Beyblade X Sneak Attack Battle Set with Beystadium, 2 Tops and 2 Launchers",
+      "points": [
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 39.97,
+          "deal": "beyblade-x-sneak-attack-walmart"
         }
       ]
     },
@@ -522,6 +575,12 @@
           "retailer": "target",
           "price": 99.99,
           "deal": "cuisinart-ctoa-122nas-target"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "target",
+          "price": 99.99,
+          "deal": "cuisinart-ctoa-122nas-target"
         }
       ]
     },
@@ -530,6 +589,12 @@
       "points": [
         {
           "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 449,
+          "deal": "dell-15-dc15250-i5-walmart"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "walmart",
           "price": 449,
           "deal": "dell-15-dc15250-i5-walmart"
@@ -739,6 +804,12 @@
           "retailer": "walmart",
           "price": 95.99,
           "deal": "huffy-spider-man-16-bike-walmart"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 95.99,
+          "deal": "huffy-spider-man-16-bike-walmart"
         }
       ]
     },
@@ -854,6 +925,23 @@
           "retailer": "target",
           "price": 49.99,
           "deal": "keurig-k-mini-go-target"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "target",
+          "price": 49.99,
+          "deal": "keurig-k-mini-go-target"
+        }
+      ]
+    },
+    "kindle-paperwhite-16gb": {
+      "title": "Kindle Paperwhite",
+      "points": [
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "kindle-paperwhite-16gb-bestbuy-dec"
         }
       ]
     },
@@ -891,6 +979,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "target",
+          "price": 299.99,
+          "deal": "kitchenaid-ksm55-target-dec"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "target",
           "price": 299.99,
           "deal": "kitchenaid-ksm55-target-dec"
@@ -1059,6 +1153,12 @@
           "retailer": "walmart",
           "price": 64,
           "deal": "lego-pokemon-umbreon-garchomp-walmart"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 64,
+          "deal": "lego-pokemon-umbreon-garchomp-walmart"
         }
       ]
     },
@@ -1117,6 +1217,12 @@
           "retailer": "bestbuy",
           "price": 699.99,
           "deal": "lg-55-b6e-oled-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-55-b6e-oled-bestbuy"
         }
       ]
     },
@@ -1143,6 +1249,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 1399.99,
+          "deal": "lg-65-c6-oled-bestbuy-dec14"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "bestbuy",
           "price": 1399.99,
           "deal": "lg-65-c6-oled-bestbuy-dec14"
@@ -1266,6 +1378,12 @@
           "retailer": "bestbuy",
           "price": 179.99,
           "deal": "ninja-creami-deluxe-nc501-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 179.99,
+          "deal": "ninja-creami-deluxe-nc501-bestbuy"
         }
       ]
     },
@@ -1291,6 +1409,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "walmart",
+          "price": 119,
+          "deal": "ninja-hyperheat-pc200-walmart"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "walmart",
           "price": 119,
           "deal": "ninja-hyperheat-pc200-walmart"
@@ -1453,6 +1577,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "target",
+          "price": 119.99,
+          "deal": "oral-b-io7-target"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "target",
           "price": 119.99,
           "deal": "oral-b-io7-target"
@@ -1657,6 +1787,12 @@
           "retailer": "bestbuy",
           "price": 59.99,
           "deal": "ring-battery-doorbell-2k-indoor-cam-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 59.99,
+          "deal": "ring-battery-doorbell-2k-indoor-cam-bestbuy"
         }
       ]
     },
@@ -1723,6 +1859,17 @@
         }
       ]
     },
+    "samsung-galaxy-tab-a11-plus-bestbuy": {
+      "title": "Samsung Galaxy Tab A11+ 11-inch 128GB Wi-Fi - Gray",
+      "points": [
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "samsung-galaxy-tab-a11-plus-bestbuy"
+        }
+      ]
+    },
     "samsung-gas-range-nx60a6511sg-bestbuy": {
       "title": "Samsung 30\" 5-Burner 6.0 cu. ft. Gas Range with Air Fry (NX60A6511SG)",
       "points": [
@@ -1762,6 +1909,12 @@
         },
         {
           "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "segway-e2-pro-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "segway-e2-pro-bestbuy"
@@ -1813,6 +1966,12 @@
       "points": [
         {
           "date": "2026-12-15",
+          "retailer": "bestbuy",
+          "price": 349.99,
+          "deal": "shark-glam-hd6051-bestbuy"
+        },
+        {
+          "date": "2026-12-16",
           "retailer": "bestbuy",
           "price": 349.99,
           "deal": "shark-glam-hd6051-bestbuy"
@@ -1932,6 +2091,12 @@
           "retailer": "walmart",
           "price": 118,
           "deal": "shark-navigator-nv380-walmart-dec14"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 118,
+          "deal": "shark-navigator-nv380-walmart-dec14"
         }
       ]
     },
@@ -1972,6 +2137,17 @@
           "retailer": "walmart",
           "price": 69.97,
           "deal": "solo-stove-mesa-xl-walmart"
+        }
+      ]
+    },
+    "sonos-arc-ultra-bestbuy": {
+      "title": "Sonos Arc Ultra",
+      "points": [
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 849,
+          "deal": "sonos-arc-ultra-bestbuy"
         }
       ]
     },
@@ -2048,6 +2224,12 @@
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy-gift"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 348,
+          "deal": "sony-wh-1000xm6-bestbuy-gift"
         }
       ]
     },
@@ -2096,6 +2278,17 @@
         }
       ]
     },
+    "therabody-smartgoggles-2-bestbuy": {
+      "title": "SmartGoggles 2",
+      "points": [
+        {
+          "date": "2026-12-16",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "therabody-smartgoggles-2-bestbuy"
+        }
+      ]
+    },
     "toniebox-2-bluey-starter-set": {
       "title": "Toniebox 2 Bluey Set",
       "points": [
@@ -2140,6 +2333,12 @@
           "retailer": "walmart",
           "price": 109,
           "deal": "toniebox-2-bluey-walmart-dec"
+        },
+        {
+          "date": "2026-12-16",
+          "retailer": "walmart",
+          "price": 109,
+          "deal": "toniebox-2-bluey-walmart-dec16"
         }
       ]
     },

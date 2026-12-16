@@ -7,6 +7,83 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://viewdeals.com/deals/kindle-paperwhite-16gb-bestbuy-dec/",
+   "url": "https://viewdeals.com/deals/kindle-paperwhite-16gb-bestbuy-dec/",
+   "external_url": "https://www.bestbuy.com/product/amazon-kindle-paperwhite-16-gb-2024-black/J39HW6QL86",
+   "title": "Amazon Kindle Paperwhite (16 GB, 2024) - Black",
+   "content_text": "The current-generation Kindle Paperwhite is part of Best Buy’s Gift-Ready sale, sold and shipped by Best Buy. A good gift for a reader who still squints at a phone or an older Kindle.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-watch-se-3-40mm-walmart-dec16/",
+   "url": "https://viewdeals.com/deals/apple-watch-se-3-40mm-walmart-dec16/",
+   "external_url": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
+   "title": "Apple Watch SE 3 (GPS, 40mm) Starlight Aluminum Case with Sand Sport Band - S/M",
+   "content_text": "Walmart has the 40mm GPS Apple Watch SE 3 on Rollback, sold by Walmart.com. It’s the cheapest way into a current Apple Watch, and it costs less here than at Best Buy today.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/therabody-smartgoggles-2-bestbuy/",
+   "url": "https://viewdeals.com/deals/therabody-smartgoggles-2-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/therabody-smartgoggles-2nd-generation-heated-eye-temple-massage-for-relaxation-headache-relief-sleep-black/J39H483VLC",
+   "title": "Therabody SmartGoggles (2nd Generation) Heated Eye and Temple Massager - Black",
+   "content_text": "Therabody’s second-generation SmartGoggles are on sale at Best Buy, sold by Best Buy. A self-care gift for someone who ends the day with tired eyes or tension around the temples.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Beauty"
+   ]
+  },
+  {
+   "id": "viewdeals-samsung-galaxy-tab-a11-plus-bestbuy",
+   "url": "https://www.bestbuy.com/product/samsung-galaxy-tab-a11-11-128gb-wi-fi-gray/JJGRF3QGQQ",
+   "external_url": "https://www.bestbuy.com/product/samsung-galaxy-tab-a11-11-128gb-wi-fi-gray/JJGRF3QGQQ",
+   "title": "Samsung Galaxy Tab A11+ 11-inch 128GB Wi-Fi - Gray",
+   "content_text": "Samsung’s 11-inch Galaxy Tab A11+ with 128GB is in Best Buy’s Gift-Ready sale, sold by Best Buy. A sensible family tablet for streaming, reading and homework without iPad prices.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/sonos-arc-ultra-bestbuy/",
+   "url": "https://viewdeals.com/deals/sonos-arc-ultra-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/sonos-arc-ultra-9-1-4-channel-smart-soundbar-with-dolby-atmos-black/J39H373F2S",
+   "title": "Sonos Arc Ultra 9.1.4 Channel Smart Soundbar with Dolby Atmos - Black",
+   "content_text": "Sonos’s top soundbar is marked down at Best Buy, sold by Best Buy. One bar handles Dolby Atmos and can grow into a full surround setup with a Sonos sub and rear speakers later.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/toniebox-2-bluey-walmart-dec16/",
+   "url": "https://viewdeals.com/deals/toniebox-2-bluey-walmart-dec16/",
+   "external_url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+   "title": "tonies Toniebox 2 Screen-Free Audio Player Starter Set with Bluey - Sky Blue",
+   "content_text": "The Toniebox 2 starter set with a Bluey Tonie is back on Rollback at Walmart, sold by Walmart.com. Kids put a figure on the box to play stories and songs, with no screen involved.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
+   "id": "viewdeals-beyblade-x-sneak-attack-walmart",
+   "url": "https://www.walmart.com/ip/Beyblade-X-Sneak-Attack-Battle-Set-with-Beystadium-2-Tops-2-Launchers-Yellow-and-Green-Ages-8-and-up/18839256368",
+   "external_url": "https://www.walmart.com/ip/Beyblade-X-Sneak-Attack-Battle-Set-with-Beystadium-2-Tops-2-Launchers-Yellow-and-Green-Ages-8-and-up/18839256368",
+   "title": "Beyblade X Sneak Attack Battle Set with Beystadium, 2 Tops and 2 Launchers",
+   "content_text": "A complete two-player Beyblade X set on Rollback at Walmart, sold by Walmart.com: stadium, two tops and two launchers. An easy stocking-adjacent gift for kids eight and up.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
    "id": "https://viewdeals.com/deals/shark-glam-hd6051-bestbuy/",
    "url": "https://viewdeals.com/deals/shark-glam-hd6051-bestbuy/",
    "external_url": "https://www.bestbuy.com/product/shark-glam-ceramic-powerful-air-styling-hair-dryer-system-for-curling-air-straightening-glossing-frizzfighter-gold/JXJVXL2VSV",
@@ -73,17 +150,6 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/barbie-dreamhouse-jkg84-walmart/",
-   "url": "https://viewdeals.com/deals/barbie-dreamhouse-jkg84-walmart/",
-   "external_url": "https://www.walmart.com/ip/Barbie-DreamHouse-Dollhouse-2-Pools-2-Slides-2-Houses-Elevator-with-3-Levels-65-Pieces-Including-Furniture-Accessories/19000810825",
-   "title": "Barbie DreamHouse Dollhouse with 2 Pools, 2 Slides and Elevator",
-   "content_text": "The current Barbie DreamHouse, a three-storey main house plus a second movable house, sold by Walmart on Rollback. The big under-the-tree toy for a Barbie fan, with pools, slides and an elevator.",
-   "date_published": "2026-12-14T06:00:00Z",
-   "tags": [
-    "Toys"
-   ]
-  },
-  {
    "id": "viewdeals-lg-65-c6-oled-bestbuy-dec14",
    "url": "https://www.bestbuy.com/product/lg-65-class-c6-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-2026/JJ8VPZKZ8H",
    "external_url": "https://www.bestbuy.com/product/lg-65-class-c6-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-2026/JJ8VPZKZ8H",
@@ -103,6 +169,17 @@
    "date_published": "2026-12-14T06:00:00Z",
    "tags": [
     "Beauty"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/barbie-dreamhouse-jkg84-walmart/",
+   "url": "https://viewdeals.com/deals/barbie-dreamhouse-jkg84-walmart/",
+   "external_url": "https://www.walmart.com/ip/Barbie-DreamHouse-Dollhouse-2-Pools-2-Slides-2-Houses-Elevator-with-3-Levels-65-Pieces-Including-Furniture-Accessories/19000810825",
+   "title": "Barbie DreamHouse Dollhouse with 2 Pools, 2 Slides and Elevator",
+   "content_text": "The current Barbie DreamHouse, a three-storey main house plus a second movable house, sold by Walmart on Rollback. The big under-the-tree toy for a Barbie fan, with pools, slides and an elevator.",
+   "date_published": "2026-12-14T06:00:00Z",
+   "tags": [
+    "Toys"
    ]
   },
   {
@@ -216,72 +293,6 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/apple-watch-se-3-40mm-walmart/",
-   "url": "https://viewdeals.com/deals/apple-watch-se-3-40mm-walmart/",
-   "external_url": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
-   "title": "Apple Watch SE 3 (GPS, 40mm) Starlight Aluminum, Sand Sport Band S/M",
-   "content_text": "Apple’s lower-priced watch in the 40mm GPS size, sold by Walmart well under its regular price. A first smartwatch for an iPhone owner who doesn’t need every Series 12 extra.",
-   "date_published": "2026-12-12T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/razor-mx650-dirt-rocket-walmart/",
-   "url": "https://viewdeals.com/deals/razor-mx650-dirt-rocket-walmart/",
-   "external_url": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
-   "title": "Razor Dirt Rocket MX650 36V Electric Dirt Bike",
-   "content_text": "Razor’s largest Dirt Rocket electric dirt bike, sold by Walmart on Rollback. A big under-the-tree gift for an older kid or teen who has outgrown scooters.",
-   "date_published": "2026-12-12T06:00:00Z",
-   "tags": [
-    "Toys"
-   ]
-  },
-  {
-   "id": "viewdeals-keurig-k-duo-essentials-walmart",
-   "url": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-   "external_url": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-   "title": "Keurig K-Duo Essentials Hot & Iced Single-Serve and Carafe Coffee Maker",
-   "content_text": "Keurig’s two-way brewer, sold by Walmart on Rollback. It makes a single cup from a K-Cup pod or a full carafe from ground coffee, which suits a house with guests coming for the holidays.",
-   "date_published": "2026-12-12T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "viewdeals-vizio-50-quantum-qled-walmart",
-   "url": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878",
-   "external_url": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878",
-   "title": "VIZIO 50” Class Quantum 4K QLED HDR Smart TV (VQD50M-08)",
-   "content_text": "A 50-inch 4K QLED from VIZIO, sold by Walmart on Rollback. A low-cost screen for a bedroom, dorm or playroom rather than the main living-room TV.",
-   "date_published": "2026-12-12T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "viewdeals-pioneer-woman-40pc-cookware-walmart",
-   "url": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692",
-   "external_url": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692",
-   "title": "The Pioneer Woman 40-Piece Nonstick Cookware and Bakeware Set, Vintage Speckle Cream",
-   "content_text": "A big pots, pans and bakeware set from Walmart’s Pioneer Woman line, sold by Walmart on Rollback. A one-box kitchen start for a first apartment, with holiday baking pieces included.",
-   "date_published": "2026-12-12T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/dyson-v9-motorbar-bestbuy-dec/",
-   "url": "https://viewdeals.com/deals/dyson-v9-motorbar-bestbuy-dec/",
-   "external_url": "https://www.bestbuy.com/product/dyson-v9-motorbar-newest-model-lightweight-cordless-vacuum-cleaner-nickel-nickel/J3ZCSY25LR",
-   "title": "Dyson V9 Motorbar Lightweight Cordless Vacuum (Nickel/Nickel)",
-   "content_text": "Dyson’s cordless stick vacuum with the anti-tangle Motorbar head, sold by Best Buy for well under its comparable value. It turns into a handheld for stairs, cars and shelves.",
-   "date_published": "2026-12-12T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/lg-55-b6e-oled-bestbuy/",
    "url": "https://viewdeals.com/deals/lg-55-b6e-oled-bestbuy/",
    "external_url": "https://www.bestbuy.com/product/lg-55-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZ7PZ",
@@ -301,17 +312,6 @@
    "date_published": "2026-12-11T06:00:00Z",
    "tags": [
     "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/shark-matrix-ur2350s-bestbuy/",
-   "url": "https://viewdeals.com/deals/shark-matrix-ur2350s-bestbuy/",
-   "external_url": "https://www.bestbuy.com/product/shark-matrix-robot-vacuum-with-30-day-self-empty-base-precision-home-mapping-pet-friendly-ur2350s-gray/JXJVXGVW43",
-   "title": "Shark Matrix Robot Vacuum with 30-Day Self-Empty Base (UR2350S)",
-   "content_text": "A Shark robot vacuum that maps your home and empties itself into its base, sold by Best Buy for a fraction of its regular price in the Gift-Ready Deals sale.",
-   "date_published": "2026-12-11T06:00:00Z",
-   "tags": [
-    "Home"
    ]
   },
   {
