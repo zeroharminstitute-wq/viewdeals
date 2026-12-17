@@ -2435,6 +2435,67 @@
         "bissell-little-green-3369-walmart",
         "ninja-slushi-fs300-walmart-dec"
       ]
+    },
+    {
+      "id": "apple-airpods-pro-3-walmart-dec13",
+      "product": "apple-airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "short_name": "AirPods Pro 3",
+      "hook": "Gift-Worthy ANC Earbuds",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "category": "tech",
+      "blurb": "Apple's current noise-cancelling earbuds, sold and shipped by Walmart at a big cut from their regular price. The easy gift for anyone with an iPhone who still uses wired or older buds.",
+      "label": "Gift idea",
+      "added": "2026-12-13",
+      "expires": "2026-12-16",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "price": 149,
+      "price_checked": "2026-12-16",
+      "write_up": [
+        "Walmart lists the AirPods Pro 3 at $149 this morning, against a regular price of $249 shown on the same page, and the listing is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date, so treat it as a price that could change before Christmas.",
+        "These are Apple's top in-ear model: active noise cancellation, a transparency mode for hearing the room, and quick pairing with an iPhone, iPad or Mac signed into the same Apple account. Walmart's listing quotes up to 10 hours of listening per charge. For someone moving up from AirPods 2 or a cheap pair of buds, the jump in quiet on a plane or a train is the main reason to buy.",
+        "They suit iPhone owners best. Skip them if the person uses an Android phone, because many of the Apple-only conveniences go away, or if they prefer over-ear headphones for long sessions. For that, the Sony WH-1000XM6 on our site at Best Buy is the over-ear pick, and its Gift-Ready price runs through December 17.",
+        "Before you buy, check that the page says AirPods Pro 3 and not an earlier generation, and that the seller line still reads Walmart.com. Earbuds are personal items, so read Walmart's return rules for opened headphones on the page and keep the box sealed until the day it is given."
+      ],
+      "who_for": "An iPhone owner who wants proper noise cancelling in a pocket-sized case.",
+      "skip_if": "The person uses an Android phone or would rather wear over-ear headphones.",
+      "related": [
+        "sony-wh-1000xm6-bestbuy-gift",
+        "apple-watch-se-3-40mm-walmart",
+        "apple-watch-series-12-42mm-bestbuy"
+      ]
+    },
+    {
+      "id": "lego-pokemon-umbreon-garchomp-walmart",
+      "title": "LEGO Pokémon SMART Play: Umbreon vs Garchomp Championship Battle (72165)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
+      "category": "toys",
+      "blurb": "A LEGO Pokémon battle set with two brick-built figures and two SMART Tags, sold and shipped by Walmart as a Rollback. Note it needs a SMART Brick from another set to light up and make sounds.",
+      "label": "Gift idea",
+      "added": "2026-12-13",
+      "expires": "2026-12-16",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
+      "price": 64,
+      "price_checked": "2026-12-16",
+      "short_name": "LEGO Pokémon Battle Set",
+      "hook": "Build for Fans 10+",
+      "write_up": [
+        "Walmart has LEGO set 72165, Pokémon SMART Play: Umbreon vs Garchomp Championship Battle, on Rollback at $64 against a listed $79.96, sold and shipped by Walmart.com. It is one of the newer LEGO Pokémon sets, and it is a building gift that lands well under the price of most video games.",
+        "The box holds 831 pieces that build two posable figures, Umbreon and Garchomp, plus a large Poké Ball and a trophy for whoever wins the staged battle. LEGO rates it for ages 10 and up, so it suits an older kid who already likes Pokémon and enjoys a longer build, or a teen or adult collector who wants the two figures on a shelf.",
+        "Check one thing before you buy. The set is labelled SMART Play Compatible: each figure carries a SMART Tag, but the SMART Brick that reads the tags and adds lights and sounds is not included and, per Walmart's listing, is only sold inside LEGO's All-In-One SMART Play sets. Without a brick it is still a complete, normal LEGO build; with one, it reacts as kids play. Make sure the person you are buying for won't expect the lights and sounds on Christmas morning.",
+        "For a younger child, the Barbie DreamHouse on Rollback at Walmart is the bigger play-set gift. For an older kid who wants something to ride rather than build, look at the Huffy 16-inch Spider-Man bike or, for a teen, the Razor MX650 Dirt Rocket, both on our site today."
+      ],
+      "who_for": "A Pokémon fan aged 10 or older who enjoys a longer LEGO build and posable figures for display or play.",
+      "skip_if": "The child is younger than LEGO's 10-plus rating or expects lights and sounds out of the box without a separate SMART Brick.",
+      "related": [
+        "barbie-dreamhouse-jkg84-walmart",
+        "razor-mx650-dirt-rocket-walmart",
+        "huffy-spider-man-16-bike-walmart"
+      ]
     }
   ]
 }

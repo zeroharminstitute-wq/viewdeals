@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "deals": [
     {
       "id": "lg-55-b6e-oled-bestbuy",
@@ -115,13 +115,12 @@
       "category": "home",
       "blurb": "Ninja's larger CREAMi, which turns frozen bases into ice cream, sorbet, gelato and milkshakes, sold by Best Buy in the Gift-Ready Deals sale through December 17.",
       "label": "Ends Dec 17",
-      "featured": true,
       "added": "2026-12-12",
       "expires": "2026-12-17",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/ninja-creami-deluxe-11-in-1-ice-cream-and-frozen-treat-maker-xl-24oz-pints-sorbet-gelato-milkshakes-frozen-yogurt-navy/JXJVXLGLPK",
       "price": 179.99,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Best Buy has the Ninja CREAMi Deluxe, model NC501, at $179.99 this morning against a comparable value of $249.99. The page tags it as a Gift Ready Deal, and Best Buy's banner says that sale ends December 17, so there is time to order and still have it arrive before Christmas. It is sold by Best Buy.",
         "The CREAMi works differently from a churn-style ice cream maker. You freeze a base in its pint tub overnight, then the machine shaves and spins it into ice cream, sorbet, gelato, a milkshake or frozen yogurt in a few minutes. The Deluxe is the bigger version: Best Buy's page says its 24-ounce tubs hold half again as much as the original CREAMi, and it adds programs such as Italian ice and frozen yogurt.",
@@ -134,37 +133,6 @@
         "ninja-slushi-fs300-walmart-dec",
         "shark-matrix-ur2350s-bestbuy",
         "dyson-v9-motorbar-bestbuy-dec"
-      ]
-    },
-    {
-      "id": "apple-airpods-pro-3-walmart-dec13",
-      "product": "apple-airpods-pro-3",
-      "title": "Apple AirPods Pro 3",
-      "short_name": "AirPods Pro 3",
-      "hook": "Gift-Worthy ANC Earbuds",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "category": "tech",
-      "blurb": "Apple's current noise-cancelling earbuds, sold and shipped by Walmart at a big cut from their regular price. The easy gift for anyone with an iPhone who still uses wired or older buds.",
-      "label": "Gift idea",
-      "added": "2026-12-13",
-      "expires": "2026-12-16",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "price": 149,
-      "price_checked": "2026-12-16",
-      "write_up": [
-        "Walmart lists the AirPods Pro 3 at $149 this morning, against a regular price of $249 shown on the same page, and the listing is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date, so treat it as a price that could change before Christmas.",
-        "These are Apple's top in-ear model: active noise cancellation, a transparency mode for hearing the room, and quick pairing with an iPhone, iPad or Mac signed into the same Apple account. Walmart's listing quotes up to 10 hours of listening per charge. For someone moving up from AirPods 2 or a cheap pair of buds, the jump in quiet on a plane or a train is the main reason to buy.",
-        "They suit iPhone owners best. Skip them if the person uses an Android phone, because many of the Apple-only conveniences go away, or if they prefer over-ear headphones for long sessions. For that, the Sony WH-1000XM6 on our site at Best Buy is the over-ear pick, and its Gift-Ready price runs through December 17.",
-        "Before you buy, check that the page says AirPods Pro 3 and not an earlier generation, and that the seller line still reads Walmart.com. Earbuds are personal items, so read Walmart's return rules for opened headphones on the page and keep the box sealed until the day it is given."
-      ],
-      "who_for": "An iPhone owner who wants proper noise cancelling in a pocket-sized case.",
-      "skip_if": "The person uses an Android phone or would rather wear over-ear headphones.",
-      "related": [
-        "sony-wh-1000xm6-bestbuy-gift",
-        "apple-watch-se-3-40mm-walmart",
-        "apple-watch-series-12-42mm-bestbuy"
       ]
     },
     {
@@ -273,36 +241,6 @@
       ]
     },
     {
-      "id": "lego-pokemon-umbreon-garchomp-walmart",
-      "title": "LEGO Pokémon SMART Play: Umbreon vs Garchomp Championship Battle (72165)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
-      "category": "toys",
-      "blurb": "A LEGO Pokémon battle set with two brick-built figures and two SMART Tags, sold and shipped by Walmart as a Rollback. Note it needs a SMART Brick from another set to light up and make sounds.",
-      "label": "Gift idea",
-      "added": "2026-12-13",
-      "expires": "2026-12-16",
-      "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
-      "price": 64,
-      "price_checked": "2026-12-16",
-      "short_name": "LEGO Pokémon Battle Set",
-      "hook": "Build for Fans 10+",
-      "write_up": [
-        "Walmart has LEGO set 72165, Pokémon SMART Play: Umbreon vs Garchomp Championship Battle, on Rollback at $64 against a listed $79.96, sold and shipped by Walmart.com. It is one of the newer LEGO Pokémon sets, and it is a building gift that lands well under the price of most video games.",
-        "The box holds 831 pieces that build two posable figures, Umbreon and Garchomp, plus a large Poké Ball and a trophy for whoever wins the staged battle. LEGO rates it for ages 10 and up, so it suits an older kid who already likes Pokémon and enjoys a longer build, or a teen or adult collector who wants the two figures on a shelf.",
-        "Check one thing before you buy. The set is labelled SMART Play Compatible: each figure carries a SMART Tag, but the SMART Brick that reads the tags and adds lights and sounds is not included and, per Walmart's listing, is only sold inside LEGO's All-In-One SMART Play sets. Without a brick it is still a complete, normal LEGO build; with one, it reacts as kids play. Make sure the person you are buying for won't expect the lights and sounds on Christmas morning.",
-        "For a younger child, the Barbie DreamHouse on Rollback at Walmart is the bigger play-set gift. For an older kid who wants something to ride rather than build, look at the Huffy 16-inch Spider-Man bike or, for a teen, the Razor MX650 Dirt Rocket, both on our site today."
-      ],
-      "who_for": "A Pokémon fan aged 10 or older who enjoys a longer LEGO build and posable figures for display or play.",
-      "skip_if": "The child is younger than LEGO's 10-plus rating or expects lights and sounds out of the box without a separate SMART Brick.",
-      "related": [
-        "barbie-dreamhouse-jkg84-walmart",
-        "razor-mx650-dirt-rocket-walmart",
-        "huffy-spider-man-16-bike-walmart"
-      ]
-    },
-    {
       "id": "apple-airpods-max-2-bestbuy",
       "product": "apple-airpods-max-2-walmart",
       "title": "Apple AirPods Max 2 (USB-C), Midnight",
@@ -319,7 +257,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/apple-airpods-max-2-usb-c-midnight/JJGCQYH99P",
       "price": 429,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Best Buy has AirPods Max 2 in Midnight at $429 this morning against a listed comparable value of $549, sold by Best Buy as part of its Gift-Ready Deals sale, which the page says ends December 17. Our own price record had this model at $449 at Walmart on December 3, so this is $20 under the last price we logged.",
         "The second-generation Max runs on Apple's H2 chip. Best Buy's listing quotes up to 1.5 times the noise cancelling of the first model, Adaptive Audio and Conversation Awareness, personalised Spatial Audio, Live Translation through Apple Intelligence, lossless audio over a USB-C cable, and up to 20 hours of listening on a charge with noise cancelling on.",
@@ -365,7 +303,7 @@
       "event": "holiday-gifts",
       "source": "https://www.target.com/p/oral-b-io-series-7-electric-toothbrush-with-2-brush-heads/-/A-84174688",
       "price": 119.99,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Target has the Oral-B iO Series 7 in Black Onyx at $119.99 this morning, marked down from a regular $219.99 and sold by Target as part of its sale on electric toothbrushes and oral care. The page doesn't give an end date, and the price shown needs no coupon or Circle membership.",
         "The iO7 sits near the top of Oral-B's iO range. Target's listing describes an interactive display for picking cleaning modes and checking time, battery and when to change the head, a pressure sensor that signals when you brush too hard or too gently, and Bluetooth tracking through the Oral-B app. This bundle adds a travel case and a second brush head.",
@@ -395,7 +333,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Barbie-DreamHouse-Dollhouse-2-Pools-2-Slides-2-Houses-Elevator-with-3-Levels-65-Pieces-Including-Furniture-Accessories/19000810825",
       "price": 134,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Walmart has the Barbie DreamHouse, Mattel model JKG84, on Rollback at $134 this morning against a listed $215.99, sold and shipped by Walmart.com. That puts the headline Barbie gift of the year well under its usual price with ten days left before Christmas. Walmart doesn't show an end date.",
         "This version is built around two houses: a three-storey main house and a smaller second structure that moves around and links to it with a bridge. Walmart's listing counts two pools, two slides and an elevator, with more than 65 furniture and accessory pieces, swings and window frames that swap between day and night scenes. Mattel rates it for ages 3 and up.",
@@ -452,7 +390,7 @@
       "expires": "2026-12-17",
       "source": "https://www.walmart.com/ip/Ninja-HyperHeat-8-in-1-Electric-Pressure-Cooker-with-SimpliServe-Pot-6-5-Qt-Cooks-Up-to-2X-Faster-1200W-Feeds-8-10-Sage-Leaf/15460009949",
       "price": 119,
-      "price_checked": "2026-12-16"
+      "price_checked": "2026-12-17"
     },
     {
       "id": "shark-glam-hd6051-bestbuy",
@@ -499,7 +437,7 @@
       "event": "holiday-gifts",
       "source": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
       "price": 99.99,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Target has the Cuisinart CTOA-122NAS air fryer toaster oven at $99.99 this morning against a regular $229.99, sold by Target and listed in its top deals. Target doesn't show an end date, so treat it as a price that could change any day.",
         "It's a seven-mode countertop oven: air fry, convection bake, convection broil, bake, broil, warm and toast, on simple analog dials, at 1800 watts and up to 450°F. Target lists the inside at 0.6 cubic feet, enough for six slices of bread, a 4 lb chicken or a 12-inch pizza, and the outside at 16 by 15.5 by 14 inches.",
@@ -529,7 +467,7 @@
       "expires": "2026-12-18",
       "source": "https://www.target.com/p/kitchenaid-5-5-quart-bowl-lift-stand-mixer-ksm55/-/A-88857295",
       "price": 299.99,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Target has the KitchenAid KSM55 bowl-lift stand mixer in Empire Red at $299.99 this morning, down from a regular $499.99 and sold by Target. There's no end date on the page, so the price may not last the week.",
         "The bowl-lift design is the reason to pick this over KitchenAid's familiar tilt-head models. Target's listing says it puts twice the power into the bowl compared with the KSM150 tilt-head, locks the 5.5-quart steel bowl at three points, and has 11 speeds including a half speed for folding. KitchenAid rates it for about 11 dozen cookies or more than 7 lb of bread dough per batch. A flat beater, dough hook and whisk come in the box, and it takes KitchenAid's hub attachments.",
@@ -557,7 +495,7 @@
       "event": "holiday-gifts",
       "source": "https://www.target.com/p/keurig-k-mini-go-multicup-reservoir-single-serve-k-cup-pod-coffee-maker-with-strong-brew-button/-/A-91466170",
       "price": 49.99,
-      "price_checked": "2026-12-16"
+      "price_checked": "2026-12-17"
     },
     {
       "id": "dell-15-dc15250-i5-walmart",
@@ -571,7 +509,7 @@
       "expires": "2026-12-18",
       "source": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296",
       "price": 449,
-      "price_checked": "2026-12-16"
+      "price_checked": "2026-12-17"
     },
     {
       "id": "kindle-paperwhite-16gb-bestbuy-dec",
@@ -584,13 +522,12 @@
       "category": "tech",
       "blurb": "The current-generation Kindle Paperwhite is part of Best Buy's Gift-Ready sale, sold and shipped by Best Buy. A good gift for a reader who still squints at a phone or an older Kindle.",
       "label": "Ends Dec 17",
-      "featured": true,
       "added": "2026-12-16",
       "expires": "2026-12-17",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 129.99,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Best Buy has the 2024 Kindle Paperwhite with 16 GB of storage at $129.99 this morning, against a comparable value of $199.99 shown on the page. It is one of the items in Best Buy's Gift-Ready Deals, which the store says end Thursday, December 17, and it is sold by Best Buy rather than a marketplace seller.",
         "This is the current Paperwhite generation, not the older 2021 model that still turns up in some listings, so check that the page title says 2024 before you buy. It is the ad-supported black version with 16 GB, which is plenty for a large e-book library; the Signature Edition and the Colorsoft cost more and are separate listings.",
@@ -619,7 +556,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 849,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Best Buy lists the black Sonos Arc Ultra at $849 today, with a comparable value of $1,099 on the page. It sits on Best Buy's Top Deals page and is sold by Best Buy; the page doesn't give an end date, so treat it as a short-lived markdown.",
         "The Arc Ultra is Sonos's flagship soundbar. Best Buy describes it as a 9.1.4-channel bar with Dolby Atmos, so it is meant to fill a room from one box, and like other Sonos speakers it joins a Sonos system run from the Sonos app. You can add a Sonos sub and a pair of rear speakers later rather than buying everything at once.",
@@ -681,7 +618,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/shop/deals",
       "price": 179,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Walmart has the 40mm GPS Apple Watch SE 3 in Starlight with the Sand Sport Band (S/M) at $179 today, down from a was-price of $249 on the page. It is a Rollback, sold by Walmart.com, with no end date shown. Best Buy has the same model in its Gift-Ready sale this morning, but at $199, so Walmart is the better buy today.",
         "The SE 3 is Apple's entry-level watch for the current year. Walmart's listing highlights health and fitness tracking, including sleep score and cycle tracking, Activity rings, and Siri. It lacks some of the extras on the Series 12, but for notifications, workouts and Apple Pay it covers what most people use.",
@@ -712,7 +649,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/shop/deals",
       "price": 109,
-      "price_checked": "2026-12-16",
+      "price_checked": "2026-12-17",
       "write_up": [
         "Walmart has the Toniebox 2 Starter Set in Sky Blue with a Bluey Tonie at $109 today, against a was-price of $149.99 on the page. It is a Rollback, sold by Walmart.com, and it matches the price we recorded when the set was last on our site earlier this month.",
         "Toniebox 2 is a soft, kid-proof speaker: a child puts a Tonie figure on top and it plays the stories or songs linked to that figure, with no screen and no app needed once it is set up. Walmart's listing says this starter set includes the box, a Bluey Tonie and what you need to start listening, and describes the box as made for ages 1 to 12-plus.",
@@ -756,6 +693,192 @@
       "source": "https://www.walmart.com/shop/deals",
       "price": 39.97,
       "price_checked": "2026-12-16"
+    },
+    {
+      "id": "apple-airpods-pro-3-walmart-dec17",
+      "product": "apple-airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "short_name": "AirPods Pro 3",
+      "hook": "Easy iPhone Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "category": "tech",
+      "blurb": "Walmart has AirPods Pro 3 on sale again, sold by Walmart.com, a dollar under Target's sale price this morning. For an iPhone owner they're the safest earbud gift on the list.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
+      "price": 149,
+      "price_checked": "2026-12-17",
+      "write_up": [
+        "Walmart's product page shows AirPods Pro 3 at $149 this morning against a was-price of $249, sold and shipped by Walmart.com. Target has the same earbuds on sale at $149.99, so the two big stores are within a dollar of each other; Walmart's page also says holiday returns are open until January 31, which matters for a gift.",
+        "These are Apple's current noise-cancelling earbuds. For someone with an iPhone, they pair in a moment, move between Apple devices on their own and handle calls, commutes and workouts well. That makes them one of the lowest-risk gifts you can buy for an iPhone owner.",
+        "Skip them if the person uses Android: they will work as Bluetooth earbuds, but most of what makes them worth the money needs an Apple device. Also skip them if the person already has AirPods Pro 2 and is happy with them; the jump is real but not urgent.",
+        "Before you buy, make sure the listing is AirPods Pro 3 and not an older generation or a third-party seller's offer; the page shows other offers from marketplace sellers lower down. If you want something cheaper for a casual listener, AirPods 4 are on Rollback at Walmart too. If over-ear headphones suit them better, the AirPods Max 2 deal at Best Buy runs through tonight only."
+      ],
+      "who_for": "An iPhone owner who wants noise-cancelling earbuds for commuting, calls and the gym.",
+      "skip_if": "They use an Android phone, or already own AirPods Pro 2 and are happy with them.",
+      "related": [
+        "apple-watch-se-3-40mm-walmart-dec16",
+        "nintendo-switch-2-sports-resort-bundle-target",
+        "sonos-arc-ultra-bestbuy"
+      ]
+    },
+    {
+      "id": "nintendo-switch-2-sports-resort-bundle-target",
+      "title": "Nintendo Switch 2 Console: Nintendo Switch Sports Resort Bundle",
+      "short_name": "Nintendo Switch 2 Bundle",
+      "hook": "Console Plus Game",
+      "retailer": "target",
+      "url": "https://www.target.com/p/nintendo-switch-2-console-nintendo-switch-sports-resort-bundle/-/A-1013197089",
+      "category": "tech",
+      "blurb": "Target has the Switch 2 with Nintendo Switch Sports Resort bundled in on sale. Consoles rarely drop at all this close to Christmas, and the bundled game gets the whole family playing on day one.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/p/nintendo-switch-2-console-nintendo-switch-sports-resort-bundle/-/A-1013197089",
+      "price": 499.99,
+      "price_checked": "2026-12-17",
+      "write_up": [
+        "Target's product page shows the Nintendo Switch 2 Sports Resort bundle at $499.99 this morning, down from a regular $529.99. The saving is modest, but consoles seldom come down at all in the last week before Christmas, and this one includes a game the whole household can play the moment it's unwrapped.",
+        "The Switch 2 plays on the TV and as a handheld, and it runs most of the original Switch library, so a family upgrading from a first Switch keeps the games they already own. A sports game in the box is a good fit for a shared console: it's easy to pick up, it works for mixed ages, and it gets people off the couch.",
+        "It's for a family or a kid who doesn't have a Switch 2 yet. Skip it if someone in the house already has one, or if the person you're buying for mostly plays on PlayStation or a PC and won't use Nintendo's own games.",
+        "Before you order, check whether the game comes on a cartridge or as a download code, and that the page shows a delivery date before Christmas for your ZIP code; Target's page also offers same-day pickup at many stores. If you'd rather spend less on an active family gift, the Nex Playground is on sale at Target too, and for a younger child the Toniebox 2 is a screen-free alternative at Walmart."
+      ],
+      "who_for": "A family or kid getting their first Switch 2, who wants a game ready to play out of the box.",
+      "skip_if": "The household already owns a Switch 2, or the player sticks to PlayStation or PC games.",
+      "related": [
+        "nex-playground-target",
+        "toniebox-2-bluey-walmart-dec16",
+        "apple-airpods-pro-3-walmart-dec17"
+      ]
+    },
+    {
+      "id": "nex-playground-target",
+      "title": "Nex Playground - The Active Play System",
+      "short_name": "Nex Playground",
+      "hook": "Active Family Game Night",
+      "retailer": "target",
+      "url": "https://www.target.com/p/nex-playground-active-play-system/-/A-92356817",
+      "category": "toys",
+      "blurb": "Target has the Nex Playground on sale. It's a small camera-based game system that plugs into the TV and turns movement into play, with no controllers to lose, which makes it a strong family gift.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/p/nex-playground-active-play-system/-/A-92356817",
+      "price": 239.99,
+      "price_checked": "2026-12-17",
+      "write_up": [
+        "Target's product page shows the Nex Playground at $239.99 this morning, down from a regular $299.99, and it's one of the store's bestsellers in the toy and games department right now. Target's page shows pickup and delivery options before Christmas at our test store, and a 30-day return window.",
+        "The Playground is a small box with a camera that connects to the TV over HDMI. Players move in front of it instead of holding controllers, so the games are about jumping, dodging and dancing. That makes it a good fit for younger kids who aren't ready for a full console, and for families who want game night to involve standing up.",
+        "It's for families with kids roughly in grade-school age, and for anyone who wants an active game they can play together. Skip it if the kids already have a Switch 2 or another console they love, or if there isn't enough open floor space in front of the TV for people to move safely.",
+        "Before you buy, read what the page says about the games included and whether more games need a subscription, so there are no surprises on Christmas morning. If you want a console with a wider game library, the Switch 2 Sports Resort bundle is on sale at Target too; for a much smaller screen-free gift, the Toniebox 2 at Walmart suits preschoolers."
+      ],
+      "who_for": "A family with grade-school kids who wants an active game everyone can play in front of the TV.",
+      "skip_if": "The kids already have a console they love, or there's no open floor space in front of the TV.",
+      "related": [
+        "nintendo-switch-2-sports-resort-bundle-target",
+        "toniebox-2-bluey-walmart-dec16",
+        "razor-mx650-dirt-rocket-walmart-dec17"
+      ]
+    },
+    {
+      "id": "ninja-slushi-fs300-walmart-dec17",
+      "product": "ninja-slushi-fs300",
+      "title": "Ninja SLUSHi 72-Oz Frozen Drink Machine FS300",
+      "short_name": "Ninja SLUSHi FS300",
+      "hook": "Party Frozen Drinks",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
+      "category": "home",
+      "blurb": "The Ninja SLUSHi is back on Rollback at Walmart, sold by Walmart.com. It makes slushies and frozen drinks from whatever you pour in, which makes it a fun gift for a host or a house full of teens.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
+      "price": 199,
+      "price_checked": "2026-12-17",
+      "write_up": [
+        "Walmart's product page shows the Ninja SLUSHi FS300 at $199 this morning, down from a was-price of $249, sold and shipped by Walmart.com. It has been one of the most talked-about kitchen gadgets of the year, and Rollbacks on it have come and gone through December, so this is a reasonable moment to buy if it's on your list.",
+        "The SLUSHi chills and churns drinks in its own 72-ounce tank, so you pour in juice, soda or a mixed drink and it turns it into a slush without ice. Walmart's listing highlights its RapidChill technology, three presets and dishwasher-safe parts. For holiday parties, sleepovers and summer it does something no blender quite does.",
+        "It's for someone who hosts, a family with teens, or anyone who already buys slushies out. Skip it if counter space is tight: it's a large machine and it isn't something you tuck in a drawer. Skip it too if the person rarely makes drinks at home; it's a novelty that earns its space only if it gets used.",
+        "Before you buy, check the model number is FS300 and that it's sold by Walmart.com rather than a marketplace seller, and measure the spot under your cabinets. If you'd rather give a kitchen gift that gets daily use, the KitchenAid bowl-lift mixer and the Cuisinart air fryer toaster oven are both on sale at Target through tomorrow."
+      ],
+      "who_for": "A host, a family with teens, or anyone who already buys slushies and frozen drinks out.",
+      "skip_if": "Counter space is tight, or the person rarely makes drinks at home.",
+      "related": [
+        "kitchenaid-ksm55-target-dec",
+        "cuisinart-ctoa-122nas-target",
+        "keurig-k-duo-essentials-walmart-dec17"
+      ]
+    },
+    {
+      "id": "razor-mx650-dirt-rocket-walmart-dec17",
+      "product": "razor-mx650-dirt-rocket-walmart",
+      "title": "Razor Dirt Rocket MX650 36V Electric Dirt Bike",
+      "short_name": "Razor MX650 Dirt Rocket",
+      "hook": "Big Gift for Teens",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
+      "category": "outdoors",
+      "blurb": "Walmart has Razor's MX650 electric dirt bike on Rollback, sold by Walmart.com. It's a full-size teen ride-on that tops out around 17 mph, and it's a big Christmas-morning gift for a kid who's outgrown scooters.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
+      "price": 398,
+      "price_checked": "2026-12-17",
+      "write_up": [
+        "Walmart's product page shows the Razor Dirt Rocket MX650 at $398 this morning, against a was-price of $778.90, sold and shipped by Walmart.com. Treat that was-price with some caution, since list prices on ride-ons swing a lot; the useful point is that this is the full-size MX650, not a smaller kids' model, at a price that's in line with mid-size gifts.",
+        "The MX650 is Razor's larger electric dirt bike, built for teens. Walmart's listing says it runs on a 36V system and reaches up to 17 mph. It's quiet compared with a gas bike, needs no fuel, and charges from a wall outlet, which makes it easier to live with for a family new to dirt bikes.",
+        "It's for a teen who has outgrown scooters and smaller ride-ons and has a safe place to ride, such as a yard, a trail or private land. Skip it if there's nowhere off-road to use it, or if the rider is younger than Razor's age guidance on the page; the smaller Razor models suit younger kids better.",
+        "Before you buy, read Razor's rider age and weight limits on the page, budget for a helmet and pads, and check local rules on where electric dirt bikes may be ridden. This is a large box, so check the delivery date for your ZIP code. For a smaller outdoor gift, the Huffy Spider-Man bike at Walmart runs through tonight."
+      ],
+      "who_for": "A teen who has outgrown scooters and has a yard, trail or private land to ride on.",
+      "skip_if": "There's nowhere off-road to ride, or the rider is under Razor's age and weight guidance.",
+      "related": [
+        "nex-playground-target",
+        "nintendo-switch-2-sports-resort-bundle-target",
+        "apple-airpods-pro-3-walmart-dec17"
+      ]
+    },
+    {
+      "id": "keurig-k-duo-essentials-walmart-dec17",
+      "product": "keurig-k-duo-essentials-walmart",
+      "title": "Keurig K-Duo Essentials Hot & Iced Single Serve & Carafe Coffee Maker",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
+      "category": "home",
+      "blurb": "Walmart has the Keurig K-Duo Essentials on Rollback again. It brews a single pod cup or a full carafe, so it suits a household where one person wants a quick cup and guests want a pot.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
+      "price": 109,
+      "price_checked": "2026-12-17"
+    },
+    {
+      "id": "bissell-little-green-3369-walmart-dec17",
+      "product": "bissell-little-green-3369-walmart",
+      "title": "BISSELL Little Green Portable Deep Cleaner 3369",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+      "category": "home",
+      "blurb": "The BISSELL Little Green spot cleaner is on Rollback at Walmart, sold by Walmart.com. It's the tool to have on hand before holiday guests spill wine on the couch or the dog tracks in the yard.",
+      "label": "Holiday prep",
+      "added": "2026-12-17",
+      "expires": "2026-12-20",
+      "source": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+      "price": 74.62,
+      "price_checked": "2026-12-17"
     }
   ]
 }
