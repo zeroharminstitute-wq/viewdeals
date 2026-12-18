@@ -34,6 +34,8 @@ Commands below use `python3`. On Windows use `python`.
 | New deals per day | 5–10 | 5–10 |
 | Live deals in total | 15–30 | Up to 40 |
 | Categories covered | At least 4 | At least 4 |
+| Amazon deals among the day's new deals | At least 2 | At least 3 |
+| Amazon deals live in total | At least 5 | At least 8 |
 
 Fewer good deals beats more weak ones. If you can only find 3 that pass **Qualify**, add 3 and say so in the report.
 
@@ -50,6 +52,8 @@ Fewer good deals beats more weak ones. If you can only find 3 that pass **Qualif
    - The Slickdeals front page (front page only, not the forums)
 
 A roundup is a lead, not proof. Always confirm the deal on the retailer's own page before adding it.
+
+**Amazon comes first, not last (2026-12-18).** Amazon is the only store that pays ViewDeals a commission today, and its affiliate account is closed if it makes no sales. Between 2026-11-29 and 2026-12-18 the daily task added no Amazon deals at all, because the other stores' pages are easier to open. So start each day's search with Amazon: read the roundups for Amazon deals first, and use the two-source rule below to confirm them. Only then fill the rest of the day's list from the other stores. If you can't reach the Amazon targets in the table, add what you can confirm and say in the report how many Amazon deals you looked at and why each one failed. Never lower the bar to hit the number: an Amazon deal still needs two sources.
 
 **Amazon exception (owner, 2026-11-25).** Amazon blocks automated browsers, so its pages often can't be opened. When that happens, an Amazon deal may still be added if **two independent reputable sources** from the list above, both dated within 48 hours, report it. List every deal added this way under **Amazon, two-source** in the report, with both source links, so the owner can spot-check it.
 
@@ -276,7 +280,7 @@ Count "this week" as the previous Monday through Sunday. Use `git log --since` a
 Start the report with **blockers**: anything that stopped a step or needs the owner, such as `--check` failing, a failed push, a missing permission, or a source that couldn't be reached. Write "No blockers" if there were none. Then:
 
 - **Added (N):** id, title, retailer, category. Mark which got a write-up page.
-- **Amazon, two-source:** each Amazon deal confirmed through two sources instead of Amazon's page, with both links.
+- **Amazon, two-source:** each Amazon deal confirmed through two sources instead of Amazon's page, with both links. Give the count of Amazon deals added today and live in total. If either is under the target in **Find**, say how many you looked at and why they failed.
 - **Removed (M):** id and why (expired, ended early, sold out).
 - **Prices recorded:** how many non-Amazon deals got a price today, and the ids whose price you couldn't read for certain.
 - **Live now:** total count and count per category; featured ids.
