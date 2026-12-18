@@ -212,8 +212,13 @@ class ValidationTests(unittest.TestCase):
     def test_amazon_deal_cannot_carry_a_price(self):
         self.assertOneError(self.base(price=19.99, price_checked="2026-11-25"), "must not carry a price")
 
+    def test_walmart_deal_cannot_carry_a_price_or_price_wording(self):
+        w = dict(retailer="walmart", url="https://www.walmart.com/ip/1")
+        self.assertOneError(self.base(price=19.99, price_checked="2026-11-25", **w), "Walmart deals must not carry a price")
+        self.assertOneError(self.base(blurb="Now $19 at Walmart.", **w), "Walmart blurb must not show a price")
+
     def test_price_needs_a_number_and_the_day_it_was_checked(self):
-        other = dict(retailer="walmart", url="https://www.walmart.com/ip/1")
+        other = dict(retailer="target", url="https://www.target.com/p/-/A-1")
         self.assertEqual(self.errors(self.base(price=19.99, price_checked="2026-11-25", **other)), [])
         self.assertOneError(self.base(price=19.99, **other), "price_checked")
         self.assertOneError(self.base(price="19.99", price_checked="2026-11-25", **other), "price must be a number")
@@ -470,8 +475,8 @@ class PriceAndEmailTests(unittest.TestCase):
         deals = cls.root / "data" / "deals.json"
         data = json.loads(deals.read_text(encoding="utf-8"))
         # The deal under test is added here, so the tests don't depend on which real deals are live.
-        cls.deal = {"id": "unit-test-priced-kettle", "title": "Unit Test Priced Kettle", "retailer": "walmart",
-                    "url": "https://www.walmart.com/ip/unit-test-priced-kettle/2", "category": "home",
+        cls.deal = {"id": "unit-test-priced-kettle", "title": "Unit Test Priced Kettle", "retailer": "target",
+                    "url": "https://www.target.com/p/unit-test-priced-kettle/-/A-2", "category": "home",
                     "blurb": "A plain electric kettle used by the tests.", "added": cls.TODAY, "expires": "2026-11-30",
                     "short_name": "Unit Test Kettle", "hook": "Test Only",
                     "write_up": ["kettle " * (build.WRITE_UP_MIN_WORDS + 10)],
@@ -516,6 +521,13 @@ class PriceAndEmailTests(unittest.TestCase):
         self.assertIn("Lowest in our 2 price checks since Nov 1, 2026.", page)
         self.assertIn("Our price record", page)
         self.assertIn("$120", page)
+
+    def test_no_price_record_on_a_walmart_deal_page(self):
+        deal = dict(self.deal, id="unit-test-walmart-kettle", retailer="walmart", url="https://www.walmart.com/ip/k/3")
+        deal.pop("price"); deal.pop("price_checked")
+        site = build.Site(self.root, D(self.TODAY))
+        self.assertEqual(build.price_record(site, deal), "")
+        self.assertNotEqual(build.price_record(site, self.deal), "")
 
     def test_no_price_is_shown_for_amazon(self):
         for text in self.html.values():

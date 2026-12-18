@@ -171,11 +171,17 @@ def fit_description(sentences, filler="Every deal is picked and checked by hand 
 # --------------------------------------------------------------------------
 #
 # data/price-log.json is our own record of prices we confirmed on a retailer's
-# page: one point per product, retailer and day. It only ever grows. Amazon is
-# never in it: Amazon allows prices only from its own API.
+# page: one point per product, retailer and day. It only ever grows. Retailers
+# in NO_PRICE_RETAILERS are never in it, and their deals never show a price.
 
 PRICE_SHOW_DAYS = 3         # a card shows its price only this many days after it was checked
 PRICE_FIELDS = ("price", "price_checked")
+
+# Retailers whose affiliate rules forbid the prices and price records we keep.
+# Amazon: prices only from its own Product Advertising API.
+# Walmart: prices only if Walmart supplies them, and no price tracking (Operating
+# Agreement, sections 3 and 8, checked 2026-12-18).
+NO_PRICE_RETAILERS = {"amazon": "Amazon", "walmart": "Walmart"}
 
 
 def fmt_price(value):
@@ -189,7 +195,7 @@ def product_key(deal):
 
 
 def has_price(deal):
-    return (deal.get("retailer") != "amazon" and isinstance(deal.get("price"), (int, float))
+    return (deal.get("retailer") not in NO_PRICE_RETAILERS and isinstance(deal.get("price"), (int, float))
             and not isinstance(deal.get("price"), bool) and deal["price"] > 0
             and parse_date(deal.get("price_checked")) is not None)
 
@@ -392,14 +398,16 @@ def validate(config, deals, events=None, archive=None, guides=None, root=None, p
                 errors.append(f"{did}: Amazon url must be on an amazon. or amzn. host")
             if "tag=" in url:
                 errors.append(f"{did}: url must not contain tag= (the build adds it)")
+        no_price = NO_PRICE_RETAILERS.get(deal.get("retailer"))
+        if no_price:
             for field in ("title", "blurb", "label"):
                 if PRICE_RE.search(str(deal.get(field) or "")):
-                    errors.append(f"{did}: Amazon {field} must not show a price or discount")
+                    errors.append(f"{did}: {no_price} {field} must not show a price or discount")
 
-        # Prices: never on Amazon; elsewhere a positive number with the day it was checked.
-        if deal.get("retailer") == "amazon":
+        # Prices: never for NO_PRICE_RETAILERS; elsewhere a positive number with the day it was checked.
+        if no_price:
             if any(f in deal for f in PRICE_FIELDS):
-                errors.append(f"{did}: Amazon deals must not carry a price (remove price and price_checked)")
+                errors.append(f"{did}: {no_price} deals must not carry a price (remove price and price_checked)")
         elif any(f in deal for f in PRICE_FIELDS):
             price = deal.get("price")
             if isinstance(price, bool) or not isinstance(price, (int, float)) or price <= 0:
@@ -427,11 +435,11 @@ def validate(config, deals, events=None, archive=None, guides=None, root=None, p
             words = word_count(deal["write_up"])
             if words < WRITE_UP_MIN_WORDS:
                 errors.append(f"{did}: write_up has {words} words; needs {WRITE_UP_MIN_WORDS}+ for a page")
-            if deal.get("retailer") == "amazon":
+            if no_price:
                 extra = [deal.get("who_for", ""), deal.get("skip_if", ""), deal.get("hook", ""),
                          deal.get("short_name", ""), deal.get("seo_title", ""), deal.get("meta_description", "")]
                 if any(PRICE_RE.search(str(p)) for p in list(deal["write_up"]) + extra):
-                    errors.append(f"{did}: Amazon write-up must not show a price or discount")
+                    errors.append(f"{did}: {no_price} write-up must not show a price or discount")
         for rid in deal.get("related", []):
             if rid not in known_ids:
                 errors.append(f"{did}: related id '{rid}' does not exist")
@@ -445,6 +453,12 @@ def validate(config, deals, events=None, archive=None, guides=None, root=None, p
     if retailers.get("amazon", {}).get("product_images", "none") == "feed":
         errors.append("retailer amazon: product_images can only be 'none' or 'api' (Amazon has no image feed for affiliates)")
     errors.extend(photo_errors(photos, root))
+    if root is not None:
+        log = load_json(Path(root) / "data" / "price-log.json", {"products": {}}).get("products", {})
+        for key, entry in log.items():
+            bad = sorted({x.get("retailer") for x in entry.get("points", [])} & set(NO_PRICE_RETAILERS))
+            if bad:
+                errors.append(f"price-log {key}: has {', '.join(NO_PRICE_RETAILERS[r] for r in bad)} prices, which must never be recorded")
 
     for g in guides or []:
         gid = g.get("slug", "?")
@@ -784,9 +798,10 @@ def price_line(site, deal, cls="card__price"):
 
 
 def price_record(site, deal):
-    """Our dated price checks for a product, newest first, for its deal page."""
+    """Our dated price checks for a product, newest first, for its deal page.
+    Never on an Amazon or Walmart deal page, even with other stores' checks."""
     points = site.price_points(deal)
-    if not points:
+    if not points or deal.get("retailer") in NO_PRICE_RETAILERS:
         return ""
     low = min(x["price"] for x in points)
     rows = "".join(
@@ -1502,11 +1517,11 @@ def static_pages(site):
     email = f'<a href="mailto:{e(c["contact_email"])}">{t(c["contact_email"])}</a>'
     pages = []
     pages.append(Page("about/", "about", "About ViewDeals: Who Picks the Deals and Why",
-        "ViewDeals is a small, hand-run deals site. Here is who picks the deals, how they are checked, and why we never show Amazon prices.",
+        "ViewDeals is a small, hand-run deals site. Here is who picks the deals, how they are checked, and why we never show Amazon or Walmart prices.",
         static_body("About ViewDeals", [
             t("ViewDeals is a daily edition of hand-picked deals from Amazon, Walmart, Target and Best Buy. Every morning we read the retailers' own deal pages and the deal roundups we trust, check each offer ourselves, and publish the ones worth your time."),
             t("We'd rather list fifteen good deals than a hundred so-so ones. A deal makes the cut when the product is well known or well reviewed, the discount is real according to a recent source, and the retailer is one you already shop with."),
-            t("You won't see Amazon prices or percent-off figures here. Amazon only allows prices that come straight from its own systems, and a page like this one can't promise a price is still current, so we tell you why a deal is good and let the retailer show you the price."),
+            t("You won't see Amazon or Walmart prices or percent-off figures here. Both only allow prices that come straight from their own systems, and a page like this one can't promise a price is still current, so we tell you why a deal is good and let the retailer show you the price."),
             f'{t("Spotted a mistake or a deal that has ended? Tell us at")} {email}.',
         ] + ([photo_credits(site)] if site.photos else []), kicker="About", dek="A daily circular of deals worth your time, picked by a person.",
            more=("How we pick and check every deal", "how-we-pick/")),
@@ -1547,7 +1562,7 @@ def static_pages(site):
             ("A real, recent sale", "A source from the last 48 hours confirms the discount, and any price-history claim we repeat names its source."),
             ("A product worth owning", "Well known or well reviewed. We say who it suits, who should skip it, and what to check before you buy."),
             ("Not a repeat", "If we already list it, it doesn't go up twice. When a deal ends, it comes down, and its page says so."),
-            ("A price we saw ourselves", "At Walmart, Target and Best Buy we write down the price on the day we check it and keep every one. When we say a price is the lowest in our record, the page shows the checks behind it. Amazon's rules don't let us show its prices, so we don't."),
+            ("A price we saw ourselves", "At Target and Best Buy we write down the price on the day we check it and keep every one. When we say a price is the lowest in our record, the page shows the checks behind it. Amazon's and Walmart's rules don't let us show their prices, so we don't."),
         ]), crumbs=[("Home", ""), ("How we pick", None)]))
     pages.append(Page("404.html", "notfound", "Page Not Found | ViewDeals",
         "That page is gone, and the deal may have ended. Head back to today's edition of ViewDeals for the hand-picked deals that are live right now.",

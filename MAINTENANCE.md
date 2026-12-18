@@ -23,7 +23,7 @@ Commands below use `python3`. On Windows use `python`.
 2. Re-check by hand every **featured** deal and every deal whose `expires` is within 2 days of today. Open the retailer page and the source.
 3. If a deal has ended early, sold out, or a source says it's over, end it. Set its `expires` to **yesterday**, then run `--prune` again. If yesterday is before its `added` date, set `added` to yesterday as well. Don't delete deals from `deals.json` by hand: archived deals keep their pages working (see "Deal page lifecycle" below).
 4. If a deal is still on but its end date changed, update `expires` and `label`.
-5. For every deal you re-check that is not from Amazon, read the price on the retailer's page and set `price` and `price_checked` (see **Prices and the price record**). If you can't read the price for certain, leave both fields as they are.
+5. For every deal you re-check at Target or Best Buy (never Amazon or Walmart), read the price on the retailer's page and set `price` and `price_checked` (see **Prices and the price record**). If you can't read the price for certain, leave both fields as they are.
 
 ## 3. Find
 
@@ -105,10 +105,16 @@ The site keeps its own record of prices in `data/price-log.json`: one entry per 
 
 - **Record a price only if you saw it yourself** on the retailer's product page today, for the new item sold by the retailer or the brand (not open-box, refurbished, a membership price or a price that needs a coupon). A price from a roundup is not enough.
 - **If the page shows several prices and you can't tell which is the normal new price, record nothing.** A missing price is fine; a wrong one is not.
-- **Never for Amazon.** Amazon deals must not have `price` or `price_checked`; `--check` rejects them.
+- **Never for Amazon or Walmart.** Their deals must not have `price` or `price_checked`; `--check` rejects them. Amazon allows prices only from its own API. Walmart's affiliate agreement (sections 3 and 8) allows only prices Walmart supplies and bans price tracking, so the price record is Target and Best Buy only.
 - **Set `product` when the product has been listed before** under another id or at another store, so the new price joins the old record. Look in `data/price-log.json` and `data/archive.json` for the earlier key.
-- **Each day, refresh the price of every live non-Amazon deal you open:** set `price` to what you see and `price_checked` to `TODAY`. Cards stop showing a price 3 days after it was last checked.
+- **Each day, refresh the price of every live Target and Best Buy deal you open:** set `price` to what you see and `price_checked` to `TODAY`. Cards stop showing a price 3 days after it was last checked.
 - Don't write "lowest price" in a `label` or blurb yourself. The build adds that wording only when the record supports it.
+
+### Walmart compliance (the affiliate agreement bans these)
+
+- **No prices or discount figures anywhere on a Walmart deal**, in the same fields as Amazon below. Say "marked down" or "a Rollback" and why it's a good buy; the retailer's page shows the price. The build rejects `$` amounts, `%` and "percent" in these fields.
+- **No price comparisons that quote a Walmart price**, including in other stores' write-ups and in guides.
+- **Don't put the Walmart name right next to "% off", "sale" or "coupon"** in titles and labels.
 
 ### Amazon compliance (the account can be closed for breaking these)
 
@@ -282,7 +288,7 @@ Start the report with **blockers**: anything that stopped a step or needs the ow
 - **Added (N):** id, title, retailer, category. Mark which got a write-up page.
 - **Amazon, two-source:** each Amazon deal confirmed through two sources instead of Amazon's page, with both links. Give the count of Amazon deals added today and live in total. If either is under the target in **Find**, say how many you looked at and why they failed.
 - **Removed (M):** id and why (expired, ended early, sold out).
-- **Prices recorded:** how many non-Amazon deals got a price today, and the ids whose price you couldn't read for certain.
+- **Prices recorded:** how many Target and Best Buy deals got a price today, and the ids whose price you couldn't read for certain.
 - **Live now:** total count and count per category; featured ids.
 - **Broken or suspicious links:** any deal or source link that failed, redirected to a different product, or showed a different price than the source claimed.
 - **Coming up:** sale events in the next 4 weeks, and any hub due to roll forward.
@@ -299,7 +305,7 @@ Start the report with **blockers**: anything that stopped a step or needs the ow
 - **Never edit files in `docs/` by hand.** The build rewrites it.
 - **Never push** when `--check`, the tests or the build fail.
 - **Never invent** deals, prices, price history, reviews, testimonials or bylines.
-- **Never edit `data/price-log.json` by hand**, guess a price, or give an Amazon deal a price.
+- **Never edit `data/price-log.json` by hand**, guess a price, or give an Amazon or Walmart deal a price.
 - **Never put a retailer link in the daily email.** The build writes `docs/daily.xml` with links to our own pages only; Amazon forbids its affiliate links in email.
 
 ---
@@ -339,5 +345,5 @@ This only works if ended deals reach `archive.json` through `--prune`, which is 
 | `links to 4 deal pages (needs at least 5)` | Add a deal with a page to the guide's `deal_ids`, or write up one more deal |
 | `related id 'x' does not exist` | Fix the id, or pick another related deal |
 | `duplicate id` | Rename the new deal's id |
-| `Amazon deals must not carry a price` | Remove `price` and `price_checked` from that deal |
+| `Amazon deals must not carry a price` or `Walmart deals must not carry a price` | Remove `price` and `price_checked` from that deal |
 | `price needs price_checked` | Add `price_checked` with the day you saw the price |

@@ -174,9 +174,7 @@
       "added": "2026-11-25",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055",
-      "price": 89,
-      "price_checked": "2026-11-26"
+      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055"
     },
     {
       "id": "ninja-slushi-fs300",
@@ -189,9 +187,7 @@
       "added": "2026-11-25",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055",
-      "price": 199,
-      "price_checked": "2026-11-26"
+      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055"
     },
     {
       "id": "oral-b-io3",
@@ -369,14 +365,14 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/Dyson-V9-Motorbar-Cordless-Vacuum-Nickel-New/21316966979",
       "category": "home",
-      "blurb": "A new Dyson V9 Motorbar, sold by Dyson's own store on Walmart, is a Black Friday Deal at $269.95. Its head is built to stop hair wrapping, which pet owners will notice.",
+      "blurb": "A new Dyson V9 Motorbar, sold by Dyson's own store on Walmart, is a Black Friday Deal. Its head is built to stop hair wrapping, which pet owners will notice.",
       "label": "Black Friday Deal",
       "added": "2026-11-26",
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/search?q=dyson+v9+motorbar",
       "write_up": [
-        "Walmart has the Dyson V9 Motorbar marked as a Black Friday Deal at $269.95, with a listed former price of $599.99. The seller is Dyson, Inc. through its own store on Walmart, not a third-party reseller, and the item is listed as new.",
+        "Walmart has the Dyson V9 Motorbar marked as a Black Friday Deal, well below its listed former price. The seller is Dyson, Inc. through its own store on Walmart, not a third-party reseller, and the item is listed as new.",
         "The V9 is a few generations old, but it is still a proper Dyson stick vacuum. Dyson rates it for up to 40 minutes of suction, and the Motorbar head is designed to clear hair from the brush bar as you clean, which helps a lot with long hair and pets. It converts into a handheld for stairs, cars and sofas.",
         "Check the listing carefully, because Walmart shows several V9 Motorbar items side by side. One is a Restored unit and another is sold without the manufacturer's warranty. The deal we mean is the new nickel model sold by Dyson, Inc. Look at the return terms on the product page too, since marketplace sellers can set their own.",
         "If you would rather not push a vacuum at all, the Roborock Q7 M5+ robot vacuum and mop on our site handles daily upkeep on its own. For a smaller gift for the kitchen, the Crock-Pot 7-quart slow cooker is also on sale at Walmart."
@@ -387,9 +383,7 @@
         "roborock-q7-m5-plus",
         "crock-pot-7qt-manual",
         "ninja-slushi-fs300"
-      ],
-      "price": 269.95,
-      "price_checked": "2026-11-26"
+      ]
     },
     {
       "id": "shark-depuffi",
@@ -427,14 +421,12 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/Crock-Pot-Manual-7-Quart-Slow-Cooker-Mussel-Grey/15289615155",
       "category": "home",
-      "blurb": "A plain, big Crock-Pot with three settings and room for a whole roast or a party batch of chili. Walmart has it as a Rollback at $31.98 in Mussel Grey; other colors cost more.",
+      "blurb": "A plain, big Crock-Pot with three settings and room for a whole roast or a party batch of chili. Walmart has it marked down in Mussel Grey; other colors cost more.",
       "label": "Rollback",
       "added": "2026-11-26",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.walmart.com/search?q=crock-pot+7+quart+slow+cooker",
-      "price": 31.98,
-      "price_checked": "2026-11-26"
+      "source": "https://www.walmart.com/search?q=crock-pot+7+quart+slow+cooker"
     },
     {
       "id": "kindle-paperwhite-16gb",

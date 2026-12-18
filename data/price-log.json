@@ -58,51 +58,10 @@
         }
       ]
     },
-    "apple-airpods-4-walmart": {
-      "title": "Apple AirPods 4",
-      "points": [
-        {
-          "date": "2026-11-26",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "apple-airpods-4-walmart"
-        },
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "apple-airpods-4-walmart"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "apple-airpods-4-walmart"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "apple-airpods-4-walmart"
-        }
-      ]
-    },
     "apple-airpods-max-2-walmart": {
       "title": "AirPods Max 2",
       "points": [
         {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 449,
-          "deal": "apple-airpods-max-2-walmart"
-        },
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 449,
-          "deal": "apple-airpods-max-2-walmart"
-        },
-        {
           "date": "2026-12-14",
           "retailer": "bestbuy",
           "price": 429,
@@ -125,95 +84,6 @@
           "retailer": "bestbuy",
           "price": 429,
           "deal": "apple-airpods-max-2-bestbuy"
-        }
-      ]
-    },
-    "apple-airpods-pro-3": {
-      "title": "AirPods Pro 3",
-      "points": [
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "apple-airpods-pro-3-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "apple-airpods-pro-3-walmart"
-        },
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "apple-airpods-pro-3-walmart"
-        },
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "apple-airpods-pro-3-walmart"
-        },
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec13"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec13"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec13"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec13"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec17"
-        },
-        {
-          "date": "2026-12-18",
-          "retailer": "walmart",
-          "price": 149,
-          "deal": "apple-airpods-pro-3-walmart-dec17"
         }
       ]
     },
@@ -231,58 +101,6 @@
           "retailer": "bestbuy",
           "price": 999,
           "deal": "apple-macbook-air-13-m5-bestbuy"
-        }
-      ]
-    },
-    "apple-watch-se-3-40mm-walmart": {
-      "title": "Apple Watch SE 3",
-      "points": [
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 179,
-          "deal": "apple-watch-se-3-40mm-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 179,
-          "deal": "apple-watch-se-3-40mm-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 179,
-          "deal": "apple-watch-se-3-40mm-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 179,
-          "deal": "apple-watch-se-3-40mm-walmart"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 179,
-          "deal": "apple-watch-se-3-40mm-walmart-dec16"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 179,
-          "deal": "apple-watch-se-3-40mm-walmart-dec16"
-        }
-      ]
-    },
-    "apple-watch-series-11-42mm-walmart": {
-      "title": "Apple Watch Series 11",
-      "points": [
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 279.3,
-          "deal": "apple-watch-series-11-42mm-walmart"
         }
       ]
     },
@@ -361,17 +179,6 @@
         }
       ]
     },
-    "asus-rog-strix-g16-rtx5060-walmart": {
-      "title": "ASUS ROG Strix G16 Gaming Laptop, Ryzen 9 9955HX, RTX 5060, 16GB, 1TB",
-      "points": [
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 1399,
-          "deal": "asus-rog-strix-g16-rtx5060-walmart"
-        }
-      ]
-    },
     "asus-zenbook-14-oled-x1-16gb-bestbuy": {
       "title": "ASUS Zenbook 14 2K OLED Laptop, Snapdragon X1-26-100, 16GB, 256GB (2026)",
       "points": [
@@ -394,64 +201,6 @@
         }
       ]
     },
-    "barbie-dreamhouse-jkg84-walmart": {
-      "title": "Barbie DreamHouse",
-      "points": [
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 134,
-          "deal": "barbie-dreamhouse-jkg84-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 134,
-          "deal": "barbie-dreamhouse-jkg84-walmart"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 134,
-          "deal": "barbie-dreamhouse-jkg84-walmart"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 134,
-          "deal": "barbie-dreamhouse-jkg84-walmart"
-        }
-      ]
-    },
-    "beats-solo-4-walmart": {
-      "title": "Beats Solo 4 On-Ear Wireless Headphones (Sandstone)",
-      "points": [
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 129,
-          "deal": "beats-solo-4-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 129,
-          "deal": "beats-solo-4-walmart"
-        },
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 129,
-          "deal": "beats-solo-4-walmart"
-        },
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 129,
-          "deal": "beats-solo-4-walmart"
-        }
-      ]
-    },
     "beats-studio-pro-bestbuy": {
       "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
       "points": [
@@ -471,52 +220,6 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "beats-studio-pro-bestbuy-dec18"
-        }
-      ]
-    },
-    "beyblade-x-sneak-attack-walmart": {
-      "title": "Beyblade X Sneak Attack Battle Set with Beystadium, 2 Tops and 2 Launchers",
-      "points": [
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 39.97,
-          "deal": "beyblade-x-sneak-attack-walmart"
-        }
-      ]
-    },
-    "bissell-little-green-3369-walmart": {
-      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
-      "points": [
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 74.62,
-          "deal": "bissell-little-green-3369-walmart"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 74.62,
-          "deal": "bissell-little-green-3369-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 74.62,
-          "deal": "bissell-little-green-3369-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 74.62,
-          "deal": "bissell-little-green-3369-walmart"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 74.62,
-          "deal": "bissell-little-green-3369-walmart-dec17"
         }
       ]
     },
@@ -549,104 +252,6 @@
         }
       ]
     },
-    "bissell-powerforce-helix-walmart": {
-      "title": "Bissell PowerForce Helix",
-      "points": [
-        {
-          "date": "2026-11-30",
-          "retailer": "walmart",
-          "price": 59.76,
-          "deal": "bissell-powerforce-helix-walmart"
-        },
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 59.76,
-          "deal": "bissell-powerforce-helix-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 59.76,
-          "deal": "bissell-powerforce-helix-walmart"
-        },
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 59.76,
-          "deal": "bissell-powerforce-helix-walmart"
-        }
-      ]
-    },
-    "blackstone-28-griddle-walmart": {
-      "title": "Blackstone 28\" Griddle",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 150,
-          "deal": "blackstone-28-griddle-walmart"
-        }
-      ]
-    },
-    "crock-pot-7qt-manual": {
-      "title": "Crock-Pot Manual 7-Quart Slow Cooker",
-      "points": [
-        {
-          "date": "2026-11-26",
-          "retailer": "walmart",
-          "price": 31.98,
-          "deal": "crock-pot-7qt-manual"
-        },
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 31.98,
-          "deal": "crock-pot-7qt-manual"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 31.98,
-          "deal": "crock-pot-7qt-manual"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 31.98,
-          "deal": "crock-pot-7qt-manual"
-        }
-      ]
-    },
-    "crocs-classic-cozzzy-slippers-walmart": {
-      "title": "Crocs Adult Classic Cozzzy Slippers",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 25,
-          "deal": "crocs-classic-cozzzy-slippers-walmart"
-        },
-        {
-          "date": "2026-11-30",
-          "retailer": "walmart",
-          "price": 25,
-          "deal": "crocs-classic-cozzzy-slippers-walmart"
-        },
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 25,
-          "deal": "crocs-classic-cozzzy-slippers-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 25,
-          "deal": "crocs-classic-cozzzy-slippers-walmart"
-        }
-      ]
-    },
     "cuisinart-ctoa-122nas-target": {
       "title": "Cuisinart CTOA-122",
       "points": [
@@ -676,46 +281,6 @@
         }
       ]
     },
-    "dell-15-dc15250-i5-walmart": {
-      "title": "Dell 15 DC15250 15.6\" FHD Touchscreen Laptop, Core i5-1334U, 8GB, 512GB SSD",
-      "points": [
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 449,
-          "deal": "dell-15-dc15250-i5-walmart"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 449,
-          "deal": "dell-15-dc15250-i5-walmart"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 449,
-          "deal": "dell-15-dc15250-i5-walmart"
-        }
-      ]
-    },
-    "delonghi-stilosa-walmart": {
-      "title": "De'Longhi Stilosa",
-      "points": [
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 79,
-          "deal": "delonghi-stilosa-walmart"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 79,
-          "deal": "delonghi-stilosa-walmart"
-        }
-      ]
-    },
     "dyson-v15-detect-dok-bestbuy": {
       "title": "Dyson V15 Detect + Dok Cordless Vacuum (Yellow/Nickel)",
       "points": [
@@ -730,30 +295,6 @@
     "dyson-v9-motorbar-walmart": {
       "title": "Dyson V9 Motorbar",
       "points": [
-        {
-          "date": "2026-11-26",
-          "retailer": "walmart",
-          "price": 269.95,
-          "deal": "dyson-v9-motorbar-walmart"
-        },
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 269.95,
-          "deal": "dyson-v9-motorbar-walmart"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 269.95,
-          "deal": "dyson-v9-motorbar-walmart"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 269.95,
-          "deal": "dyson-v9-motorbar-walmart"
-        },
         {
           "date": "2026-12-12",
           "retailer": "bestbuy",
@@ -805,35 +346,6 @@
           "retailer": "target",
           "price": 99.99,
           "deal": "ember-mug-3-14oz-target"
-        }
-      ]
-    },
-    "fujifilm-instax-mini-se-walmart": {
-      "title": "Instax Mini SE",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 45,
-          "deal": "fujifilm-instax-mini-se-walmart"
-        },
-        {
-          "date": "2026-11-30",
-          "retailer": "walmart",
-          "price": 59,
-          "deal": "fujifilm-instax-mini-se-walmart"
-        },
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 45,
-          "deal": "fujifilm-instax-mini-se-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 45,
-          "deal": "fujifilm-instax-mini-se-walmart"
         }
       ]
     },
@@ -899,58 +411,6 @@
         }
       ]
     },
-    "huffy-spider-man-16-bike-walmart": {
-      "title": "Huffy 16\" Marvel Spider-Man Kids' Bike",
-      "points": [
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 98,
-          "deal": "huffy-spider-man-16-bike-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 95.99,
-          "deal": "huffy-spider-man-16-bike-walmart"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 95.99,
-          "deal": "huffy-spider-man-16-bike-walmart"
-        }
-      ]
-    },
-    "instant-pot-rio-6qt-walmart": {
-      "title": "Instant Pot RIO Chef Series 6-Quart 7-in-1 Multi-Cooker",
-      "points": [
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "instant-pot-rio-6qt-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "instant-pot-rio-6qt-walmart"
-        },
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "instant-pot-rio-6qt-walmart"
-        },
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 89,
-          "deal": "instant-pot-rio-6qt-walmart"
-        }
-      ]
-    },
     "ipad-air-11-m4-256gb-bestbuy": {
       "title": "iPad Air 11 M4 256GB",
       "points": [
@@ -1005,41 +465,6 @@
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy"
-        }
-      ]
-    },
-    "keurig-k-duo-essentials-walmart": {
-      "title": "Keurig K-Duo Essentials Hot & Iced Single-Serve and Carafe Coffee Maker",
-      "points": [
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "keurig-k-duo-essentials-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "keurig-k-duo-essentials-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "keurig-k-duo-essentials-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "keurig-k-duo-essentials-walmart"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "keurig-k-duo-essentials-walmart-dec17"
         }
       ]
     },
@@ -1144,177 +569,6 @@
           "retailer": "target",
           "price": 299.99,
           "deal": "kitchenaid-ksm55-target-dec"
-        }
-      ]
-    },
-    "la-roche-posay-lipikar-ap-max-walmart": {
-      "title": "La Roche-Posay Lipikar AP+M Triple Repair Moisturizing Cream, 13.52 oz",
-      "points": [
-        {
-          "date": "2026-11-30",
-          "retailer": "walmart",
-          "price": 17.23,
-          "deal": "la-roche-posay-lipikar-ap-max-walmart"
-        }
-      ]
-    },
-    "leapfrog-leapmove-walmart": {
-      "title": "LeapFrog LeapMove Interactive Learning Game (Ages 4-7)",
-      "points": [
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 49.97,
-          "deal": "leapfrog-leapmove-walmart"
-        }
-      ]
-    },
-    "lego-classic-large-brick-box-10698": {
-      "title": "LEGO Classic Large Creative Brick Box (10698)",
-      "points": [
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 33.49,
-          "deal": "lego-classic-large-brick-box-10698"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 33.49,
-          "deal": "lego-classic-large-brick-box-10698"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 33.49,
-          "deal": "lego-classic-large-brick-box-10698"
-        }
-      ]
-    },
-    "lego-diagon-alley-76444-walmart": {
-      "title": "LEGO Diagon Alley",
-      "points": [
-        {
-          "date": "2026-11-30",
-          "retailer": "walmart",
-          "price": 79.96,
-          "deal": "lego-diagon-alley-76444-walmart"
-        }
-      ]
-    },
-    "lego-icons-bonsai-tree-10281": {
-      "title": "LEGO Bonsai Tree",
-      "points": [
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 39.98,
-          "deal": "lego-icons-bonsai-tree-10281"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 39.98,
-          "deal": "lego-icons-bonsai-tree-10281"
-        }
-      ]
-    },
-    "lego-millennium-falcon-75375-walmart": {
-      "title": "LEGO Millennium Falcon",
-      "points": [
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 67.99,
-          "deal": "lego-millennium-falcon-75375-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 67.99,
-          "deal": "lego-millennium-falcon-75375-walmart"
-        },
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 67.99,
-          "deal": "lego-millennium-falcon-75375-walmart"
-        },
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 67.99,
-          "deal": "lego-millennium-falcon-75375-walmart"
-        }
-      ]
-    },
-    "lego-pokemon-mewtwo-lab-walmart": {
-      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
-      "points": [
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 56,
-          "deal": "lego-pokemon-mewtwo-lab-walmart"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 56,
-          "deal": "lego-pokemon-mewtwo-lab-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 56,
-          "deal": "lego-pokemon-mewtwo-lab-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 56,
-          "deal": "lego-pokemon-mewtwo-lab-walmart"
-        }
-      ]
-    },
-    "lego-pokemon-pikachu-training-house-walmart": {
-      "title": "LEGO Pokémon Pikachu Set",
-      "points": [
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 56,
-          "deal": "lego-pokemon-pikachu-training-house-walmart"
-        }
-      ]
-    },
-    "lego-pokemon-umbreon-garchomp-walmart": {
-      "title": "LEGO Pokémon SMART Play: Umbreon vs Garchomp Championship Battle (72165)",
-      "points": [
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 64,
-          "deal": "lego-pokemon-umbreon-garchomp-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 64,
-          "deal": "lego-pokemon-umbreon-garchomp-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 64,
-          "deal": "lego-pokemon-umbreon-garchomp-walmart"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 64,
-          "deal": "lego-pokemon-umbreon-garchomp-walmart"
         }
       ]
     },
@@ -1463,40 +717,6 @@
         }
       ]
     },
-    "meta-quest-3s-walmart": {
-      "title": "Meta Quest 3S",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 297,
-          "deal": "meta-quest-3s-walmart"
-        }
-      ]
-    },
-    "nespresso-vertuo-pop-walmart": {
-      "title": "Nespresso Vertuo Pop",
-      "points": [
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 59,
-          "deal": "nespresso-vertuo-pop-walmart"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 59,
-          "deal": "nespresso-vertuo-pop-walmart"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 59,
-          "deal": "nespresso-vertuo-pop-walmart"
-        }
-      ]
-    },
     "nex-playground-bestbuy": {
       "title": "Nex Playground Interactive Game System 64GB",
       "points": [
@@ -1577,46 +797,6 @@
         }
       ]
     },
-    "ninja-dualzone-dz100-walmart": {
-      "title": "Ninja DualZone Air Fryer",
-      "points": [
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "ninja-dualzone-dz100-walmart"
-        }
-      ]
-    },
-    "ninja-hyperheat-pc200-walmart": {
-      "title": "Ninja HyperHeat 8-in-1 Electric Pressure Cooker, 6.5 Qt",
-      "points": [
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 119,
-          "deal": "ninja-hyperheat-pc200-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 119,
-          "deal": "ninja-hyperheat-pc200-walmart"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 119,
-          "deal": "ninja-hyperheat-pc200-walmart"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 119,
-          "deal": "ninja-hyperheat-pc200-walmart"
-        }
-      ]
-    },
     "ninja-luxe-cafe-premier-bestbuy": {
       "title": "Ninja Luxe Café",
       "points": [
@@ -1631,65 +811,6 @@
           "retailer": "bestbuy",
           "price": 499.99,
           "deal": "ninja-luxe-cafe-premier-bestbuy"
-        }
-      ]
-    },
-    "ninja-slushi-fs300": {
-      "title": "Ninja SLUSHi 72 oz Frozen Drink Machine (FS300)",
-      "points": [
-        {
-          "date": "2026-11-26",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300"
-        },
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300"
-        },
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300-walmart-dec"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300-walmart-dec"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300-walmart-dec"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300-walmart-dec"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 199,
-          "deal": "ninja-slushi-fs300-walmart-dec17"
         }
       ]
     },
@@ -1730,35 +851,6 @@
           "retailer": "target",
           "price": 499.99,
           "deal": "nintendo-switch-2-sports-resort-bundle-target"
-        }
-      ]
-    },
-    "oral-b-io-series-6-walmart": {
-      "title": "Oral-B iO Series 6",
-      "points": [
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 119.97,
-          "deal": "oral-b-io-series-6-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 119.97,
-          "deal": "oral-b-io-series-6-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 119.97,
-          "deal": "oral-b-io-series-6-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 119.97,
-          "deal": "oral-b-io-series-6-walmart"
         }
       ]
     },
@@ -1843,144 +935,6 @@
         }
       ]
     },
-    "owala-freesip-24oz-walmart": {
-      "title": "Owala FreeSip Stainless Steel Water Bottle, 24 oz",
-      "points": [
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 23.99,
-          "deal": "owala-freesip-24oz-walmart"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 23.99,
-          "deal": "owala-freesip-24oz-walmart"
-        }
-      ]
-    },
-    "philips-oneblade-360-face-walmart": {
-      "title": "Philips OneBlade 360 Face",
-      "points": [
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 29.96,
-          "deal": "philips-oneblade-360-face-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 29.96,
-          "deal": "philips-oneblade-360-face-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 29.96,
-          "deal": "philips-oneblade-360-face-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 29.96,
-          "deal": "philips-oneblade-360-face-walmart"
-        }
-      ]
-    },
-    "philips-sonicare-5100-walmart": {
-      "title": "Philips Sonicare ProtectiveClean 5100 Electric Toothbrush",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 49.96,
-          "deal": "philips-sonicare-5100-walmart"
-        }
-      ]
-    },
-    "pioneer-woman-40pc-cookware-walmart": {
-      "title": "The Pioneer Woman 40-Piece Nonstick Cookware and Bakeware Set, Vintage Speckle Cream",
-      "points": [
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 97,
-          "deal": "pioneer-woman-40pc-cookware-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 97,
-          "deal": "pioneer-woman-40pc-cookware-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 97,
-          "deal": "pioneer-woman-40pc-cookware-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 97,
-          "deal": "pioneer-woman-40pc-cookware-walmart"
-        }
-      ]
-    },
-    "ps5-dualsense-midnight-black-walmart": {
-      "title": "PS5 DualSense Controller",
-      "points": [
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 54,
-          "deal": "ps5-dualsense-midnight-black-walmart"
-        },
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 54,
-          "deal": "ps5-dualsense-midnight-black-walmart"
-        }
-      ]
-    },
-    "razor-mx650-dirt-rocket-walmart": {
-      "title": "Razor MX650 Dirt Rocket",
-      "points": [
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 398,
-          "deal": "razor-mx650-dirt-rocket-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 398,
-          "deal": "razor-mx650-dirt-rocket-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 398,
-          "deal": "razor-mx650-dirt-rocket-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 398,
-          "deal": "razor-mx650-dirt-rocket-walmart"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 398,
-          "deal": "razor-mx650-dirt-rocket-walmart-dec17"
-        }
-      ]
-    },
     "ring-battery-doorbell-2k": {
       "title": "Ring Battery Doorbell 2K",
       "points": [
@@ -2058,35 +1012,6 @@
           "retailer": "bestbuy",
           "price": 899.99,
           "deal": "samsung-65-s84h-oled-bestbuy"
-        }
-      ]
-    },
-    "samsung-85-m70hb-walmart": {
-      "title": "Samsung 85in M70HB",
-      "points": [
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 798,
-          "deal": "samsung-85-m70hb-walmart"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 798,
-          "deal": "samsung-85-m70hb-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 798,
-          "deal": "samsung-85-m70hb-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 798,
-          "deal": "samsung-85-m70hb-walmart"
         }
       ]
     },
@@ -2209,35 +1134,6 @@
         }
       ]
     },
-    "shark-glossi-walmart": {
-      "title": "Shark Glossi",
-      "points": [
-        {
-          "date": "2026-11-30",
-          "retailer": "walmart",
-          "price": 108,
-          "deal": "shark-glossi-walmart"
-        },
-        {
-          "date": "2026-12-01",
-          "retailer": "walmart",
-          "price": 108,
-          "deal": "shark-glossi-walmart"
-        },
-        {
-          "date": "2026-12-02",
-          "retailer": "walmart",
-          "price": 108,
-          "deal": "shark-glossi-walmart"
-        },
-        {
-          "date": "2026-12-03",
-          "retailer": "walmart",
-          "price": 108,
-          "deal": "shark-glossi-walmart"
-        }
-      ]
-    },
     "shark-matrix-ur2350s-bestbuy": {
       "title": "Shark Matrix UR2350S",
       "points": [
@@ -2273,64 +1169,6 @@
         }
       ]
     },
-    "shark-navigator-nv360-walmart": {
-      "title": "Shark Navigator NV360",
-      "points": [
-        {
-          "date": "2026-12-04",
-          "retailer": "walmart",
-          "price": 124.99,
-          "deal": "shark-navigator-nv360-walmart"
-        }
-      ]
-    },
-    "shark-navigator-nv380-walmart": {
-      "title": "Shark Navigator Lift-Away Upright Vacuum, Pet Friendly (NV380, Teal)",
-      "points": [
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart-dec14"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart-dec14"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 118,
-          "deal": "shark-navigator-nv380-walmart-dec14"
-        }
-      ]
-    },
     "skullcandy-crusher-evo-bestbuy": {
       "title": "Skullcandy Crusher Evo Over-the-Ear Wireless Headphones (Matte Black)",
       "points": [
@@ -2339,35 +1177,6 @@
           "retailer": "bestbuy",
           "price": 89.99,
           "deal": "skullcandy-crusher-evo-bestbuy"
-        }
-      ]
-    },
-    "solo-stove-mesa-xl-walmart": {
-      "title": "Solo Stove Mesa XL",
-      "points": [
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 69.97,
-          "deal": "solo-stove-mesa-xl-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 69.97,
-          "deal": "solo-stove-mesa-xl-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 69.97,
-          "deal": "solo-stove-mesa-xl-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 69.97,
-          "deal": "solo-stove-mesa-xl-walmart"
         }
       ]
     },
@@ -2540,134 +1349,6 @@
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "therabody-smartgoggles-2-bestbuy"
-        }
-      ]
-    },
-    "toniebox-2-bluey-starter-set": {
-      "title": "Toniebox 2 Bluey Set",
-      "points": [
-        {
-          "date": "2026-11-27",
-          "retailer": "walmart",
-          "price": 99.97,
-          "deal": "toniebox-2-bluey-starter-set"
-        },
-        {
-          "date": "2026-11-28",
-          "retailer": "walmart",
-          "price": 99.97,
-          "deal": "toniebox-2-bluey-starter-set"
-        },
-        {
-          "date": "2026-11-29",
-          "retailer": "walmart",
-          "price": 99.97,
-          "deal": "toniebox-2-bluey-starter-set"
-        },
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "toniebox-2-bluey-walmart-dec"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "toniebox-2-bluey-walmart-dec"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "toniebox-2-bluey-walmart-dec"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "toniebox-2-bluey-walmart-dec"
-        },
-        {
-          "date": "2026-12-16",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "toniebox-2-bluey-walmart-dec16"
-        },
-        {
-          "date": "2026-12-17",
-          "retailer": "walmart",
-          "price": 109,
-          "deal": "toniebox-2-bluey-walmart-dec16"
-        }
-      ]
-    },
-    "ue-wonderboom-4": {
-      "title": "Ultimate Ears WONDERBOOM 4",
-      "points": [
-        {
-          "date": "2026-11-26",
-          "retailer": "walmart",
-          "price": 59.99,
-          "deal": "ue-wonderboom-4"
-        }
-      ]
-    },
-    "vizio-50-quantum-qled-walmart": {
-      "title": "VIZIO 50\" Class Quantum 4K QLED HDR Smart TV (VQD50M-08)",
-      "points": [
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 187,
-          "deal": "vizio-50-quantum-qled-walmart"
-        },
-        {
-          "date": "2026-12-13",
-          "retailer": "walmart",
-          "price": 187,
-          "deal": "vizio-50-quantum-qled-walmart"
-        },
-        {
-          "date": "2026-12-14",
-          "retailer": "walmart",
-          "price": 187,
-          "deal": "vizio-50-quantum-qled-walmart"
-        },
-        {
-          "date": "2026-12-15",
-          "retailer": "walmart",
-          "price": 187,
-          "deal": "vizio-50-quantum-qled-walmart"
-        }
-      ]
-    },
-    "wyze-battery-doorbell-walmart": {
-      "title": "Wyze Battery Video Doorbell with 1 Month Cam Plus",
-      "points": [
-        {
-          "date": "2026-12-09",
-          "retailer": "walmart",
-          "price": 49.98,
-          "deal": "wyze-battery-doorbell-walmart"
-        },
-        {
-          "date": "2026-12-10",
-          "retailer": "walmart",
-          "price": 49.98,
-          "deal": "wyze-battery-doorbell-walmart"
-        },
-        {
-          "date": "2026-12-11",
-          "retailer": "walmart",
-          "price": 49.98,
-          "deal": "wyze-battery-doorbell-walmart"
-        },
-        {
-          "date": "2026-12-12",
-          "retailer": "walmart",
-          "price": 49.98,
-          "deal": "wyze-battery-doorbell-walmart"
         }
       ]
     }

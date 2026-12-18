@@ -11,9 +11,7 @@
       "added": "2026-11-25",
       "expires": "2026-11-25",
       "event": "black-friday",
-      "source": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-25-2026-rcna610836",
-      "price": 59.99,
-      "price_checked": "2026-11-26"
+      "source": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-25-2026-rcna610836"
     },
     {
       "id": "shark-depuffi",
@@ -248,9 +246,7 @@
       "added": "2026-11-25",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055",
-      "price": 89,
-      "price_checked": "2026-11-29"
+      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055"
     },
     {
       "id": "ninja-slushi-fs300",
@@ -263,9 +259,7 @@
       "added": "2026-11-25",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055",
-      "price": 199,
-      "price_checked": "2026-11-29"
+      "source": "https://www.nbcnews.com/select/shopping/walmart-early-black-friday-deals-2026-rcna609055"
     },
     {
       "id": "oral-b-io3",
@@ -316,14 +310,14 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/Dyson-V9-Motorbar-Cordless-Vacuum-Nickel-New/21316966979",
       "category": "home",
-      "blurb": "A new Dyson V9 Motorbar, sold by Dyson's own store on Walmart, is a Black Friday Deal at $269.95. Its head is built to stop hair wrapping, which pet owners will notice.",
+      "blurb": "Its head is built to stop hair wrapping, which pet owners will notice.",
       "label": "Black Friday Deal",
       "added": "2026-11-26",
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/search?q=dyson+v9+motorbar",
       "write_up": [
-        "Walmart has the Dyson V9 Motorbar marked as a Black Friday Deal at $269.95, with a listed former price of $599.99. The seller is Dyson, Inc. through its own store on Walmart, not a third-party reseller, and the item is listed as new.",
+        "The seller is Dyson, Inc. through its own store on Walmart, not a third-party reseller, and the item is listed as new.",
         "The V9 is a few generations old, but it is still a proper Dyson stick vacuum. Dyson rates it for up to 40 minutes of suction, and the Motorbar head is designed to clear hair from the brush bar as you clean, which helps a lot with long hair and pets. It converts into a handheld for stairs, cars and sofas.",
         "Check the listing carefully, because Walmart shows several V9 Motorbar items side by side. One is a Restored unit and another is sold without the manufacturer's warranty. The deal we mean is the new nickel model sold by Dyson, Inc. Look at the return terms on the product page too, since marketplace sellers can set their own.",
         "If you would rather not push a vacuum at all, the Roborock Q7 M5+ robot vacuum and mop on our site handles daily upkeep on its own. For a smaller gift for the kitchen, the Crock-Pot 7-quart slow cooker is also on sale at Walmart."
@@ -334,9 +328,7 @@
         "roborock-q7-m5-plus",
         "crock-pot-7qt-manual",
         "ninja-slushi-fs300"
-      ],
-      "price": 269.95,
-      "price_checked": "2026-11-29"
+      ]
     },
     {
       "id": "crock-pot-7qt-manual",
@@ -344,14 +336,12 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/Crock-Pot-Manual-7-Quart-Slow-Cooker-Mussel-Grey/15289615155",
       "category": "home",
-      "blurb": "A plain, big Crock-Pot with three settings and room for a whole roast or a party batch of chili. Walmart has it as a Rollback at $31.98 in Mussel Grey; other colors cost more.",
+      "blurb": "A plain, big Crock-Pot with three settings and room for a whole roast or a party batch of chili.",
       "label": "Rollback",
       "added": "2026-11-26",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.walmart.com/search?q=crock-pot+7+quart+slow+cooker",
-      "price": 31.98,
-      "price_checked": "2026-11-29"
+      "source": "https://www.walmart.com/search?q=crock-pot+7+quart+slow+cooker"
     },
     {
       "id": "kindle-paperwhite-16gb",
@@ -400,19 +390,17 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/Nespresso-Vertuo-Pop-by-De-Longhi-Coffee-and-Espresso-Maker-with-Coffee-Tasting-Set-Black/2258193826",
       "category": "home",
-      "blurb": "Nespresso's smallest Vertuo machine makes both coffee and espresso from pods, and Walmart has it as a Black Friday Deal at $59 in black, with a 12-capsule starter set. Other colors cost more.",
+      "blurb": "Nespresso's smallest Vertuo machine makes both coffee and espresso from pods, and Walmart had it as a Black Friday Deal in black, with a 12-capsule starter set. Other colors cost more.",
       "label": "Black Friday Deal",
       "added": "2026-11-27",
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/search?q=nespresso+vertuo+pop+coffee+tasting+set",
-      "price": 59,
-      "price_checked": "2026-11-29",
       "write_up": [
-        "Walmart has the Nespresso Vertuo Pop by De'Longhi marked as a Black Friday Deal at $59, against a listed former price of $119. It is sold and shipped by Walmart itself, comes with a 12-capsule welcome set, and is one of the deals NBC Select picked from Walmart's sale today.",
+        "It is sold and shipped by Walmart itself, comes with a 12-capsule welcome set, and is one of the deals NBC Select picked from Walmart's sale today.",
         "The Pop is the smallest machine in Nespresso's Vertuo line. You drop in a pod, press one button, and it reads the pod and brews the right size, from a single espresso up to a mug of coffee. That makes it a good gift for someone who wants a decent cup without learning to grind, dose and tamp, and its small footprint suits a dorm room, an office or a crowded counter.",
         "The catch is the pods. Vertuo machines only take Vertuo capsules, which cost more per cup than ground coffee and are not the same as the older, smaller Nespresso Original pods. It also has no milk frother, so lattes need a separate one. Work out what you will spend on capsules in a year before deciding that the machine is cheap.",
-        "Check the color before you check out. The $59 price is on the Liquorice Black machine, and Walmart shows other colors from $59 up to about $85. Confirm the seller is Walmart.com. If you would rather make real espresso with a steam wand, the De'Longhi Linea Classic at Target is on our site too, and the Ninja SLUSHi is the fun kitchen gift at Walmart."
+        "Check the color before you check out. Confirm the seller is Walmart.com. If you would rather make real espresso with a steam wand, the De'Longhi Linea Classic at Target is on our site too, and the Ninja SLUSHi is the fun kitchen gift at Walmart."
       ],
       "who_for": "Coffee drinkers who want a quick, tidy cup at the press of a button, and gift buyers on a budget.",
       "skip_if": "You drink several cups a day and mind the price of pods, or you want milk drinks from one machine.",
@@ -430,16 +418,14 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/tonies-Bluey-Toniebox-2-Starter-Set-Cloud-Pink-Age-Group-3/19599515416",
       "category": "toys",
-      "blurb": "A soft, screen-free speaker that plays stories and songs when a child sets a figure on top. Walmart has the Bluey starter set as a Rollback at $99.97, a third off. Extra figures are sold separately.",
+      "blurb": "A soft, screen-free speaker that plays stories and songs when a child sets a figure on top. Extra figures are sold separately.",
       "label": "Rollback",
       "added": "2026-11-27",
       "expires": "2026-11-29",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/search?q=toniebox+2+starter+set",
-      "price": 99.97,
-      "price_checked": "2026-11-29",
       "write_up": [
-        "Walmart has the tonies Bluey Toniebox 2 Starter Set as a Rollback at $99.97, down from a listed $149.99, sold and shipped by Walmart. NBC Select's Black Friday list today has the Toniebox 2 starter set at about a third off at Target and Amazon as well, and calls it the lowest price it has seen in more than six months.",
+        "NBC Select's Black Friday list today has the Toniebox 2 starter set at about a third off at Target and Amazon as well, and calls it the lowest price it has seen in more than six months.",
         "The Toniebox is an audio player made for small hands. A child puts a figure, called a Tonie, on top of the box and it starts playing that character's stories or songs. There is no screen, and the controls are simple enough for a preschooler to use alone. NBC Select notes that the Toniebox 2 adds a sleep timer and a sunrise alarm that parents set up, and that parents can check use in the Tonies app.",
         "It is a strong gift for ages three and up, especially for families trying to cut back on tablets at bedtime or in the car. It makes less sense for an older child who already picks their own music or audiobooks.",
         "Think about the running cost. The starter set comes with one Bluey figure, and every further story means buying another Tonie, so the box is only the start. Check which bundle you are buying, too. Walmart lists several Toniebox 2 sets, and the Frozen and Spidey bundles cost more than the Bluey, Ms. Rachel and Moana sets today. For an older child, the LEGO Classic brick box at Walmart and the Switch 2 bundle at Best Buy are also on our site."
@@ -458,14 +444,12 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/LEGO-Classic-Large-Creative-Brick-Box/40996357",
       "category": "toys",
-      "blurb": "The big yellow tub: 790 bricks in 33 colors with no instructions to follow, just building. Walmart sells it itself at $33.49, down from $59.99. It's the safe gift for a kid whose tastes you don't know.",
+      "blurb": "The big yellow tub: 790 bricks in 33 colors with no instructions to follow, just building. It's the safe gift for a kid whose tastes you don't know.",
       "label": "Gift idea",
       "added": "2026-11-27",
       "expires": "2026-11-29",
       "event": "holiday-gifts",
-      "source": "https://www.walmart.com/search?q=lego+black+friday+deal",
-      "price": 33.49,
-      "price_checked": "2026-11-29"
+      "source": "https://www.walmart.com/search?q=lego+black+friday+deal"
     },
     {
       "id": "owala-freesip-24oz-walmart",
@@ -473,14 +457,12 @@
       "retailer": "walmart",
       "url": "https://www.walmart.com/ip/Owala-FreeSip-24oz-Stainless-Steel-Out-of-the-Blue/19528351183",
       "category": "outdoors",
-      "blurb": "The bottle you can sip through a straw or tip back and gulp, and a long-time NBC Select favorite. Owala's own store on Walmart has the Out of the Blue color as a Black Friday Deal at $23.99. Prices differ by color.",
+      "blurb": "The bottle you can sip through a straw or tip back and gulp, and a long-time NBC Select favorite. Prices differ by color.",
       "label": "Stocking stuffer",
       "added": "2026-11-27",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.walmart.com/search?q=owala+freesip+24+oz+stainless+steel",
-      "price": 23.99,
-      "price_checked": "2026-11-28"
+      "source": "https://www.walmart.com/search?q=owala+freesip+24+oz+stainless+steel"
     },
     {
       "id": "lego-icons-bonsai-tree-10281",
@@ -496,10 +478,8 @@
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/LEGO-Icons-Bonsai-Tree-Building-Set-Features-Cherry-Blossom-Flowers-DIY-Plant-Model-Adults-Creative-Gift-Home-D-cor-Office-Art-Botanical-Collection-D/417378032",
-      "price": 39.98,
-      "price_checked": "2026-11-29",
       "write_up": [
-        "Walmart has the LEGO Bonsai Tree, set 10281, as a Black Friday Deal at $39.98, down from $49.99, sold and shipped by Walmart. TechRadar listed it in its Saturday roundup of deals still running, and Walmart's sale runs through Sunday, November 29.",
+        "TechRadar listed it in its Saturday roundup of deals still running, and Walmart's sale runs through Sunday, November 29.",
         "This is one of LEGO's sets for adults rather than children. You build a bonsai in a stand and a pot, and the set includes two kinds of foliage, green leaves and pink cherry blossoms, so you can change the look with the seasons. It makes a thoughtful gift for someone who likes puzzles, plants or desk decor, and it is a good first set for an adult who has not built LEGO since childhood.",
         "Before you check out, make sure the listing is the 878-piece Bonsai Tree sold and shipped by Walmart.com. Walmart's search also turns up third-party lighting kits and the smaller Mini Bonsai Trees set, which are different products. Walmart's return window is shown on the product page; keep the box sealed if you might return a gift.",
         "For a child, the LEGO Classic Large Creative Brick Box is the better pick and is also on sale at Walmart. For a younger listener, the Toniebox 2 Bluey starter set is another gift on our list."
@@ -526,10 +506,8 @@
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/DeLonghi-Pump-Espresso-Machine-Black-AE/20065823228",
-      "price": 79,
-      "price_checked": "2026-11-29",
       "write_up": [
-        "Walmart has the De'Longhi Stilosa in matte black as a Black Friday Deal at $79, sold and shipped by Walmart. Yahoo Shopping named it among the deals still worth buying on Saturday, and Walmart's sale runs through Sunday, November 29.",
+        "Yahoo Shopping named it among the deals still worth buying on Saturday, and Walmart's sale runs through Sunday, November 29.",
         "The Stilosa is De'Longhi's entry-level pump espresso machine. It uses ground coffee rather than pods, and has a 15-bar pump, a stainless steel boiler and a manual frother for steaming milk, so you can make lattes and cappuccinos as well as espresso. It is compact enough for a small kitchen.",
         "It is a hands-on machine. You grind or buy ground coffee, fill and tamp the basket, and steam the milk yourself, and it takes a few tries to pull a good shot. People who want a cup at the press of a button will be happier with a pod machine. Before you buy, check that the listing says Stilosa, matte black, sold and shipped by Walmart.com; Walmart's search also shows a different Stilosa listing at a higher price. Walmart's return window is on the product page.",
         "If you would rather not learn espresso, the Nespresso Vertuo Pop at Walmart is the one-button option. If you want a sturdier machine and will pay more, the De'Longhi Linea Classic at Target is on our site too."
@@ -569,10 +547,8 @@
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/Blackstone-Original-Outdoor-Griddle-28-inch-2-Burner-Flat-Top-Grill-with-Hard-Cover-Black/5460417912",
-      "price": 150,
-      "price_checked": "2026-11-29",
       "write_up": [
-        "Walmart has the 28-inch Blackstone Original griddle at $150 on Sunday, down from a listed $224, and it sits in Walmart's Black Friday Top 100. It is sold and shipped by Walmart. This is the two-burner propane model with Blackstone's Omnivore griddle top and a hard cover included.",
+        "It is sold and shipped by Walmart. This is the two-burner propane model with Blackstone's Omnivore griddle top and a hard cover included.",
         "A flat-top cooks differently from a grill with grates. The whole surface is hot steel, so it handles smash burgers, bacon, eggs, pancakes, fried rice and chopped vegetables that would fall through a grate. Two burners let you keep one side hot and one side gentle. The 28-inch size is the sensible middle of the range: big enough for a family breakfast, small enough for a patio. The hard cover matters more than it sounds, because a steel cooking surface left open to rain will rust.",
         "Before you buy, check that the listing says 28 inch, 2-burner and hard cover, as Walmart sells several Blackstone bundles that look alike. Plan for a propane tank, which is normally bought separately. It is a heavy box, so look at the delivery or pickup options for your address, and expect some assembly. A griddle top needs oiling after each cook to stay non-stick and rust-free. Walmart's page showed free 90-day returns when we looked.",
         "If you cook indoors more than out, the Crock-Pot 7-quart slow cooker is on our site through Sunday. For drinks outside, the Stanley Quencher tumbler is still listed too."
@@ -596,9 +572,7 @@
       "added": "2026-11-29",
       "expires": "2026-11-29",
       "event": "black-friday",
-      "source": "https://www.walmart.com/ip/Philips-Sonicare-ProtectiveClean-5100-Plaque-Control-Rechargeable-Electric-Toothbrush-with-Pressure-Sensor-Black-Hx6850-60/463388403",
-      "price": 49.96,
-      "price_checked": "2026-11-29"
+      "source": "https://www.walmart.com/ip/Philips-Sonicare-ProtectiveClean-5100-Plaque-Control-Rechargeable-Electric-Toothbrush-with-Pressure-Sensor-Black-Hx6850-60/463388403"
     },
     {
       "id": "meta-quest-3s-walmart",
@@ -614,10 +588,8 @@
       "expires": "2026-11-29",
       "event": "black-friday",
       "source": "https://www.walmart.com/ip/Meta-Quest-3S-128GB-VR-Headset-Level-Double-Storage-2X-Graphical-Processing-Power-Virtual-Reality-Without-Wires-Access-40-Games-3-Month-Trial-Meta-Ho/17134772732",
-      "price": 297,
-      "price_checked": "2026-11-29",
       "write_up": [
-        "Walmart has the Meta Quest 3S with 128GB of storage at $297 on Sunday, marked as a Black Friday Deal and listed in its Top 100 against an earlier price of $349.99. It is sold and shipped by Walmart. This bundle includes GOLF+ with the TPC Sawgrass course and 1,800 in-game credits, and the listing mentions a three-month trial of Meta Horizon+.",
+        "It is sold and shipped by Walmart. This bundle includes GOLF+ with the TPC Sawgrass course and 1,800 in-game credits, and the listing mentions a three-month trial of Meta Horizon+.",
         "The Quest 3S is the cheaper of Meta's two current headsets, and the appeal is that it needs nothing else. There is no console, no gaming PC and no cables: you put it on, draw a play area and start. It is a strong main present for a teenager or a family, and it is good for fitness games, mini golf, rhythm games and watching video on a huge virtual screen.",
         "Check a few things first. Confirm the listing says 3S and 128GB, as the 256GB version and the more expensive Quest 3 sit next to it. Games take up space, and 128GB fills faster than you would expect, though you can delete and re-download. The headset needs a Meta account and Wi-Fi to set up. Read Meta's age guidance before buying for a younger child. The Horizon+ trial is a subscription, so note when it would start charging. Walmart's page showed free holiday returns until January 31 when we looked.",
         "If VR is not the right fit, the Fujifilm Instax Mini SE is a much cheaper gift for a teenager on our site. For films and console games, the 65-inch TCL QM6K at Best Buy is the screen to look at."
@@ -965,10 +937,8 @@
       "expires": "2026-11-30",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/LEGO-Harry-Potter-Diagon-Alley-Wizarding-Shops-Building-Set-Adults-Collectible-Kit-Harry-Potter-Fans-12-Microfigures-Gift-Idea-Men-Women-Fans-76444/6778851791",
-      "price": 79.96,
-      "price_checked": "2026-11-30",
       "write_up": [
-        "Walmart has LEGO set 76444, Diagon Alley Wizarding Shops, at $79.96 on Cyber Monday, down from a listed $99.99 and sold and shipped by Walmart. The listing describes it as a 2,750-piece set for adults, with 12 microfigures. Walmart's Cyber Monday sale advertises toys at up to 30 percent off, and this is one of the bigger LEGO names in it.",
+        "The listing describes it as a 2,750-piece set for adults, with 12 microfigures.",
         "This is not the huge, very expensive Diagon Alley set that LEGO made years ago. It is a newer model in a smaller scale: a row of shop fronts from the films, built with tiny microfigures instead of full-size minifigures, so the whole street fits on a shelf. That makes it a good gift for an adult or older teen who loves the books and films and enjoys a long, calm build over the holidays.",
         "Check the set number, 76444, so you are not comparing it with a different Harry Potter set. It is meant for adults, and the small parts and long instructions make it a poor fit for young children; LEGO's own age rating is on the box. Make sure it is sold and shipped by Walmart rather than a marketplace seller, as resellers often list popular sets at higher prices. Look at the returns line on the page, and keep the box sealed if it might be returned.",
         "For a younger child, a simpler set is a better choice. If the person you are buying for would rather take pictures than build, the Fujifilm Instax Mini SE pack at Walmart is on our site, and the Marshall Emberton III speaker is a good grown-up gift at Best Buy."
@@ -1033,9 +1003,7 @@
       "added": "2026-11-30",
       "expires": "2026-12-01",
       "event": "cyber-monday",
-      "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
-      "price": 17.23,
-      "price_checked": "2026-11-30"
+      "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864"
     },
     {
       "id": "apple-watch-series-11-42mm-walmart",
@@ -1051,10 +1019,8 @@
       "expires": "2026-12-01",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Apple-Watch-Series-11-GPS-42mm-Space-Gray-Aluminum-Case-with-Black-Sport-Band-M-L/17814852199",
-      "price": 279.3,
-      "price_checked": "2026-12-01",
       "write_up": [
-        "Walmart has the Apple Watch Series 11 in the 42mm GPS size, Space Gray aluminium with a black Sport Band in M/L, at $279.30 the day after Cyber Monday, against a listed earlier price of $419. It is sold and shipped by Walmart. Apple has since released the Series 12, which is why the Series 11 is being cleared at this price; for most people the older model still does everything that matters.",
+        "It is sold and shipped by Walmart. Apple has since released the Series 12, which is why the Series 11 is being cleared at this price; for most people the older model still does everything that matters.",
         "Walmart's listing lists the main features: hypertension notifications, a sleep score, workout tracking with Workout Buddy when paired with a nearby iPhone that supports Apple Intelligence, and up to 24 hours of battery life. It suits an iPhone owner who wants their first Apple Watch, or someone replacing a model several years old. It does not work with Android phones, and if your current watch is a Series 10, the upgrade is small. If you want the newest model, look at the Series 12 instead and expect to pay more.",
         "Check the exact listing before you order. This price is on one combination: 42mm, GPS only, Space Gray, black band in M/L. The M/L band fits roughly medium to large wrists; other sizes, colours and the cellular models have their own listings and prices, some much higher. Make sure the seller line says Walmart.com rather than a marketplace seller, and look at the return window on the page, since Walmart's holiday return terms change through December.",
         "If you'd rather track sleep without a screen, the Oura Ring 5 is on sale at Best Buy and on our site. For a second Apple gift, AirPods Pro 3 are also marked down at Walmart."
@@ -1081,10 +1047,8 @@
       "expires": "2026-12-02",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Fujifilm-instax-Mini-SE-Instant-Camera-with-Bonus-10-pack-Mini-Film-Lavender/5176897198",
-      "price": 45,
-      "price_checked": "2026-12-02",
       "write_up": [
-        "Walmart has the Fujifilm Instax Mini SE value pack in lavender back down to $45 the day after Cyber Monday, against a listed earlier price of $78.44. That matches what it cost over Black Friday weekend and is less than the $59 it sold for on Cyber Monday itself. The pack includes the camera and a 10-pack of Instax Mini film, and it is sold and shipped by Walmart.",
+        "The pack includes the camera and a 10-pack of Instax Mini film, and it is sold and shipped by Walmart.",
         "It is about the easiest camera there is to give. You point, press, and a credit-card-sized print comes out and develops in your hand. That makes it a good present for teenagers, for parties and weddings, and for anyone who likes photos on a fridge or a pinboard rather than on a phone. Because film is in the box, the person who opens it can start shooting straight away.",
         "Check three things. First, the colour: Walmart sells this pack in lavender, light blue, gray and pink, and each has its own listing, so make sure the price on the one you pick matches. Second, the running cost. Ten shots go quickly, and every pack of film after that is a separate purchase, so think about adding a twin pack. Third, expectations: instant prints are small and soft, and are meant to be charming rather than sharp. Walmart's page showed free holiday returns until January 31 when we looked.",
         "For a gift that keeps hands busy instead, the LEGO Star Wars Millennium Falcon display model is in Walmart's sale too. For music on the move, the Marshall Emberton III speaker is at Best Buy."
@@ -1108,9 +1072,7 @@
       "added": "2026-11-29",
       "expires": "2026-12-02",
       "event": "black-friday",
-      "source": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021",
-      "price": 25,
-      "price_checked": "2026-12-02"
+      "source": "https://www.walmart.com/ip/Crocs-Adult-Classic-Cozzzy-Slippers-Pink-Milk-M11/20928665021"
     },
     {
       "id": "google-pixel-watch-5-41mm-bestbuy",
@@ -1141,10 +1103,8 @@
       "expires": "2026-12-03",
       "event": "cyber-monday",
       "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
-      "price": 108,
-      "price_checked": "2026-12-03",
       "write_up": [
-        "Walmart has the Shark Glossi in gold (model HT302GD) at $108 on Cyber Monday, against a listed earlier price of $179.99. It is sold and shipped by Walmart, and the page showed free 90-day returns when we looked. NBC Selected picked it as the best beauty deal in its Walmart Cyber Monday round-up this morning.",
+        "It is sold and shipped by Walmart, and the page showed free 90-day returns when we looked. NBC Selected picked it as the best beauty deal in its Walmart Cyber Monday round-up this morning.",
         "The Glossi is a hot-air brush: a round, bristled barrel that blows heated air, so you can dry and shape hair at the same time instead of juggling a dryer and a brush. Shark says it works on wet and dry hair, with separate controls for heat and airflow. It is for people who want a smoother, bouncier blowout at home without learning to use a full multi-styler.",
         "Check the colour and model number. The gold HT302GD is the one at this price; the pink version is listed separately and was higher when we checked. A brush like this is slower than a powerful dryer on very thick or very long hair, so expect to work in sections. It is a single tool, not a kit: if you want curling barrels and a diffuser, you need a full multi-styler instead.",
         "If you want something cheaper to give alongside it, La Roche-Posay's Lipikar AP+M body cream is on sale at Walmart too. For a home gift in the same sale, the Bissell PowerForce Helix vacuum is on our site."
@@ -1171,10 +1131,8 @@
       "expires": "2026-12-03",
       "event": "cyber-monday",
       "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
-      "price": 59.76,
-      "price_checked": "2026-12-03",
       "write_up": [
-        "Walmart has the Bissell PowerForce Helix (model 3313) at $59.76 on Cyber Monday, a Rollback from a listed $109.99, and it is sold and shipped by Walmart. NBC Selected included it in its Walmart Cyber Monday round-up this morning, and it is one of the most-reviewed vacuums on Walmart's site.",
+        "NBC Selected included it in its Walmart Cyber Monday round-up this morning, and it is one of the most-reviewed vacuums on Walmart's site.",
         "This is a plain, dependable upright. It plugs into the wall, so there is no battery to wear out, it empties into a clear bin rather than a bag, and it is light enough to carry upstairs. It comes with a crevice tool and a pet-hair tool. That makes it a sensible buy for a first apartment, a dorm-to-rental move, a second floor that needs its own vacuum, or a home with a shedding dog on carpet.",
         "Know what you are getting. It is corded and fairly loud, and it does not have the suction, filtration or attachments of a premium model. Check that the listing says 3313: Bissell sells several PowerForce and CleanView models with similar names at different prices. Look at the returns line on Walmart's page before you order, and keep the box until you have run it on your floors.",
         "If you would rather not push a vacuum at all, a robot vacuum costs more but runs itself. For stains on carpets and sofas, the Bissell Little Green Mini spot cleaner is on sale at Best Buy. For a gift in the same sale, the Shark Glossi is on our site."
@@ -1231,10 +1189,8 @@
       "expires": "2026-12-04",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "price": 199,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart has AirPods Pro 3 at $199 the day after Cyber Monday, down from a listed earlier price of $249, and they are sold and shipped by Walmart. That makes this one of the easier big-name gifts to buy this week without going through Amazon.",
+        "That makes this one of the easier big-name gifts to buy this week without going through Amazon.",
         "These are Apple's Pro earbuds. Walmart's listing says the noise cancellation removes up to twice as much unwanted noise as AirPods Pro 2, gives up to 8 hours of listening with noise cancellation on, and adds heart-rate sensing for workouts plus Live Translation through Apple Intelligence. Five sizes of ear tips come in the box. They suit an iPhone owner with older AirPods, a commuter, or someone who works in a noisy room. If you use Android, many of the best features don't work, and other brands make more sense.",
         "Check the seller and the condition. Walmart's search results for AirPods Pro 3 also show restored and open-box listings from marketplace sellers, some at a similar price; the deal here is the new pair sold by Walmart.com. Check the return window on the page before ordering, and keep the receipt for AppleCare if you plan to add it.",
         "If you'd rather have over-ear sound, Beats Solo 4 are marked down at Walmart too. For music out loud instead, the Marshall Emberton III and JBL Charge 6 speakers are in Best Buy's Cyber Week sale."
@@ -1262,10 +1218,8 @@
       "expires": "2026-12-04",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/LEGO-Star-Wars-New-Hope-Millennium-Falcon-25th-Anniversary-Buildable-Starship-Model-Collectible-Star-Wars-Home-D-cor-Building-Set-Adults-Gift-Idea-St/3474788564",
-      "price": 67.99,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart has LEGO set 75375, the Millennium Falcon from Star Wars: A New Hope, at $67.99, down from a listed earlier price of $84.99, and it is sold and shipped by Walmart. It replaces the Diagon Alley set we listed yesterday, which went back to full price overnight.",
+        "It replaces the Diagon Alley set we listed yesterday, which went back to full price overnight.",
         "This is the mid-scale Falcon from LEGO's Starship Collection, not the huge, very expensive collector's version. Walmart's listing describes it as a build-and-display model that sits on a stand tilted as if in flight, with a nameplate and a LEGO Star Wars 25th anniversary brick. It is a good gift for an adult or teenage Star Wars fan with a shelf to fill, and a good one-evening build. Walmart lists it as a set for adults, so it is a poor choice for young children who want something to fly around the room.",
         "Check the set number, 75375, and the seller. Walmart's search also shows other Falcon sets and marketplace sellers at different prices, so make sure the seller line says Walmart.com. Look at the return line on the page before you order, and keep the box sealed until the day it's given in case you need to send it back.",
         "For a gift that makes pictures instead, the Fujifilm Instax Mini SE value pack is back down at Walmart. For a fan who already has plenty of LEGO, AirPods Pro 3 are discounted at Walmart too."
@@ -1289,9 +1243,7 @@
       "added": "2026-12-01",
       "expires": "2026-12-04",
       "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/BEATS-SOLO-4-WIRELESS-SANDSTONE/20647960787",
-      "price": 129,
-      "price_checked": "2026-12-04"
+      "source": "https://www.walmart.com/ip/BEATS-SOLO-4-WIRELESS-SANDSTONE/20647960787"
     },
     {
       "id": "instant-pot-rio-6qt-walmart",
@@ -1303,9 +1255,7 @@
       "label": "Walmart only",
       "added": "2026-12-01",
       "expires": "2026-12-04",
-      "source": "https://www.walmart.com/ip/Instant-Pot-RIO-Chef-Series-6-Qt-Pressure-Cooker-and-Multi-Cooker/2211902662",
-      "price": 89,
-      "price_checked": "2026-12-04"
+      "source": "https://www.walmart.com/ip/Instant-Pot-RIO-Chef-Series-6-Qt-Pressure-Cooker-and-Multi-Cooker/2211902662"
     },
     {
       "id": "tcl-55-m8lf-bestbuy",
@@ -1649,10 +1599,8 @@
       "expires": "2026-12-06",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/AirPods-Max-2-Starlight/19864722288",
-      "price": 449,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart has the AirPods Max 2 in Starlight at $449 this morning, down from a listed $549, and the page says the pair is sold and shipped by Walmart.com. The Shortcut reported a lower Walmart price during Cyber Week; that offer has gone, and what is on the page now is the price we recorded. There is no announced end date, so treat it as a price that could move at any time.",
+        "There is no announced end date, so treat it as a price that could move at any time.",
         "These are Apple's over-ear headphones, and they make most sense for someone already deep in Apple's world: they switch between an iPhone, iPad and Mac without fuss, and the noise cancelling and transparency modes work the way AirPods owners expect. They are heavier than most over-ear pairs, so they suit long sessions at a desk or on a plane more than a jog.",
         "Before you buy, check that the listing says AirPods Max 2 and the colour you want; the original AirPods Max sits right beside it in Walmart's search results, and Walmart also lists restored units on the same page. Choose \"New\". Walmart's page shows free holiday returns until January 31, which makes this a safe early gift.",
         "If the giftee uses Android, or you want the strongest noise cancelling for less, the Sony WH-1000XM6 at Best Buy is the better pick. The Sonos Ace at Walmart is a cheaper premium over-ear pair, and the AirPods Pro 3 cover the same Apple features in earbuds."
@@ -1680,7 +1628,7 @@
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Sonos-Ace-Wireless-Noise-Canceling-Over-Ear-Headphones-with-Bluetooth-Black/5902797595",
       "write_up": [
-        "The black Sonos Ace is marked down on Walmart's site today, well below the price The Shortcut listed for it during Cyber Week. The listing is new, not open-box, and it is sold and shipped by World Wide Stereo, which Walmart labels as an authorized Sonos seller, rather than by Walmart itself. We have not recorded a price because of that, but the deal itself is live on the page.",
+        "The black Sonos Ace is marked down on Walmart's site today, well below the price The Shortcut listed for it during Cyber Week. The listing is new, not open-box, and it is sold and shipped by World Wide Stereo, which Walmart labels as an authorized Sonos seller, rather than by Walmart itself.",
         "The Ace is Sonos's first pair of headphones: an over-ear design with noise cancelling, a transparency mode and a carrying case. Its party trick is for Sonos homes: with a compatible Sonos soundbar you can swap the TV's sound to the headphones and watch late at night without waking anyone. If there is a Sonos Arc, Beam or Ray in the house, that alone makes it a smart gift.",
         "Check two things before you buy. First, this is the original Ace; Sonos now also sells a newer Ace Ultra, which shows up in the same search, so make sure the name matches what you want. Second, because a marketplace seller ships it, read the seller's return terms on the page; Walmart's page currently shows free holiday returns until January 31, but confirm it applies at checkout.",
         "For the strongest noise cancelling, the Sony WH-1000XM6 at Best Buy is the benchmark. iPhone households should compare the AirPods Max 2 at Walmart, and for a lower budget the Beats Solo 4 is still on sale."
@@ -1737,10 +1685,8 @@
       "expires": "2026-12-06",
       "event": "holiday-gifts",
       "source": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
-      "price": 54,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart has the official PlayStation 5 DualSense controller in Midnight Black at $54 this morning, down from a listed $74.99, and the page says it is sold and shipped by Walmart.com. NBC Select listed the same price in its Walmart round-up on December 1, and it has held since. There is no announced end date.",
+        "NBC Select listed the same price in its Walmart round-up on December 1, and it has held since. There is no announced end date.",
         "A second controller is one of the most useful gifts for a PS5 household. Most consoles ship with a single pad, so a second one means two people can play together, or one can charge while the other is in use. The DualSense also works with PCs and Macs, and with phones for cloud and remote play.",
         "Before you buy, check that the listing is the official Sony DualSense and not the more expensive DualSense Edge or a third-party pad. Midnight Black is one of several colours, and they are often priced differently, so look at the final price after picking a colour. Walmart is the seller, so its standard returns apply; electronics windows can be shorter than Walmart's usual policy, so read the page.",
         "If the gamer already has two controllers, a good headset makes a better gift; the Sony WH-1000XM6 at Best Buy and the AirPods Max 2 at Walmart are on our site for music and travel rather than gaming. For a family gift that isn't a screen, the LEGO Millennium Falcon set at Walmart is still on sale."
@@ -1767,10 +1713,8 @@
       "expires": "2026-12-07",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/shop/deals",
-      "price": 56,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart has LEGO's Pokémon SMART Play Training House with Pikachu, set 72164, at $56 this morning, down from a listed $69.96. It appears on Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com. There is no announced end date, so treat it as a short price drop.",
+        "It appears on Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com. There is no announced end date, so treat it as a short price drop.",
         "This is the set to start with. LEGO's SMART Play sets use a powered SMART Brick that reacts to tags and figures with sounds and lights, and the brick and its charger only come in the all-in-one sets. Walmart also lists the Mewtwo's Lab Break set, but that one is a compatible add-on with a SMART Tag and no brick, so on its own a child can't use the interactive part.",
         "It's aimed at ages 6 and up and suits a Pokémon fan who likes to build and then play, rather than display. Adult collectors who want a shelf model are better served by a bigger display set; the LEGO Millennium Falcon at Walmart is on our site if a Star Wars fan is on your list too.",
         "Before you buy, confirm the set number reads 72164 and that the title says all-in-one or includes the SMART Brick. Check that the seller is still Walmart.com rather than a marketplace seller, since resellers often list popular sets for more. Walmart's standard return window applies to toys bought from Walmart directly; holiday purchases usually get extended returns, but read the page."
@@ -1797,10 +1741,8 @@
       "expires": "2026-12-07",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/shop/deals",
-      "price": 109,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart has the Ninja DZ100, the 8-quart DualZone air fryer with two separate baskets, at $109 this morning, down from a listed $149. It is on Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com, with thousands of shopper reviews behind it.",
+        "It is on Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com, with thousands of shopper reviews behind it.",
         "The point of this model is the two drawers. Each has its own heating zone, so you can air-fry chicken in one and roast vegetables in the other at different temperatures, and the Smart Finish setting staggers the start so both are ready at the same moment. That makes it a real weeknight dinner tool, not just a gadget for reheating fries.",
         "It suits families of three or four, and anyone who cooks a main and a side most nights. A single person or a couple in a small kitchen may find it bulky; it takes up more counter space than a one-basket model. If the person you're buying for wants coffee rather than dinner help, Ninja's Luxe Café Premier at Best Buy and the Instant Pot RIO at Walmart are both on our site.",
         "Before you buy, check the model number reads DZ100. Walmart's listing title has changed over time and Ninja sells several two-basket models, including the FlexBasket line with one large removable divider, which works differently. Check the seller is Walmart.com, and keep the box: Walmart's returns on small kitchen appliances usually need the item and its parts."
@@ -1825,10 +1767,8 @@
       "added": "2026-12-04",
       "expires": "2026-12-07",
       "source": "https://www.walmart.com/shop/deals",
-      "price": 124.99,
-      "price_checked": "2026-12-04",
       "write_up": [
-        "Walmart's site has the Shark Navigator Lift-Away Deluxe, model NV360, at $124.99 this morning, down from a listed $219.99. The seller is the Shark Ninja Store, Shark's own storefront on Walmart's marketplace, rather than Walmart itself. It's on Walmart's main deals page with no announced end date.",
+        "The seller is the Shark Ninja Store, Shark's own storefront on Walmart's marketplace, rather than Walmart itself. It's on Walmart's main deals page with no announced end date.",
         "The NV360 has been on sale for years, and that's the reason to look at it. It's a corded upright with strong, steady suction on carpets and bare floors, a large dust cup and a HEPA filter, and the canister lifts off the base so you can carry it up stairs or under furniture. Corded means no battery to wear out and no run-time limit, which cordless stick vacuums at this price can't match.",
         "It suits homes with carpet, pets or stairs where one machine has to do everything. Skip it if you want something light to grab for quick crumbs: it is heavier than a stick vacuum and the cord limits how far you roam. For spot cleaning, the Bissell Little Green Mini at Best Buy, on our site until tomorrow, tackles stains on carpets and upholstery, which no dry vacuum can.",
         "Before you buy, check the model reads NV360; Shark sells several Navigator versions, such as the NV352, with small differences in tools and filters. Because the seller is Shark's own store, returns are handled under the seller's terms shown on Walmart's page rather than Walmart's own policy, so read them before you order."
@@ -1852,9 +1792,7 @@
       "added": "2026-12-04",
       "expires": "2026-12-07",
       "event": "holiday-gifts",
-      "source": "https://www.walmart.com/shop/deals",
-      "price": 49.97,
-      "price_checked": "2026-12-04"
+      "source": "https://www.walmart.com/shop/deals"
     },
     {
       "id": "beats-studio-pro-bestbuy",
@@ -1993,10 +1931,8 @@
       "expires": "2026-12-12",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "price": 149,
-      "price_checked": "2026-12-12",
       "write_up": [
-        "Walmart has AirPods Pro 3 at $149 this morning, against a listed was-price of $249. It sits near the top of Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com. When we last listed these earbuds at Walmart, on December 1, they were $199, so today's price is $50 below what we saw a week ago.",
+        "It sits near the top of Walmart's main deals page, and the product page says it is sold and shipped by Walmart.com.",
         "These are Apple's current in-ear noise-cancelling earbuds. They pair instantly with an iPhone, switch between Apple devices on the same account, and support Transparency mode for hearing traffic or announcements without taking them out. For anyone already in Apple's world, they are the easiest earbuds to live with.",
         "They suit iPhone owners who want strong noise cancelling in a pocketable case. Android users should skip them: many of the best features depend on an Apple device, and Android-first earbuds will do more for them. If you only want simple Apple earbuds without the in-ear seal, AirPods 4 are a cheaper route, and if you'd rather have over-ear headphones, Best Buy's deal of the day on Beats Studio Pro is on our site today.",
         "Before you buy, check the listing says AirPods Pro 3, not AirPods Pro 2, which Walmart still sells in places. Make sure you are buying the Walmart.com offer and not one of the resold offers further down the page, which can be cheaper but are not new from Walmart. The page shows free holiday returns until January 31, which makes these a low-risk early gift."
@@ -2022,10 +1958,8 @@
       "added": "2026-12-09",
       "expires": "2026-12-12",
       "source": "https://www.walmart.com/ip/Samsung-85-Class-M70HB-Series-Mini-LED-4K-UHD-Samsung-Vision-AI-Companion-Smart-Tizen-TV-2026-UN85M70HBFXZA/18182363041",
-      "price": 798,
-      "price_checked": "2026-12-12",
       "write_up": [
-        "Walmart has Samsung's 85-inch M70HB, a 2026 model, on Rollback at $798 this morning, down from a listed $998. The product page says it is sold and shipped by Walmart.com, with free shipping and free holiday returns until January 31.",
+        "The product page says it is sold and shipped by Walmart.com, with free shipping and free holiday returns until January 31.",
         "The draw is size from a brand you know. Mini LED backlighting uses many small lights behind the panel, which usually gives better brightness and contrast control than an ordinary LED TV at this size. It runs Samsung's Tizen smart TV system, so the usual streaming apps are built in and you won't need a separate streaming stick.",
         "It suits a large living room, a basement den or anyone who sits far from the screen and wants it to fill the wall. Skip it if your room is small; at normal couch distances in a small room, a 65-inch set is easier on the eyes and on the wallet. It is also not an OLED: if you watch mostly in a dark room and care most about deep blacks, an OLED is the better (and much pricier) choice.",
         "Before you buy, measure the wall or stand: an 85-inch TV is close to 75 inches wide, and you'll want a stand rated for its weight or a proper wall mount. Check the model number ends in M70HBFXZA and that the size selector reads 85 inches, since the same listing covers smaller sizes at different prices. Plan for delivery, too: a box this big is hard to fit in most cars."
@@ -2053,10 +1987,8 @@
       "expires": "2026-12-12",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
-      "price": 199,
-      "price_checked": "2026-12-12",
       "write_up": [
-        "Walmart has the gray Ninja SLUSHi (model FS300) on Rollback at $199 today, against a listed $249. It is sold and shipped by Walmart.com, and the page shows free 90-day returns. That matches the price we recorded at Walmart on November 25, so this is the same deal that ran over Black Friday week, back again.",
+        "It is sold and shipped by Walmart.com, and the page shows free 90-day returns.",
         "The SLUSHi is a countertop machine that chills drinks inside its own vessel rather than crushing ice. You pour in juice, soda, coffee or a cocktail mix, pick a preset, and it churns the liquid until it turns to slush. Ninja says it can keep drinks frozen for up to 12 hours, which makes it a party machine as much as a kitchen one.",
         "It suits families with kids who love slushies, and hosts who make frozen drinks for a crowd. Skip it if counter space is tight or you'd use it twice a year: it is a big, single-purpose appliance, and a good blender makes smoothies and frozen drinks too. If the person you're buying for wants a more everyday kitchen helper, the Bissell Little Green cleaner and Shark Navigator vacuum on our site today are more practical gifts.",
         "Before you buy, check the model reads FS300 and the color is the one you want; Walmart lists other SLUSHi colors on separate pages, some sold by marketplace sellers. Keep the box and accessories until after the holidays in case it goes back."
@@ -2079,9 +2011,7 @@
       "label": "Rollback",
       "added": "2026-12-09",
       "expires": "2026-12-12",
-      "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
-      "price": 118,
-      "price_checked": "2026-12-12"
+      "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055"
     },
     {
       "id": "bissell-little-green-3369-walmart",
@@ -2093,9 +2023,7 @@
       "label": "Rollback",
       "added": "2026-12-09",
       "expires": "2026-12-12",
-      "source": "https://www.walmart.com/shop/deals",
-      "price": 74.62,
-      "price_checked": "2026-12-12"
+      "source": "https://www.walmart.com/shop/deals"
     },
     {
       "id": "toniebox-2-bluey-walmart-dec",
@@ -2112,10 +2040,8 @@
       "expires": "2026-12-12",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
-      "price": 109,
-      "price_checked": "2026-12-12",
       "write_up": [
-        "Walmart has the Toniebox 2 starter set with a Bluey Tonie, in Sky Blue, on Rollback at $109 today, down from a listed $149.99. It is sold and shipped by Walmart.com, with free 90-day returns. To be straight about it: our own record shows this set at $99.97 at Walmart on November 27, so it was a little cheaper over Black Friday. If you missed that, this is still well under the list price with two weeks to go before Christmas.",
+        "It is sold and shipped by Walmart.com, with free 90-day returns. If you missed that, this is still well under the list price with two weeks to go before Christmas.",
         "The Toniebox is a soft, padded speaker cube for young children. They put a character figure, called a Tonie, on top and it plays that character's stories or songs; they squeeze the ears for volume and tip the box to skip. Version 2 adds Tonieplay interactive games and bedtime features that parents can set from the app.",
         "It suits kids from about three upward and parents who want listening time without a tablet. Skip it if the child already has a first-generation Toniebox: the figures they own still matter more than the box, and extra Tonies may be the better gift. Families who'd rather build something together can look at the LEGO Pokémon Mewtwo set on our site today.",
         "Before you buy, check the listing says Toniebox 2 and includes the Bluey Tonie; Walmart has several Toniebox 2 bundles in different colors and age groups. Setup needs Wi-Fi and the tonies app once, so if it's a gift, it is worth unboxing and connecting it before the big morning."
@@ -2139,9 +2065,7 @@
       "added": "2026-12-09",
       "expires": "2026-12-12",
       "event": "holiday-gifts",
-      "source": "https://www.walmart.com/shop/deals",
-      "price": 56,
-      "price_checked": "2026-12-12"
+      "source": "https://www.walmart.com/shop/deals"
     },
     {
       "id": "crocs-baya-clogs-walmart",
@@ -2166,9 +2090,7 @@
       "label": "Rollback",
       "added": "2026-12-09",
       "expires": "2026-12-12",
-      "source": "https://www.walmart.com/shop/savings/electronics",
-      "price": 49.98,
-      "price_checked": "2026-12-12"
+      "source": "https://www.walmart.com/shop/savings/electronics"
     },
     {
       "id": "oral-b-io-series-6-walmart",
@@ -2184,10 +2106,8 @@
       "expires": "2026-12-13",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Oral-B-iO-Series-6-Electric-Toothbrush-with-1-Brush-Head-Black-Lava-for-Adults-Children-3/663760398",
-      "price": 119.97,
-      "price_checked": "2026-12-13",
       "write_up": [
-        "Walmart has the Oral-B iO Series 6 in Black Lava on Rollback at $119.97 today, against a listed $147.99. It is sold and shipped by Walmart.com and comes with one brush head. This is the first time we've tracked this model, so we can't tell you how it compares with earlier prices; what we can say is that it sits in the middle of the iO range, below the Series 9 and 10 that carry most of the marketing.",
+        "It is sold and shipped by Walmart.com and comes with one brush head.",
         "Every iO brush uses Oral-B's magnetic drive, which is noticeably quieter and smoother than older Oral-B models, and a light that warns you when you press too hard. The Series 6 adds several cleaning modes and a small display. Those are the features most people use every day; the extras on the top models, such as more modes and a fancier charging case, matter less.",
         "It suits someone still using a manual toothbrush or an older electric one, and it's a practical gift that gets used twice a day. Skip it if the person is happy with a basic brush, or if replacement heads are a sticking point: iO heads cost more than standard Oral-B heads and don't fit older Oral-B handles.",
         "Before you buy, check the listing says iO Series 6 and the color you want, and that Walmart.com is the seller rather than a marketplace store. Toothbrushes often have stricter return rules once opened, so read the return terms on the page. For a smaller grooming gift, the Philips OneBlade 360 Face on our site today is a stocking-stuffer option."
@@ -2214,10 +2134,8 @@
       "expires": "2026-12-13",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Philips-Norelco-Oneblade-360-Face-Hybrid-Electric-Trimmer-and-Shaver-QP2724-70/1218599001",
-      "price": 29.96,
-      "price_checked": "2026-12-13",
       "write_up": [
-        "Walmart has the Philips OneBlade 360 Face (model QP2724/70) on Rollback at $29.96 today, against a listed $39.96. It is sold and shipped by Walmart.com. It's a small price for a tool that does three jobs, which is why it works as a stocking stuffer rather than a main present.",
+        "It is sold and shipped by Walmart.com. It's a small price for a tool that does three jobs, which is why it works as a stocking stuffer rather than a main present.",
         "The OneBlade isn't a traditional foil shaver or a clipper. It has a single small blade that moves quickly behind a guard, so it can trim stubble to an even length, line up the edges of a beard and take hair down close to the skin, without the nicks of a razor. The 360 blade flexes to follow the jaw, and this kit includes a 5-in-1 adjustable comb. It works wet or dry, so it can be used in the shower.",
         "It suits anyone who keeps stubble or a short beard, and people with sensitive skin who find razors irritating. Skip it if the person wants a baby-smooth shave every morning; a foil or rotary shaver gets closer. It's also not built for long beards or head hair.",
         "Before you buy, check the model number. Walmart lists several OneBlade versions, including Face + Body kits with extra combs and a body guard, which cost a little more and suit someone who grooms more than their face. Replacement blades are sold separately and need changing every few months. For a bigger grooming gift, compare the Oral-B iO Series 6 on our site today."
@@ -2244,10 +2162,8 @@
       "expires": "2026-12-13",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Solo-Stove-Mesa-XL-Outdoor-Patio-Tabletop-Fire-Pit-with-Stand-Wood-or-Pellet-Bonfire-Ash/3911690869",
-      "price": 69.97,
-      "price_checked": "2026-12-13",
       "write_up": [
-        "Walmart has the Solo Stove Mesa XL in the Ash color on Rollback at $69.97 today, against a listed $99.97. It is sold and shipped by Walmart.com and comes with a stand. Other colors appear on the same page at slightly higher prices, so the Ash finish is the one to pick if price is the point.",
+        "It is sold and shipped by Walmart.com and comes with a stand. Other colors appear on the same page at slightly higher prices, so the Ash finish is the one to pick if price is the point.",
         "The Mesa line is Solo Stove's tabletop fire pit: a small stainless steel burner that sits on a patio table and burns wood or pellets. It uses the same double-wall design as the company's larger Bonfire and Ranger pits, which pulls air in to burn the smoke off, so it puts out much less smoke than an open bowl. The XL is the biggest Mesa, and the stand lifts it off the table so the surface underneath stays cooler.",
         "It suits people with a balcony, small patio or deck who want a fire to sit around but have no room for a full fire pit. It's also an easy gift for someone who already owns a bigger Solo Stove. Skip it if you're expecting real warmth for a group on a cold night: a tabletop fire is mainly for atmosphere, and a full-size pit throws far more heat.",
         "Before you buy, check your building or HOA rules on open flames, especially on apartment balconies. Confirm the listing says Mesa XL, not the smaller Mesa, and that Walmart.com is the seller. You'll need pellets or small pieces of wood, which are sold separately."
@@ -2270,9 +2186,7 @@
       "label": "Rollback",
       "added": "2026-12-13",
       "expires": "2026-12-13",
-      "source": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-Gaming-Laptop-16-WUXGA-165Hz-AMD-Ryzen-9-9955HX-NVIDIA-GeForce-RTX-5060-16GB-1TB-SSD-Windows-11-Eclipse-Gray/13567365941",
-      "price": 1399,
-      "price_checked": "2026-12-13"
+      "source": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-Gaming-Laptop-16-WUXGA-165Hz-AMD-Ryzen-9-9955HX-NVIDIA-GeForce-RTX-5060-16GB-1TB-SSD-Windows-11-Eclipse-Gray/13567365941"
     },
     {
       "id": "apple-watch-se-3-40mm-walmart",
@@ -2288,10 +2202,8 @@
       "expires": "2026-12-15",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
-      "price": 179,
-      "price_checked": "2026-12-15",
       "write_up": [
-        "Walmart has the Apple Watch SE 3 in the 40mm GPS size at $179 this morning, against a listed regular price of $249, and it is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date for the cut, so treat it as a price that could move any day.",
+        "Walmart gives no end date for the cut, so treat it as a price that could move any day.",
         "The SE is Apple's entry watch. It does the everyday things most people buy an Apple Watch for: notifications on the wrist, Apple Pay, workout and step tracking, sleep tracking and fall detection, all paired to an iPhone. What it gives up against the Series 12 are some of the premium extras, and that is why the gap in price is so large.",
         "Buy it for a teenager, a parent or anyone getting a first smartwatch who uses an iPhone. Skip it if the person uses an Android phone, because an Apple Watch only pairs with an iPhone. If they want the larger screen and the fuller feature set, the Apple Watch Series 12 at Best Buy on our site is the step up, and its Gift-Ready price runs through December 17.",
         "Before you buy, check three things on the page: GPS rather than GPS + Cellular, 40mm rather than 44mm, and the band size. This listing is the small/medium band; Walmart sells medium/large and the 44mm case as separate options at different prices. Keep the box sealed until it is opened on the day, and read Walmart's holiday return window on the page."
@@ -2318,10 +2230,8 @@
       "expires": "2026-12-15",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
-      "price": 398,
-      "price_checked": "2026-12-15",
       "write_up": [
-        "Walmart has the Razor Dirt Rocket MX650 on Rollback at $398 this morning, down from a listed $749, sold and shipped by Walmart.com. That is close to half off one of the bigger ride-on gifts you can still order before Christmas. Walmart doesn't list an end date.",
+        "That is close to half off one of the bigger ride-on gifts you can still order before Christmas. Walmart doesn't list an end date.",
         "The MX650 is the top model in Razor's Dirt Rocket line. Walmart's page lists a top speed of up to 17 mph and about 40 minutes of continuous riding from a 36V sealed lead-acid battery, with the charger included and an electrical system certified to the UL 2272 safety standard. It looks and rides like a small motocross bike, with no gas and no engine noise.",
         "It suits an older kid or teen with a yard, a driveway or a private trail to ride on. Skip it if there is nowhere legal and safe to ride, or if the rider is young or small: check Razor's age and weight limits on the page against the rider before you order. Budget for a helmet and pads too. For a younger child, a smaller ride-on or a building set is a far easier gift, and for a teen who would rather have tech, the Apple Watch SE 3 at Walmart on our site costs less than half as much.",
         "Before you buy, know that lead-acid batteries charge slowly, so plan a full charge before the first ride, and the bike comes in a large, heavy box that needs some assembly. Confirm the model reads MX650 rather than the smaller MX350 or MX400, and read the return window, since bulky items can be harder to send back."
@@ -2344,9 +2254,7 @@
       "label": "Rollback",
       "added": "2026-12-12",
       "expires": "2026-12-15",
-      "source": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-      "price": 109,
-      "price_checked": "2026-12-15"
+      "source": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167"
     },
     {
       "id": "vizio-50-quantum-qled-walmart",
@@ -2358,9 +2266,7 @@
       "label": "Rollback",
       "added": "2026-12-12",
       "expires": "2026-12-15",
-      "source": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878",
-      "price": 187,
-      "price_checked": "2026-12-15"
+      "source": "https://www.walmart.com/ip/VIZIO-50-Class-Quantum-4K-QLED-HDR-Smart-TV-NEW-VQD50M-0809/7766121878"
     },
     {
       "id": "pioneer-woman-40pc-cookware-walmart",
@@ -2372,9 +2278,7 @@
       "label": "Rollback",
       "added": "2026-12-12",
       "expires": "2026-12-15",
-      "source": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692",
-      "price": 97,
-      "price_checked": "2026-12-15"
+      "source": "https://www.walmart.com/ip/The-Pioneer-Woman-Vintage-Speckle-Cream-40-Piece-Nonstick-Cookware-Bakeware-Set/20142303692"
     },
     {
       "id": "dyson-v9-motorbar-bestbuy-dec",
@@ -2393,7 +2297,7 @@
       "price": 269.99,
       "price_checked": "2026-12-15",
       "write_up": [
-        "Best Buy has the Dyson V9 Motorbar, model 626426-01, at $269.99 this morning against a comparable value of $599.99, sold by Best Buy. Our own price record shows Walmart selling the same vacuum for $269.95 on each of our checks from November 26 to 29, over Black Friday week, so this is that Black Friday level back again at a different store. Best Buy gives no end date.",
+        "Best Buy has the Dyson V9 Motorbar, model 626426-01, at $269.99 this morning against a comparable value of $599.99, sold by Best Buy. Best Buy gives no end date.",
         "The V9 is a cordless stick vacuum that converts into a handheld with one click, so the same machine does floors, stairs, the car and the tops of shelves. The Motorbar head is built to keep long hair from wrapping around the brush bar, which is the main chore with most stick vacuums in homes with pets or long-haired people. Best Buy's page lists a two-year limited warranty.",
         "Buy it for an apartment, a small house, or as a second vacuum for quick upstairs cleanups. Skip it if it has to clean a large carpeted house in one go: battery runtime on a stick vacuum is limited, especially on the strongest setting, and a corded upright such as the Shark Navigator at Walmart on our site has no time limit at all. If you'd rather not push a vacuum at all, the self-emptying Shark Matrix robot at Best Buy on our site runs on a schedule.",
         "Before you buy, check the name says V9 Motorbar and the model number matches, since Dyson sells several V-series models with similar names at very different prices. Pick the new unit sold by Best Buy, not open-box, and read the return window on the page."
@@ -2451,10 +2355,8 @@
       "expires": "2026-12-16",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-      "price": 149,
-      "price_checked": "2026-12-16",
       "write_up": [
-        "Walmart lists the AirPods Pro 3 at $149 this morning, against a regular price of $249 shown on the same page, and the listing is sold and shipped by Walmart.com rather than a marketplace seller. Walmart gives no end date, so treat it as a price that could change before Christmas.",
+        "Walmart gives no end date, so treat it as a price that could change before Christmas.",
         "These are Apple's top in-ear model: active noise cancellation, a transparency mode for hearing the room, and quick pairing with an iPhone, iPad or Mac signed into the same Apple account. Walmart's listing quotes up to 10 hours of listening per charge. For someone moving up from AirPods 2 or a cheap pair of buds, the jump in quiet on a plane or a train is the main reason to buy.",
         "They suit iPhone owners best. Skip them if the person uses an Android phone, because many of the Apple-only conveniences go away, or if they prefer over-ear headphones for long sessions. For that, the Sony WH-1000XM6 on our site at Best Buy is the over-ear pick, and its Gift-Ready price runs through December 17.",
         "Before you buy, check that the page says AirPods Pro 3 and not an earlier generation, and that the seller line still reads Walmart.com. Earbuds are personal items, so read Walmart's return rules for opened headphones on the page and keep the box sealed until the day it is given."
@@ -2479,12 +2381,10 @@
       "expires": "2026-12-16",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Umbreon-vs-Garchomp-Championship-Battle-Compatible-Set-2-SMART-Tags-2-Pok-mon-Figures-Interactive-Building-Toy-Gift-Boys-Girl/18682100271",
-      "price": 64,
-      "price_checked": "2026-12-16",
       "short_name": "LEGO Pokémon Battle Set",
       "hook": "Build for Fans 10+",
       "write_up": [
-        "Walmart has LEGO set 72165, Pokémon SMART Play: Umbreon vs Garchomp Championship Battle, on Rollback at $64 against a listed $79.96, sold and shipped by Walmart.com. It is one of the newer LEGO Pokémon sets, and it is a building gift that lands well under the price of most video games.",
+        "It is one of the newer LEGO Pokémon sets, and it is a building gift that lands well under the price of most video games.",
         "The box holds 831 pieces that build two posable figures, Umbreon and Garchomp, plus a large Poké Ball and a trophy for whoever wins the staged battle. LEGO rates it for ages 10 and up, so it suits an older kid who already likes Pokémon and enjoys a longer build, or a teen or adult collector who wants the two figures on a shelf.",
         "Check one thing before you buy. The set is labelled SMART Play Compatible: each figure carries a SMART Tag, but the SMART Brick that reads the tags and adds lights and sounds is not included and, per Walmart's listing, is only sold inside LEGO's All-In-One SMART Play sets. Without a brick it is still a complete, normal LEGO build; with one, it reacts as kids play. Make sure the person you are buying for won't expect the lights and sounds on Christmas morning.",
         "For a younger child, the Barbie DreamHouse on Rollback at Walmart is the bigger play-set gift. For an older kid who wants something to ride rather than build, look at the Huffy 16-inch Spider-Man bike or, for a teen, the Razor MX650 Dirt Rocket, both on our site today."
@@ -2755,7 +2655,7 @@
       "price": 429,
       "price_checked": "2026-12-17",
       "write_up": [
-        "Best Buy has AirPods Max 2 in Midnight at $429 this morning against a listed comparable value of $549, sold by Best Buy as part of its Gift-Ready Deals sale, which the page says ends December 17. Our own price record had this model at $449 at Walmart on December 3, so this is $20 under the last price we logged.",
+        "Best Buy has AirPods Max 2 in Midnight at $429 this morning against a listed comparable value of $549, sold by Best Buy as part of its Gift-Ready Deals sale, which the page says ends December 17.",
         "The second-generation Max runs on Apple's H2 chip. Best Buy's listing quotes up to 1.5 times the noise cancelling of the first model, Adaptive Audio and Conversation Awareness, personalised Spatial Audio, Live Translation through Apple Intelligence, lossless audio over a USB-C cable, and up to 20 hours of listening on a charge with noise cancelling on.",
         "These suit someone with an iPhone, iPad or Mac who wants a full-size headphone for flights, the office or long listening sessions. Skip them for an Android user, since many of the features depend on Apple devices, and skip them for the gym or a run: they are heavy over-ears and the listing says they are not water resistant.",
         "Before you order, confirm the listing reads AirPods Max 2 with USB-C, check the colour, and make sure it says sold by Best Buy rather than an open-box or marketplace offer, which appear lower on the same page. If the person mostly wants noise cancelling and uses Android too, Sony's WH-1000XM6 at Best Buy costs less and works equally well with both. For earbuds, AirPods Pro 3 at Walmart are a far smaller spend."
@@ -2828,10 +2728,8 @@
       "expires": "2026-12-17",
       "event": "holiday-gifts",
       "source": "https://www.walmart.com/ip/Barbie-DreamHouse-Dollhouse-2-Pools-2-Slides-2-Houses-Elevator-with-3-Levels-65-Pieces-Including-Furniture-Accessories/19000810825",
-      "price": 134,
-      "price_checked": "2026-12-17",
       "write_up": [
-        "Walmart has the Barbie DreamHouse, Mattel model JKG84, on Rollback at $134 this morning against a listed $215.99, sold and shipped by Walmart.com. That puts the headline Barbie gift of the year well under its usual price with ten days left before Christmas. Walmart doesn't show an end date.",
+        "That puts the headline Barbie gift of the year well under its usual price with ten days left before Christmas. Walmart doesn't show an end date.",
         "This version is built around two houses: a three-storey main house and a smaller second structure that moves around and links to it with a bridge. Walmart's listing counts two pools, two slides and an elevator, with more than 65 furniture and accessory pieces, swings and window frames that swap between day and night scenes. Mattel rates it for ages 3 and up.",
         "It suits a child who already loves Barbie and has space for a large toy; this is a big set that gets played with from every side. Skip it for a small bedroom or a child who prefers building, where a LEGO set is the better fit. Dolls are generally sold separately, so check the box contents and plan to add one or two if the child doesn't have any.",
         "Before you buy, note that the listing says it needs assembly and three AAA batteries, so set aside time on Christmas Eve and have batteries ready. Confirm the model reads JKG84 and that the seller is Walmart.com. If the budget is tighter, Walmart also has the smaller Barbie Malibu House on Rollback, and for an older child the LEGO Pokémon battle set on our site is a building alternative."
@@ -2855,9 +2753,7 @@
       "added": "2026-12-14",
       "expires": "2026-12-17",
       "event": "holiday-gifts",
-      "source": "https://www.walmart.com/ip/16-Marvel-Spider-Man-Bike-for-Boys-by-Huffy/855073177",
-      "price": 95.99,
-      "price_checked": "2026-12-16"
+      "source": "https://www.walmart.com/ip/16-Marvel-Spider-Man-Bike-for-Boys-by-Huffy/855073177"
     },
     {
       "id": "shark-navigator-nv380-walmart-dec14",
@@ -2870,9 +2766,7 @@
       "label": "Rollback",
       "added": "2026-12-14",
       "expires": "2026-12-17",
-      "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055",
-      "price": 118,
-      "price_checked": "2026-12-16"
+      "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055"
     },
     {
       "id": "ninja-hyperheat-pc200-walmart",
@@ -2884,9 +2778,7 @@
       "label": "Rollback",
       "added": "2026-12-14",
       "expires": "2026-12-17",
-      "source": "https://www.walmart.com/ip/Ninja-HyperHeat-8-in-1-Electric-Pressure-Cooker-with-SimpliServe-Pot-6-5-Qt-Cooks-Up-to-2X-Faster-1200W-Feeds-8-10-Sage-Leaf/15460009949",
-      "price": 119,
-      "price_checked": "2026-12-17"
+      "source": "https://www.walmart.com/ip/Ninja-HyperHeat-8-in-1-Electric-Pressure-Cooker-with-SimpliServe-Pot-6-5-Qt-Cooks-Up-to-2X-Faster-1200W-Feeds-8-10-Sage-Leaf/15460009949"
     },
     {
       "id": "shark-glam-hd6051-bestbuy",
