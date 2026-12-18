@@ -208,6 +208,12 @@
           "retailer": "walmart",
           "price": 149,
           "deal": "apple-airpods-pro-3-walmart-dec17"
+        },
+        {
+          "date": "2026-12-18",
+          "retailer": "walmart",
+          "price": 149,
+          "deal": "apple-airpods-pro-3-walmart-dec17"
         }
       ]
     },
@@ -321,6 +327,17 @@
         }
       ]
     },
+    "apple-watch-series-12-46mm-bestbuy": {
+      "title": "Apple Watch Series 12 (GPS) 46mm Aluminum, Black Sport Band M/L",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 379.0,
+          "deal": "apple-watch-series-12-46mm-bestbuy"
+        }
+      ]
+    },
     "arlo-pro-6-3cam-bestbuy": {
       "title": "Arlo Pro 6 Outdoor Security Camera, 3-Camera Kit (White)",
       "points": [
@@ -352,6 +369,28 @@
           "retailer": "walmart",
           "price": 1399,
           "deal": "asus-rog-strix-g16-rtx5060-walmart"
+        }
+      ]
+    },
+    "asus-zenbook-14-oled-x1-16gb-bestbuy": {
+      "title": "ASUS Zenbook 14 2K OLED Laptop, Snapdragon X1-26-100, 16GB, 256GB (2026)",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 549.99,
+          "deal": "asus-zenbook-14-oled-x1-16gb-bestbuy"
+        }
+      ]
+    },
+    "barbie-dreamhouse-2026-target": {
+      "title": "Barbie DreamHouse Dollhouse (2026) with 2 Pools, 2 Slides and Elevator",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "target",
+          "price": 134.99,
+          "deal": "barbie-dreamhouse-2026-target"
         }
       ]
     },
@@ -421,6 +460,17 @@
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "beats-studio-pro-bestbuy"
+        }
+      ]
+    },
+    "beats-studio-pro-bestbuy-dec18": {
+      "title": "Beats Studio Pro",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "beats-studio-pro-bestbuy-dec18"
         }
       ]
     },
@@ -617,6 +667,12 @@
           "retailer": "target",
           "price": 99.99,
           "deal": "cuisinart-ctoa-122nas-target"
+        },
+        {
+          "date": "2026-12-18",
+          "retailer": "target",
+          "price": 99.99,
+          "deal": "cuisinart-ctoa-122nas-target"
         }
       ]
     },
@@ -738,6 +794,17 @@
           "retailer": "bestbuy",
           "price": 54.99,
           "deal": "echo-show-5-bestbuy"
+        }
+      ]
+    },
+    "ember-mug-3-14oz-target": {
+      "title": "Ember Mug 3 14oz",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "target",
+          "price": 99.99,
+          "deal": "ember-mug-3-14oz-target"
         }
       ]
     },
@@ -884,6 +951,17 @@
         }
       ]
     },
+    "ipad-air-11-m4-256gb-bestbuy": {
+      "title": "iPad Air 11 M4 256GB",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 749.0,
+          "deal": "ipad-air-11-m4-256gb-bestbuy"
+        }
+      ]
+    },
     "ipad-air-11-m4-bestbuy": {
       "title": "Apple 11-inch iPad Air (M4, Wi-Fi, 128GB, Space Gray)",
       "points": [
@@ -985,6 +1063,12 @@
           "retailer": "target",
           "price": 49.99,
           "deal": "keurig-k-mini-go-target"
+        },
+        {
+          "date": "2026-12-18",
+          "retailer": "target",
+          "price": 49.99,
+          "deal": "keurig-k-mini-go-target"
         }
       ]
     },
@@ -1051,6 +1135,12 @@
         },
         {
           "date": "2026-12-17",
+          "retailer": "target",
+          "price": 299.99,
+          "deal": "kitchenaid-ksm55-target-dec"
+        },
+        {
+          "date": "2026-12-18",
           "retailer": "target",
           "price": 299.99,
           "deal": "kitchenaid-ksm55-target-dec"
@@ -1426,6 +1516,12 @@
           "retailer": "target",
           "price": 239.99,
           "deal": "nex-playground-target"
+        },
+        {
+          "date": "2026-12-18",
+          "retailer": "target",
+          "price": 239.99,
+          "deal": "nex-playground-target"
         }
       ]
     },
@@ -1467,6 +1563,17 @@
           "retailer": "bestbuy",
           "price": 179.99,
           "deal": "ninja-creami-deluxe-nc501-bestbuy"
+        }
+      ]
+    },
+    "ninja-dualbrew-pro-cfp305-bestbuy": {
+      "title": "Ninja DualBrew Pro",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
         }
       ]
     },
@@ -1614,6 +1721,12 @@
       "points": [
         {
           "date": "2026-12-17",
+          "retailer": "target",
+          "price": 499.99,
+          "deal": "nintendo-switch-2-sports-resort-bundle-target"
+        },
+        {
+          "date": "2026-12-18",
           "retailer": "target",
           "price": 499.99,
           "deal": "nintendo-switch-2-sports-resort-bundle-target"
@@ -2272,6 +2385,12 @@
           "retailer": "bestbuy",
           "price": 849,
           "deal": "sonos-arc-ultra-bestbuy"
+        },
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 849,
+          "deal": "sonos-arc-ultra-bestbuy"
         }
       ]
     },
@@ -2354,6 +2473,17 @@
           "retailer": "bestbuy",
           "price": 348,
           "deal": "sony-wh-1000xm6-bestbuy-gift"
+        }
+      ]
+    },
+    "surface-pro-x-plus-16gb-keyboard-bestbuy": {
+      "title": "Microsoft Surface Pro Copilot+ PC 13\" Snapdragon X Plus, 16GB, 512GB, with Keyboard",
+      "points": [
+        {
+          "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 949.99,
+          "deal": "surface-pro-x-plus-16gb-keyboard-bestbuy"
         }
       ]
     },
