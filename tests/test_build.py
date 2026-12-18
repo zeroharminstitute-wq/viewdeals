@@ -430,7 +430,7 @@ class ConfigBuildTests(unittest.TestCase):
         def settings(c):
             c["retailers"]["amazon"]["query_params"]["tag"] = "unit-test-20"
             c["analytics"] = {"cloudflare_token": "0123456789abcdef"}
-            c["verification"] = {"google": "g-test-code", "bing": "b-test-code"}
+            c["verification"] = {"google": "g-test-code", "bing": "b-test-code", "impact": "i-test-code"}
             c["indexnow_key"] = "a1b2c3d4e5f60718293a4b5c6d7e8f90"
         edit_json(cls.root / "site.config.json", settings)
         cls.code, cls.out = run("--today", "2026-11-25", "--root", cls.root)
@@ -461,6 +461,7 @@ class ConfigBuildTests(unittest.TestCase):
         home = self.html[self.docs / "index.html"]
         self.assertIn('<meta name="google-site-verification" content="g-test-code">', home)
         self.assertIn('<meta name="msvalidate.01" content="b-test-code">', home)
+        self.assertIn('<meta name="impact-site-verification" value="i-test-code">', home)
         key = self.docs / "a1b2c3d4e5f60718293a4b5c6d7e8f90.txt"
         self.assertEqual(key.read_text(encoding="utf-8").strip(), "a1b2c3d4e5f60718293a4b5c6d7e8f90")
 

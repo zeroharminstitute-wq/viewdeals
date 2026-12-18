@@ -1066,6 +1066,9 @@ def layout(site, page, main):
         verification += f'<meta name="google-site-verification" content="{e(c["verification"]["google"])}">'
     if c.get("verification", {}).get("bing"):
         verification += f'<meta name="msvalidate.01" content="{e(c["verification"]["bing"])}">'
+    if c.get("verification", {}).get("impact"):
+        # Impact (Walmart, Target and Best Buy affiliate programs) reads value=, not content=.
+        verification += f'<meta name="impact-site-verification" value="{e(c["verification"]["impact"])}">'
     analytics = ""
     token = (c.get("analytics") or {}).get("cloudflare_token")
     if token and not page.redirect and page.kind != "styleguide":
