@@ -2885,6 +2885,187 @@
       "source": "https://www.bestbuy.com/top-deals",
       "price": 199.99,
       "price_checked": "2026-12-16"
+    },
+    {
+      "id": "cuisinart-ctoa-122nas-target",
+      "title": "Cuisinart 7-in-1 Air Fryer Toaster Oven, 1800W, Stainless (CTOA-122NAS)",
+      "short_name": "Cuisinart CTOA-122",
+      "hook": "Air Fryer Oven Markdown",
+      "retailer": "target",
+      "url": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
+      "category": "home",
+      "blurb": "Cuisinart's mid-size air fryer toaster oven is well under its regular Target price. It air fries, bakes, broils and toasts in one box big enough for a 12-inch pizza, which can retire a separate air fryer and toaster.",
+      "label": "Gift idea",
+      "added": "2026-12-15",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
+      "price": 99.99,
+      "price_checked": "2026-12-18",
+      "write_up": [
+        "Target has the Cuisinart CTOA-122NAS air fryer toaster oven at $99.99 this morning against a regular $229.99, sold by Target and listed in its top deals. Target doesn't show an end date, so treat it as a price that could change any day.",
+        "It's a seven-mode countertop oven: air fry, convection bake, convection broil, bake, broil, warm and toast, on simple analog dials, at 1800 watts and up to 450°F. Target lists the inside at 0.6 cubic feet, enough for six slices of bread, a 4 lb chicken or a 12-inch pizza, and the outside at 16 by 15.5 by 14 inches.",
+        "It suits a small household, a first apartment or anyone who wants to free up counter space by replacing both a toaster and a pod-style air fryer. Skip it if you want a digital display with presets, or if you cook for a big family and need a larger oven; check that the 16-inch width fits under your cabinets before ordering.",
+        "Target showed shipping by Friday, December 18 for our test ZIP, plus same-day pickup at stores with stock, and a 90-day return window. If you'd rather spend on a bigger kitchen gift, the KitchenAid bowl-lift mixer is also marked down at Target today, and the Ninja CREAMi Deluxe is in Best Buy's sale."
+      ],
+      "who_for": "A small household that wants one countertop oven to replace a toaster and a separate air fryer.",
+      "skip_if": "You want digital presets or a large-family-sized oven, or your counter can't spare 16 inches.",
+      "related": [
+        "kitchenaid-ksm55-target-dec",
+        "ninja-creami-deluxe-nc501-bestbuy",
+        "shark-matrix-ur2350s-bestbuy"
+      ]
+    },
+    {
+      "id": "kitchenaid-ksm55-target-dec",
+      "product": "kitchenaid-5-5qt-bowl-lift-bestbuy",
+      "title": "KitchenAid 5.5 Quart Bowl-Lift Stand Mixer KSM55 (Empire Red)",
+      "short_name": "KitchenAid KSM55",
+      "hook": "Bowl-Lift Mixer Markdown",
+      "retailer": "target",
+      "url": "https://www.target.com/p/kitchenaid-5-5-quart-bowl-lift-stand-mixer-ksm55/-/A-88857295",
+      "category": "home",
+      "blurb": "KitchenAid's 5.5-quart bowl-lift mixer is marked down at Target, sold by Target. The bowl-lift design handles heavy bread dough and big cookie batches better than the classic tilt-head, so it suits a serious home baker.",
+      "label": "Price drop",
+      "added": "2026-12-15",
+      "expires": "2026-12-17",
+      "source": "https://www.target.com/p/kitchenaid-5-5-quart-bowl-lift-stand-mixer-ksm55/-/A-88857295",
+      "price": 299.99,
+      "price_checked": "2026-12-18",
+      "write_up": [
+        "Target has the KitchenAid KSM55 bowl-lift stand mixer in Empire Red at $299.99 this morning, down from a regular $499.99 and sold by Target. There's no end date on the page, so the price may not last the week.",
+        "The bowl-lift design is the reason to pick this over KitchenAid's familiar tilt-head models. Target's listing says it puts twice the power into the bowl compared with the KSM150 tilt-head, locks the 5.5-quart steel bowl at three points, and has 11 speeds including a half speed for folding. KitchenAid rates it for about 11 dozen cookies or more than 7 lb of bread dough per batch. A flat beater, dough hook and whisk come in the box, and it takes KitchenAid's hub attachments.",
+        "It's for someone who bakes bread or big batches often and has outgrown a hand mixer or a small tilt-head. Skip it if it's a once-a-year mixer, if it has to live under low cabinets, or if you need it under the tree: Target estimated delivery on Saturday, December 26 for our test ZIP and showed no store pickup.",
+        "Check that the colour on the page is the one you want, since price can differ by finish, and note Target's 90-day return window. For a smaller, cheaper kitchen gift that should arrive before Christmas, the Cuisinart air fryer toaster oven is also on sale at Target, and the Ninja CREAMi Deluxe is in Best Buy's Gift-Ready sale."
+      ],
+      "who_for": "A frequent home baker who makes bread or big cookie batches and wants more power than a tilt-head mixer.",
+      "skip_if": "It has to arrive before Christmas, or it would only come out of the cupboard once or twice a year.",
+      "related": [
+        "cuisinart-ctoa-122nas-target",
+        "ninja-creami-deluxe-nc501-bestbuy",
+        "shark-matrix-ur2350s-bestbuy"
+      ]
+    },
+    {
+      "id": "keurig-k-mini-go-target",
+      "title": "Keurig K-Mini Go Single-Serve K-Cup Pod Coffee Maker (Gray)",
+      "retailer": "target",
+      "url": "https://www.target.com/p/keurig-k-mini-go-multicup-reservoir-single-serve-k-cup-pod-coffee-maker-with-strong-brew-button/-/A-91466170",
+      "category": "home",
+      "blurb": "Keurig's compact single-serve brewer is on sale at Target, sold by Target. It's small enough for a dorm, office or guest room, and it holds water for more than one cup, unlike the original K-Mini.",
+      "label": "Gift idea",
+      "added": "2026-12-15",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/p/keurig-k-mini-go-multicup-reservoir-single-serve-k-cup-pod-coffee-maker-with-strong-brew-button/-/A-91466170",
+      "price": 49.99,
+      "price_checked": "2026-12-18"
+    },
+    {
+      "id": "nintendo-switch-2-sports-resort-bundle-target",
+      "title": "Nintendo Switch 2 Console: Nintendo Switch Sports Resort Bundle",
+      "short_name": "Nintendo Switch 2 Bundle",
+      "hook": "Console Plus Game",
+      "retailer": "target",
+      "url": "https://www.target.com/p/nintendo-switch-2-console-nintendo-switch-sports-resort-bundle/-/A-1013197089",
+      "category": "tech",
+      "blurb": "Target has the Switch 2 with Nintendo Switch Sports Resort bundled in on sale. Consoles rarely drop at all this close to Christmas, and the bundled game gets the whole family playing on day one.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-17",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/p/nintendo-switch-2-console-nintendo-switch-sports-resort-bundle/-/A-1013197089",
+      "price": 499.99,
+      "price_checked": "2026-12-18",
+      "write_up": [
+        "Target's product page shows the Nintendo Switch 2 Sports Resort bundle at $499.99 this morning, down from a regular $529.99. The saving is modest, but consoles seldom come down at all in the last week before Christmas, and this one includes a game the whole household can play the moment it's unwrapped.",
+        "The Switch 2 plays on the TV and as a handheld, and it runs most of the original Switch library, so a family upgrading from a first Switch keeps the games they already own. A sports game in the box is a good fit for a shared console: it's easy to pick up, it works for mixed ages, and it gets people off the couch.",
+        "It's for a family or a kid who doesn't have a Switch 2 yet. Skip it if someone in the house already has one, or if the person you're buying for mostly plays on PlayStation or a PC and won't use Nintendo's own games.",
+        "Before you order, check whether the game comes on a cartridge or as a download code, and that the page shows a delivery date before Christmas for your ZIP code; Target's page also offers same-day pickup at many stores. If you'd rather spend less on an active family gift, the Nex Playground is on sale at Target too, and for a younger child the Toniebox 2 is a screen-free alternative at Walmart."
+      ],
+      "who_for": "A family or kid getting their first Switch 2, who wants a game ready to play out of the box.",
+      "skip_if": "The household already owns a Switch 2, or the player sticks to PlayStation or PC games.",
+      "related": [
+        "nex-playground-target",
+        "toniebox-2-bluey-walmart-dec16",
+        "apple-airpods-pro-3-walmart-dec17"
+      ]
+    },
+    {
+      "id": "nex-playground-target",
+      "title": "Nex Playground - The Active Play System",
+      "short_name": "Nex Playground",
+      "hook": "Active Family Game Night",
+      "retailer": "target",
+      "url": "https://www.target.com/p/nex-playground-active-play-system/-/A-92356817",
+      "category": "toys",
+      "blurb": "Target has the Nex Playground on sale. It's a small camera-based game system that plugs into the TV and turns movement into play, with no controllers to lose, which makes it a strong family gift.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/p/nex-playground-active-play-system/-/A-92356817",
+      "price": 239.99,
+      "price_checked": "2026-12-18",
+      "write_up": [
+        "Target's product page shows the Nex Playground at $239.99 this morning, down from a regular $299.99, and it's one of the store's bestsellers in the toy and games department right now. Target's page shows pickup and delivery options before Christmas at our test store, and a 30-day return window.",
+        "The Playground is a small box with a camera that connects to the TV over HDMI. Players move in front of it instead of holding controllers, so the games are about jumping, dodging and dancing. That makes it a good fit for younger kids who aren't ready for a full console, and for families who want game night to involve standing up.",
+        "It's for families with kids roughly in grade-school age, and for anyone who wants an active game they can play together. Skip it if the kids already have a Switch 2 or another console they love, or if there isn't enough open floor space in front of the TV for people to move safely.",
+        "Before you buy, read what the page says about the games included and whether more games need a subscription, so there are no surprises on Christmas morning. If you want a console with a wider game library, the Switch 2 Sports Resort bundle is on sale at Target too; for a much smaller screen-free gift, the Toniebox 2 at Walmart suits preschoolers."
+      ],
+      "who_for": "A family with grade-school kids who wants an active game everyone can play in front of the TV.",
+      "skip_if": "The kids already have a console they love, or there's no open floor space in front of the TV.",
+      "related": [
+        "nintendo-switch-2-sports-resort-bundle-target",
+        "toniebox-2-bluey-walmart-dec16",
+        "razor-mx650-dirt-rocket-walmart-dec17"
+      ]
+    },
+    {
+      "id": "ember-mug-3-14oz-target",
+      "title": "Ember Mug 3 Temperature Control Smart Mug, 14 oz (Black)",
+      "short_name": "Ember Mug 3 14oz",
+      "hook": "Heated Smart Mug Gift",
+      "retailer": "target",
+      "url": "https://www.target.com/p/ember-14oz-mug-3-temperature-control-smart-mug/-/A-1014563018",
+      "category": "home",
+      "blurb": "Ember's new Mug 3 is marked down at Target in the 14-ounce size, sold by Target. It keeps coffee or tea at the exact temperature you set, on the mug itself or in the app, and comes with its charging coaster and a lid.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/c/top-deals/-/N-4xw74",
+      "price": 99.99,
+      "price_checked": "2026-12-18",
+      "write_up": [
+        "Target has the Ember Mug 3 in the 14-ounce size at $99.99 this morning, down from a regular $149.99, sold by Target and listed in its top deals. The black finish is the one we checked; Target lists eight other colours, and prices can differ by colour.",
+        "Ember's mugs are heated and battery powered: you pick a drinking temperature and the mug holds it, so the last sip of coffee isn't cold. Target's listing says the Mug 3 lets you set the temperature on the mug itself as well as in the Ember app, is dishwasher safe, shows battery level with indicator lights while charging, and includes a charging coaster and a sipping lid that Ember says extends battery life.",
+        "It's a good gift for a slow coffee or tea drinker who works at a desk and keeps reheating the same cup. Skip it for someone who drinks quickly or mostly on the move; a good insulated tumbler does that job for far less. Target's listing is new and carries a modest number of guest reviews, so this pick rests on Ember's long track record rather than on this model's reviews.",
+        "Target estimated delivery by Wednesday, December 23 for our test ZIP, with same-day pickup at stores that have stock, and a 90-day return window. For a bigger coffee gift, the Ninja DualBrew Pro is a Best Buy doorbuster today."
+      ],
+      "who_for": "A desk-bound coffee or tea drinker who keeps reheating the same cup.",
+      "skip_if": "They drink fast or on the go, where an insulated tumbler costs much less.",
+      "related": [
+        "ninja-dualbrew-pro-cfp305-bestbuy",
+        "cuisinart-ctoa-122nas-target",
+        "kitchenaid-ksm55-target-dec"
+      ]
+    },
+    {
+      "id": "barbie-dreamhouse-2026-target",
+      "title": "Barbie DreamHouse Dollhouse (2026) with 2 Pools, 2 Slides and Elevator",
+      "retailer": "target",
+      "url": "https://www.target.com/p/barbie-dreamhouse-dollhouse-2026-2-pools-2-slides-2-houses-elevator-with-3-levels-38-65-pieces-including-furniture-38-accessories/-/A-94998522",
+      "category": "toys",
+      "blurb": "The 2026 Barbie DreamHouse is on sale at Target, sold by Target, with same-day pickup at many stores. Three levels, an elevator, two pools and slides and 65-plus pieces make it a centrepiece gift for a Barbie fan.",
+      "label": "Gift idea",
+      "added": "2026-12-17",
+      "expires": "2026-12-17",
+      "event": "holiday-gifts",
+      "source": "https://www.target.com/c/top-deals/-/N-4xw74",
+      "price": 134.99,
+      "price_checked": "2026-12-18"
     }
   ]
 }

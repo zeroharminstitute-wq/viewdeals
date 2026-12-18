@@ -165,9 +165,9 @@ Free, cookieless visitor counts. It needs no cookie banner and is the only outsi
 
 The site follows Amazon's rules automatically. It never shows Amazon prices, discounts, star ratings or product photos, because Amazon only allows those through its own data feed (the Product Advertising API). After your first 3 sales you can apply for that API. The site is already set up to show exact Amazon product photos once you have it; ask Claude Code to switch `product_images` for Amazon to `"api"`.
 
-### Walmart, Target and Best Buy (optional)
+### Walmart and Best Buy (optional)
 
-All three run their programs through [Impact](https://impact.com). Join Impact, apply to each brand, and for each one that approves you, copy its **deep link** or **tracking link** template. It looks like a link containing a spot for the product address. Give each template to Claude Code, which puts it into that retailer's `link_template` with `{url}` where the product link goes.
+Both run their programs through [Impact](https://impact.com). (Target's program declined ViewDeals on 2026-12-18, so Target deals are no longer listed; see `listed_until` in `site.config.json`.) Join Impact, apply to each brand, and for each one that approves you, copy its **deep link** or **tracking link** template. It looks like a link containing a spot for the product address. Give each template to Claude Code, which puts it into that retailer's `link_template` with `{url}` where the product link goes.
 
 These programs often supply product photos to affiliates. Once a program does, its `product_images` can be set to `"feed"`, and deals from that store will show the exact product. Until then deals show no photo, by design: a deal's picture is always the exact item or nothing.
 
@@ -210,7 +210,7 @@ A day with no new deals sends nothing, and an edition is never sent twice. `dail
 
 ## The price record
 
-For Walmart, Target and Best Buy deals, the daily task writes down the price it saw (`price` and `price_checked` in `data/deals.json`). The build keeps every one in `data/price-log.json` and shows them on the site: the price with the day it was checked, a "Lowest in our N price checks" line when the record supports it, and a table of past checks on the deal's page. Amazon prices are never recorded or shown, because Amazon's rules forbid it.
+For Best Buy deals, the daily task writes down the price it saw (`price` and `price_checked` in `data/deals.json`). The build keeps every one in `data/price-log.json` and shows them on the site: the price with the day it was checked, a "Lowest in our N price checks" line when the record supports it, and a table of past checks on the deal's page. Amazon and Walmart prices are never recorded or shown, because their affiliate rules forbid it. Target deals are no longer listed: its affiliate program declined ViewDeals on 2026-12-18.
 
 ## What runs by itself
 

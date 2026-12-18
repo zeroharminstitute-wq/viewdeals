@@ -212,6 +212,15 @@ class ValidationTests(unittest.TestCase):
     def test_amazon_deal_cannot_carry_a_price(self):
         self.assertOneError(self.base(price=19.99, price_checked="2026-11-25"), "must not carry a price")
 
+    def test_retailer_past_listed_until_is_rejected(self):
+        cfg = json.loads(json.dumps(self.config))
+        cfg["retailers"]["target"]["listed_until"] = "2026-11-20"
+        tgt = dict(retailer="target", url="https://www.target.com/p/-/A-1")
+        errs = build.validate(cfg, [self.base(**tgt)])
+        self.assertTrue(any("not listed on ViewDeals after 2026-11-20" in x for x in errs), errs)
+        cfg["retailers"]["target"]["listed_until"] = "2026-12-31"
+        self.assertFalse(any("not listed" in x for x in build.validate(cfg, [self.base(**tgt)])))
+
     def test_walmart_deal_cannot_carry_a_price_or_price_wording(self):
         w = dict(retailer="walmart", url="https://www.walmart.com/ip/1")
         self.assertOneError(self.base(price=19.99, price_checked="2026-11-25", **w), "Walmart deals must not carry a price")

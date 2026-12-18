@@ -2,26 +2,19 @@
   "slug": "last-minute-christmas-gifts-on-sale",
   "title": "Last-Minute Christmas Gifts on Sale Now",
   "kicker": "Gift guide",
-  "dek": "Ten gifts that were on sale on Walmart's, Target's and Best Buy's own pages on December 17, with a week to go, sorted by who they suit and what to check before you order.",
+  "dek": "Six gifts that were on sale on Walmart's and Best Buy's own pages on December 17, with a week to go, sorted by who they suit and what to check before you order.",
   "author": "viewdeals-desk",
   "published": "2026-12-17",
   "updated": "2026-12-17",
   "image": "assets/art/share-holiday-gifts.svg",
   "image_alt": "Illustration of a wrapped gift box with a bow, printed in red and black ink",
-  "meta_description": "Last-minute Christmas gifts on sale now, from a Switch 2 bundle and AirPods Pro 3 to a Nex Playground and Ninja SLUSHi, with what to check before ordering.",
+  "meta_description": "Last-minute Christmas gifts on sale now, from AirPods Pro 3 and a Toniebox 2 to a Ninja SLUSHi and Sonos Arc Ultra, with what to check before ordering.",
   "sections": [
     {
       "heading": "How we chose these",
       "paragraphs": [
         "Every gift here was on sale on the retailer's own product page when we checked on the morning of Thursday, December 17, sold by the store itself rather than a marketplace seller. We only kept deals that run past today, from known brands, and we sorted them by the person you're buying for.",
-        "With a week to go, delivery dates matter more than a few dollars. When we checked, Target's pages showed delivery by Tuesday, December 22 for several of these at our test ZIP code, but dates vary by address and by item. Open each deal, read the delivery date it gives for your ZIP code, and if it's too close, look for in-store pickup on the same page; Walmart and Target both offer it on most of these."
-      ]
-    },
-    {
-      "heading": "For the whole family",
-      "paragraphs": [
-        "The Nintendo Switch 2 Sports Resort bundle at Target is the big shared gift: a console that plays on the TV or in the hand, with a game in the box that mixed ages can pick up straight away. Skip it if the household already has a Switch 2.",
-        "The Nex Playground, also on sale at Target, is the more active, lower-cost choice. It's a camera that plugs into the TV, and the games are played by moving rather than holding a controller. It needs clear floor space in front of the screen, and it's worth reading what the page says about which games are included."
+        "With a week to go, delivery dates matter more than a few dollars, and they vary by address and by item. Open each deal, read the delivery date it gives for your ZIP code, and if it's too close, look for in-store pickup on the same page; Walmart offers it on most of these."
       ]
     },
     {
@@ -34,14 +27,13 @@
     {
       "heading": "For the iPhone owner",
       "paragraphs": [
-        "AirPods Pro 3 are on sale at both Walmart and Target this morning, within a dollar of each other, and our deal page has the Walmart offer. They're the safe pick for someone with an iPhone; skip them for an Android user.",
+        "AirPods Pro 3 are on sale at Walmart this morning. They're the safe pick for someone with an iPhone; skip them for an Android user.",
         "For a first smartwatch, the 40mm Apple Watch SE 3 is on Rollback at Walmart. Check the case and band size before ordering, since the other sizes on the same page are priced differently, and remember it needs an iPhone."
       ]
     },
     {
-      "heading": "For the cook and the host",
+      "heading": "For the host",
       "paragraphs": [
-        "The KitchenAid KSM55 bowl-lift stand mixer and the Cuisinart air fryer toaster oven are both on sale at Target, and they've been on sale since December 15, so decide on these two first. The mixer suits someone who bakes often enough to want a bigger bowl; the Cuisinart suits a small kitchen that wants one appliance doing several jobs.",
         "For a host or a house full of teens, the Ninja SLUSHi at Walmart turns juice or soda into a slush without ice. It's a large machine, so measure the counter under your cabinets first."
       ]
     },
@@ -53,14 +45,10 @@
     }
   ],
   "deal_ids": [
-    "nintendo-switch-2-sports-resort-bundle-target",
-    "nex-playground-target",
     "toniebox-2-bluey-walmart-dec16",
     "razor-mx650-dirt-rocket-walmart-dec17",
     "apple-airpods-pro-3-walmart-dec17",
     "apple-watch-se-3-40mm-walmart-dec16",
-    "kitchenaid-ksm55-target-dec",
-    "cuisinart-ctoa-122nas-target",
     "ninja-slushi-fs300-walmart-dec17",
     "sonos-arc-ultra-bestbuy"
   ]

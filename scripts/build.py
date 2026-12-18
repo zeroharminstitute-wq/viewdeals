@@ -382,6 +382,11 @@ def validate(config, deals, events=None, archive=None, guides=None, root=None, p
         # Rule 3: retailer and category exist.
         if deal.get("retailer") and deal["retailer"] not in retailers:
             errors.append(f"{did}: unknown retailer '{deal['retailer']}'")
+        elif (parse_date(retailers.get(deal.get("retailer"), {}).get("listed_until")) and parse_date(deal.get("added"))
+              and parse_date(deal["added"]) > parse_date(retailers[deal["retailer"]]["listed_until"])):
+            # A retailer we stopped listing (e.g. its affiliate program declined us): old deals may run out, no new ones.
+            errors.append(f"{did}: {retailers[deal['retailer']]['name']} is not listed on ViewDeals after "
+                          f"{retailers[deal['retailer']]['listed_until']}; don't add its deals (see listing_note in site.config.json)")
         if deal.get("category") and deal["category"] not in categories:
             errors.append(f"{did}: unknown category '{deal['category']}'")
 
@@ -1067,7 +1072,7 @@ def layout(site, page, main):
     if c.get("verification", {}).get("bing"):
         verification += f'<meta name="msvalidate.01" content="{e(c["verification"]["bing"])}">'
     if c.get("verification", {}).get("impact"):
-        # Impact (Walmart, Target and Best Buy affiliate programs) reads value=, not content=.
+        # Impact (Walmart and Best Buy affiliate programs) reads value=, not content=.
         verification += f'<meta name="impact-site-verification" value="{e(c["verification"]["impact"])}">'
     analytics = ""
     token = (c.get("analytics") or {}).get("cloudflare_token")
@@ -1522,7 +1527,7 @@ def static_pages(site):
     pages.append(Page("about/", "about", "About ViewDeals: Who Picks the Deals and Why",
         "ViewDeals is a small, hand-run deals site. Here is who picks the deals, how they are checked, and why we never show Amazon or Walmart prices.",
         static_body("About ViewDeals", [
-            t("ViewDeals is a daily edition of hand-picked deals from Amazon, Walmart, Target and Best Buy. Every morning we read the retailers' own deal pages and the deal roundups we trust, check each offer ourselves, and publish the ones worth your time."),
+            t("ViewDeals is a daily edition of hand-picked deals from Amazon, Walmart and Best Buy. Every morning we read the retailers' own deal pages and the deal roundups we trust, check each offer ourselves, and publish the ones worth your time."),
             t("We'd rather list fifteen good deals than a hundred so-so ones. A deal makes the cut when the product is well known or well reviewed, the discount is real according to a recent source, and the retailer is one you already shop with."),
             t("You won't see Amazon or Walmart prices or percent-off figures here. Both only allow prices that come straight from their own systems, and a page like this one can't promise a price is still current, so we tell you why a deal is good and let the retailer show you the price."),
             f'{t("Spotted a mistake or a deal that has ended? Tell us at")} {email}.',
@@ -1533,7 +1538,7 @@ def static_pages(site):
         "How ViewDeals makes money: affiliate commissions from Amazon and other retailers when you buy through our links, and why that never decides what we pick.",
         static_body("Affiliate disclosure", [
             t("ViewDeals is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate, ViewDeals earns from qualifying purchases."),
-            t("We may also earn commissions from other retailers, including Walmart, Target and Best Buy, through affiliate networks such as Impact. When you buy through a link on this site, the retailer may pay us a small share of the sale. It costs you nothing extra."),
+            t("We may also earn commissions from other retailers, including Walmart and Best Buy, through affiliate networks such as Impact. When you buy through a link on this site, the retailer may pay us a small share of the sale. It costs you nothing extra."),
             t("Commissions never decide what we pick. We choose deals first and check whether a retailer pays us second, and we list deals that earn us nothing when they are the better buy. Links that can earn us money are marked as sponsored in the page code, as search engines ask."),
             f'{t("Questions about this page:")} {email}.',
         ], kicker="The fine print", dek="How this site pays for itself, in plain words."),
@@ -1561,11 +1566,11 @@ def static_pages(site):
         static_body("How we pick and check every deal", [
             t("Every morning we read the retailers' own deal pages and a short list of reputable roundups, and we only consider offers reported in the last 48 hours. Then each deal has to pass four checks."),
         ], kicker="Method", dek="Fewer, better deals, checked by a person every morning.", steps=[
-            ("An established retailer", "Amazon, Walmart, Target, Best Buy, or a brand's own store. No marketplace sellers we can't vouch for."),
+            ("An established retailer", "Amazon, Walmart, Best Buy, or a brand's own store. No marketplace sellers we can't vouch for."),
             ("A real, recent sale", "A source from the last 48 hours confirms the discount, and any price-history claim we repeat names its source."),
             ("A product worth owning", "Well known or well reviewed. We say who it suits, who should skip it, and what to check before you buy."),
             ("Not a repeat", "If we already list it, it doesn't go up twice. When a deal ends, it comes down, and its page says so."),
-            ("A price we saw ourselves", "At Target and Best Buy we write down the price on the day we check it and keep every one. When we say a price is the lowest in our record, the page shows the checks behind it. Amazon's and Walmart's rules don't let us show their prices, so we don't."),
+            ("A price we saw ourselves", "At Best Buy we write down the price on the day we check it and keep every one. When we say a price is the lowest in our record, the page shows the checks behind it. Amazon's and Walmart's rules don't let us show their prices, so we don't."),
         ]), crumbs=[("Home", ""), ("How we pick", None)]))
     pages.append(Page("404.html", "notfound", "Page Not Found | ViewDeals",
         "That page is gone, and the deal may have ended. Head back to today's edition of ViewDeals for the hand-picked deals that are live right now.",
@@ -1702,7 +1707,7 @@ def plan_pages(site):
         count = sum(1 for d in live if d["category"] == slug)
         pages.append(Page(f"c/{slug}/", "department", f"Best {name} Deals Today | ViewDeals",
                           fit_description([f"The best {name.lower()} deals live today, picked and checked by hand.",
-                                           f"Deals from Amazon, Walmart, Target and Best Buy, refreshed every morning."]),
+                                           f"Deals from Amazon, Walmart and Best Buy, refreshed every morning."]),
                           render_category(slug), noindex=(count == 0),
                           crumbs=[("Home", ""), (name, None)], entity=slug,
                           image=site.share(f"cat-{slug}") or f"assets/art/cat-{slug}.svg"))

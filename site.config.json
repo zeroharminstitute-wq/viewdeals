@@ -3,7 +3,7 @@
   "domain": "viewdeals.com",
   "base_url": "https://viewdeals.com",
   "tagline": "Hand-picked deals, refreshed every day.",
-  "description": "Hand-picked deals from Amazon, Walmart, Target and Best Buy, checked by a person and refreshed every morning. No hype, no fake countdowns.",
+  "description": "Hand-picked deals from Amazon, Walmart and Best Buy, checked by a person and refreshed every morning. No hype, no fake countdowns.",
   "contact_email": "hello@viewdeals.com",
   "timezone": "America/New_York",
   "launch_date": "2026-11-25",
@@ -23,6 +23,8 @@
     },
     "target": {
       "name": "Target",
+      "listed_until": "2026-12-17",
+      "listing_note": "Target Partners declined the application on 2026-12-18; no Target deals added after listed_until",
       "link_template": "",
       "product_images": "none"
     },
