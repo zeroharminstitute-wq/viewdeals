@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "deals": [
     {
       "id": "sonos-arc-ultra-bestbuy",
@@ -11,11 +11,11 @@
       "category": "tech",
       "blurb": "Sonos's top soundbar is marked down at Best Buy, sold by Best Buy. One bar handles Dolby Atmos and can grow into a full surround setup with a Sonos sub and rear speakers later.",
       "added": "2026-12-16",
-      "expires": "2026-12-19",
+      "expires": "2026-12-24",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 849,
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "write_up": [
         "Best Buy lists the black Sonos Arc Ultra at $849 today, with a comparable value of $1,099 on the page. It sits on Best Buy's Top Deals page and is sold by Best Buy; the page doesn't give an end date, so treat it as a short-lived markdown.",
         "The Arc Ultra is Sonos's flagship soundbar. Best Buy describes it as a 9.1.4-channel bar with Dolby Atmos, so it is meant to fill a room from one box, and like other Sonos speakers it joins a Sonos system run from the Sonos app. You can add a Sonos sub and a pair of rear speakers later rather than buying everything at once.",
@@ -28,7 +28,8 @@
         "lg-55-b6e-oled-bestbuy",
         "lg-65-c6-oled-bestbuy-dec14",
         "apple-airpods-max-2-bestbuy"
-      ]
+      ],
+      "label": "Ends Dec 24"
     },
     {
       "id": "apple-watch-se-3-40mm-walmart-dec16",
@@ -41,7 +42,6 @@
       "category": "tech",
       "blurb": "Walmart has the 40mm GPS Apple Watch SE 3 on Rollback, sold by Walmart.com. It's the cheapest way into a current Apple Watch, and it costs less here than at Best Buy today.",
       "label": "Gift idea",
-      "featured": true,
       "added": "2026-12-16",
       "expires": "2026-12-19",
       "event": "holiday-gifts",
@@ -226,8 +226,8 @@
       "expires": "2026-12-21",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
-      "price": 749.0,
-      "price_checked": "2026-12-18",
+      "price": 749,
+      "price_checked": "2026-12-19",
       "write_up": [
         "Best Buy has the 11-inch iPad Air with Apple's M4 chip, Wi-Fi only, in 256GB Space Gray (model MH354LL/A) at $749 this morning, against a comparable value of $849 on the same page. It's sold by Best Buy and listed in its top deals, with no end date shown, so treat it as a holiday price that could change any day.",
         "The reason to pick the 256GB model is storage. Games, downloaded shows and school files fill a tablet faster than people expect, and an iPad can't take a memory card. Best Buy's listing covers the rest: an 11-inch Liquid Retina display at 2360 by 1640, Touch ID, Wi-Fi 7, Apple Intelligence support, and compatibility with Apple Pencil Pro and the Magic Keyboard for iPad Air.",
@@ -250,13 +250,13 @@
       "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-black/JJ8ZHR9K2T",
       "category": "tech",
       "blurb": "Beats' flagship over-ear noise-cancelling headphones are half their comparable value at Best Buy through December 20, sold by Best Buy. They pair quickly with both iPhone and Android and plug in over USB-C for wired listening.",
-      "label": "Ends Dec 20",
+      "label": "Ends tonight",
       "added": "2026-12-18",
-      "expires": "2026-12-20",
+      "expires": "2026-12-19",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
       "price": 149.99,
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "write_up": [
         "Best Buy has Beats Studio Pro in black (model MQTP3LL/A) at $149.99, against a comparable value of $299.99, and the page says the deal ends December 20, 2026. It's sold by Best Buy, which matters here because marketplace listings of Beats can be grey-market stock.",
         "Studio Pro is Beats' top over-ear model. Best Buy's listing describes active noise cancelling with a transparency mode, Personalized Spatial Audio with head tracking, one-touch pairing with both Apple and Android phones, and three ways to connect: Bluetooth, USB-C audio and a 3.5mm cable. Battery life is rated at up to 40 hours with noise cancelling off, by Apple's own testing.",
@@ -286,7 +286,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
       "price": 149.99,
-      "price_checked": "2026-12-18",
+      "price_checked": "2026-12-19",
       "write_up": [
         "Best Buy has the Ninja DualBrew Pro with thermal carafe (model CFP305) at $149.99 as a doorbuster this morning, against a comparable value of $259.99. It's sold by Best Buy and the page shows no end date, so it may not last into next week.",
         "This is the machine for a house that argues about coffee. Best Buy's listing says it brews ground coffee in nine sizes, from a small cup to a full 12-cup carafe, and K-Cup-style pods in 6, 8, 10 or 12 ounces, each in Classic, Rich, Over Ice or Specialty strength. Specialty makes a concentrate for lattes using the built-in fold-away frother. A separate hot-water spout, with hot and boil settings, handles tea, oatmeal or cocoa without coffee taste, and the 60-ounce reservoir can sit at the side or the back.",
@@ -306,13 +306,222 @@
       "url": "https://www.bestbuy.com/product/apple-watch-series-12-gps-46mm-aluminum-case-with-black-sport-band-m-l-black-2026/JJGCQP9FRY",
       "category": "tech",
       "blurb": "The larger 46mm Apple Watch Series 12 is a Last Minute Deal at Best Buy, sold by Best Buy. It's Apple's current main watch, so a step up from the SE for someone who wants the bigger 46mm screen.",
-      "label": "Last Minute Deal",
+      "label": "Ends Dec 24",
       "added": "2026-12-18",
-      "expires": "2026-12-21",
+      "expires": "2026-12-24",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
-      "price": 379.0,
-      "price_checked": "2026-12-18"
+      "price": 379,
+      "price_checked": "2026-12-19"
+    },
+    {
+      "id": "amazon-super-saturday-sale-2026",
+      "title": "Amazon Super Saturday and Super Sunday Sale",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/deals",
+      "category": "events",
+      "blurb": "Amazon's last big sale before Christmas runs today and tomorrow, December 19 and 20, across electronics, toys, home, fashion and beauty. Look for the \"Arrives before Christmas\" note on each product page before you order.",
+      "label": "Ends Dec 20",
+      "added": "2026-12-19",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals"
+    },
+    {
+      "id": "apple-macbook-air-13-m5-amazon",
+      "title": "Apple MacBook Air 13-inch (M5, 16GB, 512GB)",
+      "short_name": "MacBook Air 13 M5",
+      "hook": "Super Saturday Mac Pick",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13-inch+M5+16GB+512GB",
+      "category": "tech",
+      "blurb": "Apple's current 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is part of Amazon's Super Saturday sale. It's the Mac most people should buy, and 9to5Toys reports it can still arrive for the holiday.",
+      "label": "Super Saturday",
+      "featured": true,
+      "added": "2026-12-19",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "product": "apple-macbook-air-13-m5-bestbuy",
+      "source": "https://9to5toys.com/2026/12/19/super-saturday-now-live-amazon-last-sale-year/",
+      "write_up": [
+        "Amazon's Super Saturday and Super Sunday sale, which runs December 19 and 20, includes the current 13-inch MacBook Air with Apple's M5 chip, 16GB of memory and a 512GB drive. Two outlets reported it this morning: 9to5Toys lists it among the sale's Apple deals with holiday delivery, and Tom's Guide has it in its Super Saturday roundup. On December 17, 9to5Toys described the same offer as a return to the laptop's Black Friday price. We could not open Amazon's page ourselves, so this deal rests on those two reports.",
+        "Tom's Guide lists the specs as a 13.6-inch display at 2560 by 1664, the M5 chip, Wi-Fi 7 and Bluetooth 6, and notes that the base model now starts with a 512GB drive. Its review calls this the laptop to get for most people, and says owners of a Mac with an M3 chip or older will notice the speed.",
+        "It suits a student, a home-office worker or anyone replacing an ageing laptop with something light and quiet that will last for years. Skip it if you need Windows, want a bigger screen, or edit long videos for a living; the 15-inch Air and the Pro models exist for those jobs.",
+        "Before you buy, check the product page for three things: that it says M5 and not an older chip, that memory and storage read 16GB and 512GB, and that it ships from and is sold by Amazon.com. Colors can differ in price, and Amazon's delivery estimate for your ZIP code decides whether it arrives by Christmas.",
+        "If the budget is tighter, the MacBook Neo is also in the sale and handles everyday work for less. If the gift is a tablet instead, Best Buy has the 11-inch iPad Air with 256GB marked down."
+      ],
+      "who_for": "Students and everyday users who want a light, quiet Mac laptop with enough memory and storage to last for years.",
+      "skip_if": "You need Windows, a bigger screen, or a machine for hours of heavy video work.",
+      "related": [
+        "apple-macbook-neo-256gb-amazon",
+        "ipad-air-11-m4-256gb-bestbuy",
+        "apple-airpods-pro-3-walmart-dec17"
+      ]
+    },
+    {
+      "id": "apple-macbook-neo-256gb-amazon",
+      "title": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+      "short_name": "MacBook Neo",
+      "hook": "Apple's Budget Laptop on Sale",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+13-inch+256GB",
+      "category": "tech",
+      "blurb": "Apple's least expensive laptop, the 13-inch MacBook Neo, is marked down in Amazon's Super Saturday sale. A sensible first Mac for a student or for email, documents and streaming.",
+      "label": "Super Saturday",
+      "added": "2026-12-19",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://9to5toys.com/2026/12/19/super-saturday-now-live-amazon-last-sale-year/",
+      "write_up": [
+        "The MacBook Neo is Apple's entry-level laptop, and it rarely needs a sale to be good value. During Amazon's Super Saturday and Super Sunday sale on December 19 and 20 it is marked down anyway. 9to5Toys lists both the 256GB and 512GB versions among the sale's Apple deals this morning, and Tom's Guide includes the 256GB model in its Super Saturday roundup. Amazon's own page blocks our checks, so we are relying on those two reports.",
+        "According to Tom's Guide, the Neo has a 13-inch Liquid Retina display at 2408 by 1506, Apple's A18 Pro chip, 8GB of memory, a 256GB drive and a 1080p camera. It weighs 2.7 pounds and comes in Indigo, Blush, Citrus and Silver. In its review, Tom's Guide said no other laptop comes close for what you get at the price.",
+        "This is the Mac for a student, a grandparent, or a household that wants one simple laptop for email, documents, video calls and streaming. Skip it if you keep dozens of browser tabs and big apps open at once, or edit photos and video often. With 8GB of memory it will slow down under that load, and the MacBook Air with 16GB, also in this sale, is the better long-term buy.",
+        "Check before you order: the 256GB model has no Touch ID, which Tom's Guide says comes with the 512GB version. Confirm the storage size and color on the product page, since each can change the price. Make sure it ships from and is sold by Amazon.com, and read the delivery date for your ZIP code if it's a Christmas gift.",
+        "If a tablet would do the job, Best Buy has the 11-inch iPad Air with 256GB on sale too."
+      ],
+      "who_for": "A student or light user who wants a new Mac for email, documents, video calls and streaming.",
+      "skip_if": "You keep many apps and tabs open or edit photos and video; 8GB of memory will hold you back.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon",
+        "ipad-air-11-m4-256gb-bestbuy",
+        "apple-airpods-pro-3-walmart-dec17"
+      ]
+    },
+    {
+      "id": "apple-mac-mini-m6-amazon",
+      "title": "Apple Mac mini (M6, 16GB, 256GB)",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB",
+      "category": "tech",
+      "blurb": "Apple's small desktop with the new M6 chip and 16GB of memory is marked down in Amazon's Super Saturday sale. Tom's Guide calls it the best compact Mac desktop you can buy; you supply the screen, keyboard and mouse.",
+      "label": "Super Saturday",
+      "added": "2026-12-19",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://9to5toys.com/2026/12/19/super-saturday-now-live-amazon-last-sale-year/"
+    },
+    {
+      "id": "nespresso-vertuo-pop-plus-deluxe-amazon",
+      "title": "Nespresso Vertuo Pop+ Deluxe Coffee and Espresso Maker",
+      "short_name": "Nespresso Vertuo Pop+",
+      "hook": "Deluxe Pod Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Nespresso+Vertuo+Pop%2B+Deluxe+Coffee+and+Espresso+Maker",
+      "category": "home",
+      "blurb": "The Deluxe version of Nespresso's compact pod machine, with a bigger water tank and chrome trim, is marked down at Amazon this weekend. It brews five cup sizes, from espresso to a full mug, at one touch.",
+      "label": "Gift idea",
+      "featured": true,
+      "added": "2026-12-19",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "source": "https://www.tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026",
+      "write_up": [
+        "Two outlets we trust list the Nespresso Vertuo Pop+ Deluxe as an Amazon deal for Super Saturday weekend. Tom's Guide has it in today's roundup and says it is hard to pass up, and NBC Select listed it on December 18, noting that Amazon's price was lower than Best Buy's for the same machine. We could not open Amazon's page ourselves, so this deal rests on those two reports. Amazon's sale runs through Sunday, December 20.",
+        "The Pop+ is Nespresso's small Vertuo machine. You drop in a pod, press one button, and it brews one of five cup sizes; NBC Select says that includes espresso and iced coffee and that it heats up in about 30 seconds. The Deluxe version adds chrome accents and a larger water tank than the standard Pop+, so you refill it less often. Tom's Guide adds that it connects over Wi-Fi and Bluetooth to keep its software current.",
+        "It's a good gift for someone who wants a quick, tidy cup without learning to make espresso, and for small kitchens. Skip it if the person drinks several cups a day and would mind the running cost: Vertuo machines only take Nespresso's Vertuo pods, which cost more per cup than ground coffee. It also doesn't steam milk.",
+        "Before you buy, check that the listing says Pop+ Deluxe, since the plain Pop and Pop+ are different machines. Check the color, whether a pod sampler is included, and that it is sold by Amazon.com or by Nespresso's own store. Read the delivery date if it needs to arrive by Christmas.",
+        "For a household that drinks coffee by the pot, the Ninja DualBrew Pro doorbuster at Best Buy brews both pods and a full carafe, and Walmart has the Keurig K-Duo Essentials on a Rollback."
+      ],
+      "who_for": "Someone who wants a quick cup of coffee or espresso at one touch, especially in a small kitchen.",
+      "skip_if": "They drink several cups a day and would mind the price of pods, or want steamed-milk drinks.",
+      "related": [
+        "ninja-dualbrew-pro-cfp305-bestbuy",
+        "keurig-k-duo-essentials-walmart-dec17",
+        "ninja-slushi-fs300-walmart-dec17"
+      ]
+    },
+    {
+      "id": "theragun-relief-amazon",
+      "title": "Therabody Theragun Relief Massage Gun",
+      "short_name": "Theragun Relief",
+      "hook": "Simple Massage Gun Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Therabody+Theragun+Relief+Massage+Gun",
+      "category": "beauty",
+      "blurb": "Therabody's simplest massage gun, with three speeds and three attachments, is marked down in Theragun's own Amazon store. An easy gift for sore shoulders, runners and anyone who sits all day.",
+      "label": "Gift idea",
+      "added": "2026-12-19",
+      "expires": "2026-12-22",
+      "event": "holiday-gifts",
+      "source": "https://9to5toys.com/2026/12/18/theragun-relief-massage-gun/",
+      "write_up": [
+        "The Theragun Relief is the entry model in Therabody's line of massage guns, and it is on sale at Amazon ahead of Christmas. 9to5Toys reported the deal on December 18 from Theragun's official Amazon storefront, in three colors, and said that in the past year the price has been lower only during one short Lightning deal over Black Friday weekend. NBC Select listed the same deal on December 18 and found matching prices at Best Buy and at Therabody's own site. We could not open Amazon's page ourselves, so this rests on those two reports.",
+        "It is a simple tool. NBC Select describes three speed settings and up to 2,400 percussions per minute. 9to5Toys notes the triangular grip, which lets you hold it at different angles, and the three attachments in the box: a dampener for tender spots, a standard ball for general use and a thumb for the lower back.",
+        "It suits someone with everyday aches, a new runner or gym-goer, or a parent who would never buy one for themselves. Skip it for a serious athlete who wants deeper pressure, more speeds or app-guided routines; Therabody's Prime and Pro models are built for that and cost more.",
+        "Before you buy, check that the seller is Theragun's or Therabody's own store, or Amazon.com, because massage guns attract look-alike listings. Confirm the color, since not every color is always in the deal, and read the delivery date and the return window for gifts.",
+        "If you'd rather see it in person or pick it up today, NBC Select found the same deal at Best Buy. For another self-care gift on this site, the Nespresso Vertuo Pop+ Deluxe is in Amazon's weekend sale."
+      ],
+      "who_for": "Someone with everyday aches or a new workout habit who would enjoy a simple, well-made massage gun.",
+      "skip_if": "They are a serious athlete who wants deeper pressure, more speeds or app-guided routines.",
+      "related": [
+        "nespresso-vertuo-pop-plus-deluxe-amazon",
+        "beats-studio-pro-bestbuy-dec18",
+        "apple-watch-series-12-46mm-bestbuy"
+      ]
+    },
+    {
+      "id": "blink-outdoor-4-3cam-bestbuy",
+      "title": "Blink Outdoor 4 Wireless Security Camera, 3-Camera Kit with Sync Module Core",
+      "short_name": "Blink Outdoor 4 3-Pack",
+      "hook": "Three-Camera Kit",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-3-cameras-black/J39TLSR2CY/sku/6625859",
+      "category": "smart-home",
+      "blurb": "Three battery-powered Blink Outdoor 4 cameras with the Sync Module Core are a Best Buy Last Minute Deal at a fraction of the kit's comparable value. A cheap way to cover a front door, a back door and a driveway.",
+      "label": "Ends Dec 24",
+      "featured": true,
+      "added": "2026-12-19",
+      "expires": "2026-12-24",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-3-cameras-black/J39TLSR2CY/sku/6625859",
+      "price": 44.99,
+      "price_checked": "2026-12-19",
+      "write_up": [
+        "Best Buy has the three-camera Blink Outdoor 4 kit at $44.99 this morning, marked as a Last Minute Deal against a comparable value of $189.99 on the same page. That works out to about $15 a camera, with the Sync Module Core included. Best Buy's banner says its Last-Minute Savings end December 24, with limited quantities and no rainchecks, so it may sell out sooner. NBC Select listed the same kit at the same price on December 18.",
+        "Blink is Amazon's budget camera brand. The Outdoor 4 is wireless and runs on batteries that Blink says last up to two years, so there's no wiring to do. NBC Select notes 1080p video with infrared night vision, two-way audio for talking to a visitor or a delivery driver, and that the cameras work with Alexa devices.",
+        "This is for a homeowner or renter who wants to watch a front door, a back door and a driveway without paying for installation. Skip it if you want sharper video than 1080p or continuous recording, or if your home runs on Google or Apple gear, since Blink is built around Alexa.",
+        "Check a few things first. Saving and reviewing clips needs either a Blink subscription or local storage, and what the Sync Module Core supports is spelled out on the product page, so read that part before you count on free recording. The kit is black, and the page showed no marketplace seller this morning. Best Buy offered both pickup and shipping; check the dates for your ZIP code.",
+        "If you want a screen to view the cameras on, the Echo Show 8 is also a Best Buy Last Minute Deal and shows Blink feeds by voice."
+      ],
+      "who_for": "A homeowner or renter who wants to cover two or three doors with wire-free cameras for very little money.",
+      "skip_if": "You want sharper than 1080p video or round-the-clock recording, or your home runs on Google or Apple gear.",
+      "related": [
+        "amazon-echo-show-8-bestbuy-dec19",
+        "sonos-arc-ultra-bestbuy",
+        "apple-watch-series-12-46mm-bestbuy"
+      ]
+    },
+    {
+      "id": "amazon-echo-show-8-bestbuy-dec19",
+      "title": "Amazon Echo Show 8 (newest model), 8.7\" HD display, Graphite",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
+      "category": "smart-home",
+      "blurb": "The newest 8.7-inch Echo Show is back at $99.99 as a Best Buy Last Minute Deal, sold by Best Buy. A kitchen or bedside screen for timers, recipes, video calls and smart-home controls.",
+      "label": "Ends Dec 24",
+      "added": "2026-12-19",
+      "expires": "2026-12-24",
+      "event": "holiday-gifts",
+      "product": "amazon-echo-show-8-bestbuy",
+      "source": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
+      "price": 99.99,
+      "price_checked": "2026-12-19"
+    },
+    {
+      "id": "lego-pokemon-pikachu-training-house-bestbuy",
+      "title": "LEGO Pokémon SMART Play: Training House with Pikachu (72164)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/lego-pokemon-smart-play-training-house-with-pikachu-72164/JXPLL2WXZV",
+      "category": "toys",
+      "blurb": "The LEGO Pokémon SMART Play starter set with Pikachu is a Best Buy Last Minute Deal at $55.99, sold by Best Buy. 9to5Toys says some of Best Buy's LEGO prices end with the weekend.",
+      "label": "Gift idea",
+      "added": "2026-12-19",
+      "expires": "2026-12-20",
+      "event": "holiday-gifts",
+      "product": "lego-pokemon-pikachu-training-house-walmart",
+      "source": "https://www.bestbuy.com/product/lego-pokemon-smart-play-training-house-with-pikachu-72164/JXPLL2WXZV",
+      "price": 55.99,
+      "price_checked": "2026-12-19"
     }
   ]
 }

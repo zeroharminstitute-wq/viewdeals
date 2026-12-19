@@ -7,6 +7,105 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon/",
+   "url": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13-inch+M5+16GB+512GB&tag=viewdeals01-20",
+   "title": "Apple MacBook Air 13-inch (M5, 16GB, 512GB)",
+   "content_text": "Apple’s current 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is part of Amazon’s Super Saturday sale. It’s the Mac most people should buy, and 9to5Toys reports it can still arrive for the holiday.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
+   "url": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Nespresso+Vertuo+Pop%2B+Deluxe+Coffee+and+Espresso+Maker&tag=viewdeals01-20",
+   "title": "Nespresso Vertuo Pop+ Deluxe Coffee and Espresso Maker",
+   "content_text": "The Deluxe version of Nespresso’s compact pod machine, with a bigger water tank and chrome trim, is marked down at Amazon this weekend. It brews five cup sizes, from espresso to a full mug, at one touch.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/blink-outdoor-4-3cam-bestbuy/",
+   "url": "https://viewdeals.com/deals/blink-outdoor-4-3cam-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-3-cameras-black/J39TLSR2CY/sku/6625859",
+   "title": "Blink Outdoor 4 Wireless Security Camera, 3-Camera Kit with Sync Module Core",
+   "content_text": "Three battery-powered Blink Outdoor 4 cameras with the Sync Module Core are a Best Buy Last Minute Deal at a fraction of the kit’s comparable value. A cheap way to cover a front door, a back door and a driveway.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Smart Home"
+   ]
+  },
+  {
+   "id": "viewdeals-amazon-super-saturday-sale-2026",
+   "url": "https://www.amazon.com/deals?tag=viewdeals01-20",
+   "external_url": "https://www.amazon.com/deals?tag=viewdeals01-20",
+   "title": "Amazon Super Saturday and Super Sunday Sale",
+   "content_text": "Amazon’s last big sale before Christmas runs today and tomorrow, December 19 and 20, across electronics, toys, home, fashion and beauty. Look for the “Arrives before Christmas” note on each product page before you order.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Events"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-macbook-neo-256gb-amazon/",
+   "url": "https://viewdeals.com/deals/apple-macbook-neo-256gb-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+13-inch+256GB&tag=viewdeals01-20",
+   "title": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+   "content_text": "Apple’s least expensive laptop, the 13-inch MacBook Neo, is marked down in Amazon’s Super Saturday sale. A sensible first Mac for a student or for email, documents and streaming.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-apple-mac-mini-m6-amazon",
+   "url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB&tag=viewdeals01-20",
+   "external_url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB&tag=viewdeals01-20",
+   "title": "Apple Mac mini (M6, 16GB, 256GB)",
+   "content_text": "Apple’s small desktop with the new M6 chip and 16GB of memory is marked down in Amazon’s Super Saturday sale. Tom’s Guide calls it the best compact Mac desktop you can buy; you supply the screen, keyboard and mouse.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-lego-pokemon-pikachu-training-house-bestbuy",
+   "url": "https://www.bestbuy.com/product/lego-pokemon-smart-play-training-house-with-pikachu-72164/JXPLL2WXZV",
+   "external_url": "https://www.bestbuy.com/product/lego-pokemon-smart-play-training-house-with-pikachu-72164/JXPLL2WXZV",
+   "title": "LEGO Pokémon SMART Play: Training House with Pikachu (72164)",
+   "content_text": "The LEGO Pokémon SMART Play starter set with Pikachu is a Best Buy Last Minute Deal at $55.99, sold by Best Buy. 9to5Toys says some of Best Buy’s LEGO prices end with the weekend.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/theragun-relief-amazon/",
+   "url": "https://viewdeals.com/deals/theragun-relief-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Therabody+Theragun+Relief+Massage+Gun&tag=viewdeals01-20",
+   "title": "Therabody Theragun Relief Massage Gun",
+   "content_text": "Therabody’s simplest massage gun, with three speeds and three attachments, is marked down in Theragun’s own Amazon store. An easy gift for sore shoulders, runners and anyone who sits all day.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Beauty"
+   ]
+  },
+  {
+   "id": "viewdeals-amazon-echo-show-8-bestbuy-dec19",
+   "url": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
+   "external_url": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
+   "title": "Amazon Echo Show 8 (newest model), 8.7” HD display, Graphite",
+   "content_text": "The newest 8.7-inch Echo Show is back at $99.99 as a Best Buy Last Minute Deal, sold by Best Buy. A kitchen or bedside screen for timers, recipes, video calls and smart-home controls.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Smart Home"
+   ]
+  },
+  {
    "id": "https://viewdeals.com/deals/beats-studio-pro-bestbuy-dec18/",
    "url": "https://viewdeals.com/deals/beats-studio-pro-bestbuy-dec18/",
    "external_url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-black/JJ8ZHR9K2T",
@@ -117,17 +216,6 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/sonos-arc-ultra-bestbuy/",
-   "url": "https://viewdeals.com/deals/sonos-arc-ultra-bestbuy/",
-   "external_url": "https://www.bestbuy.com/product/sonos-arc-ultra-9-1-4-channel-smart-soundbar-with-dolby-atmos-black/J39H373F2S",
-   "title": "Sonos Arc Ultra 9.1.4 Channel Smart Soundbar with Dolby Atmos - Black",
-   "content_text": "Sonos’s top soundbar is marked down at Best Buy, sold by Best Buy. One bar handles Dolby Atmos and can grow into a full surround setup with a Sonos sub and rear speakers later.",
-   "date_published": "2026-12-16T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/toniebox-2-bluey-walmart-dec16/",
    "url": "https://viewdeals.com/deals/toniebox-2-bluey-walmart-dec16/",
    "external_url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
@@ -147,6 +235,17 @@
    "date_published": "2026-12-16T06:00:00Z",
    "tags": [
     "Toys"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/sonos-arc-ultra-bestbuy/",
+   "url": "https://viewdeals.com/deals/sonos-arc-ultra-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/sonos-arc-ultra-9-1-4-channel-smart-soundbar-with-dolby-atmos-black/J39H373F2S",
+   "title": "Sonos Arc Ultra 9.1.4 Channel Smart Soundbar with Dolby Atmos - Black",
+   "content_text": "Sonos’s top soundbar is marked down at Best Buy, sold by Best Buy. One bar handles Dolby Atmos and can grow into a full surround setup with a Sonos sub and rear speakers later.",
+   "date_published": "2026-12-16T06:00:00Z",
+   "tags": [
+    "Tech"
    ]
   }
  ]

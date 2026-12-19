@@ -55,6 +55,12 @@
           "retailer": "bestbuy",
           "price": 99.99,
           "deal": "amazon-echo-show-8-bestbuy"
+        },
+        {
+          "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 99.99,
+          "deal": "amazon-echo-show-8-bestbuy-dec19"
         }
       ]
     },
@@ -153,6 +159,12 @@
           "retailer": "bestbuy",
           "price": 379.0,
           "deal": "apple-watch-series-12-46mm-bestbuy"
+        },
+        {
+          "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 379,
+          "deal": "apple-watch-series-12-46mm-bestbuy"
         }
       ]
     },
@@ -220,6 +232,12 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "beats-studio-pro-bestbuy-dec18"
+        },
+        {
+          "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "beats-studio-pro-bestbuy-dec18"
         }
       ]
     },
@@ -249,6 +267,17 @@
           "retailer": "bestbuy",
           "price": 79.99,
           "deal": "bissell-little-green-mini-bestbuy"
+        }
+      ]
+    },
+    "blink-outdoor-4-3cam-bestbuy": {
+      "title": "Blink Outdoor 4 3-Pack",
+      "points": [
+        {
+          "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 44.99,
+          "deal": "blink-outdoor-4-3cam-bestbuy"
         }
       ]
     },
@@ -419,6 +448,12 @@
           "retailer": "bestbuy",
           "price": 749.0,
           "deal": "ipad-air-11-m4-256gb-bestbuy"
+        },
+        {
+          "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 749,
+          "deal": "ipad-air-11-m4-256gb-bestbuy"
         }
       ]
     },
@@ -569,6 +604,17 @@
           "retailer": "target",
           "price": 299.99,
           "deal": "kitchenaid-ksm55-target-dec"
+        }
+      ]
+    },
+    "lego-pokemon-pikachu-training-house-walmart": {
+      "title": "LEGO Pokémon SMART Play: Training House with Pikachu (72164)",
+      "points": [
+        {
+          "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 55.99,
+          "deal": "lego-pokemon-pikachu-training-house-bestbuy"
         }
       ]
     },
@@ -791,6 +837,12 @@
       "points": [
         {
           "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
+        },
+        {
+          "date": "2026-12-19",
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
@@ -1197,6 +1249,12 @@
         },
         {
           "date": "2026-12-18",
+          "retailer": "bestbuy",
+          "price": 849,
+          "deal": "sonos-arc-ultra-bestbuy"
+        },
+        {
+          "date": "2026-12-19",
           "retailer": "bestbuy",
           "price": 849,
           "deal": "sonos-arc-ultra-bestbuy"
