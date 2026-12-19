@@ -3066,6 +3066,46 @@
       "source": "https://www.target.com/c/top-deals/-/N-4xw74",
       "price": 134.99,
       "price_checked": "2026-12-18"
+    },
+    {
+      "id": "dell-15-dc15250-i5-walmart",
+      "title": "Dell 15 DC15250 15.6\" FHD Touchscreen Laptop, Core i5-1334U, 8GB, 512GB SSD",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296",
+      "category": "tech",
+      "blurb": "A Dell 15 with a touchscreen and a roomy 512GB SSD, sold and shipped by Walmart on Rollback. A sensible family or student laptop for browsing, schoolwork and streaming; 8GB of memory means it isn't meant for heavy multitasking.",
+      "label": "Rollback",
+      "added": "2026-12-15",
+      "expires": "2026-12-18",
+      "source": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296"
+    },
+    {
+      "id": "asus-zenbook-14-oled-x1-16gb-bestbuy",
+      "title": "ASUS Zenbook 14 2K OLED Laptop, Snapdragon X1-26-100, 16GB, 256GB (2026)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/asus-zenbook-14-14-2k-oled-laptop-snapdragon-x1-26-100-2026-16gb-memory-256gb-storage-copilot-pc-arctic-blue/JJGHGS6HW6/sku/6683775",
+      "category": "tech",
+      "blurb": "Today's Best Buy Deal of the Day: a 2026 Zenbook 14 with an OLED screen and 16GB of memory, sold by Best Buy. A light, long-running everyday laptop; note the 256GB drive is small if you keep lots of files.",
+      "label": "Today only",
+      "added": "2026-12-18",
+      "expires": "2026-12-18",
+      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
+      "price": 549.99,
+      "price_checked": "2026-12-18"
+    },
+    {
+      "id": "surface-pro-x-plus-16gb-keyboard-bestbuy",
+      "title": "Microsoft Surface Pro Copilot+ PC 13\" Snapdragon X Plus, 16GB, 512GB, with Keyboard",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/microsoft-surface-pro-copilot-pc-13-touchscreen-snapdragon-x-plus-16gb-memory-512gb-ssd-device-with-keyboard-black/JJGXPX4J4G/sku/6690400",
+      "category": "tech",
+      "blurb": "A Best Buy Deal of the Day bundle: Surface Pro with 16GB and 512GB plus the keyboard, which is usually sold separately, sold by Best Buy. A tablet that works as a full Windows laptop.",
+      "label": "Today only",
+      "added": "2026-12-18",
+      "expires": "2026-12-18",
+      "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
+      "price": 949.99,
+      "price_checked": "2026-12-18"
     }
   ]
 }
