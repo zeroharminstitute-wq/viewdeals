@@ -7,6 +7,105 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
+   "url": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Apple+AirPods+5&tag=viewdeals01-20",
+   "title": "Apple AirPods 5 with Active Noise Cancellation",
+   "content_text": "Apple’s newest standard AirPods, with noise cancelling, are back in stock and marked down at Amazon for the last sale weekend before Christmas. An easy gift for anyone with an iPhone.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/tcl-50-m8lf-bestbuy/",
+   "url": "https://viewdeals.com/deals/tcl-50-m8lf-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/tcl-50-class-m8lf-series-4k-uhd-hdr-mini-led-smart-tv-with-fire-tv-2026/J36QYTHZT7/sku/6684148",
+   "title": "TCL 50” Class M8LF Series 4K Mini LED Smart TV with Fire TV (2026)",
+   "content_text": "A 2026 mini-LED TV at a small-TV price: Best Buy’s doorbuster on the 50-inch TCL M8LF runs through Christmas Eve. A strong pick for a bedroom, dorm or second room.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/amazon-echo-time-amazon/",
+   "url": "https://viewdeals.com/deals/amazon-echo-time-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Echo+Time&tag=viewdeals01-20",
+   "title": "Amazon Echo Time Smart Alarm Clock with Alexa+",
+   "content_text": "Amazon’s new nightstand Echo has a small round touchscreen, no camera, and a smart alarm that tries to wake you during lighter sleep. It is part of Amazon’s last big sale before Christmas.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Smart Home"
+   ]
+  },
+  {
+   "id": "viewdeals-jbl-clip-5-bestbuy",
+   "url": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
+   "external_url": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
+   "title": "JBL Clip 5 Portable Bluetooth Speaker, Black",
+   "content_text": "JBL’s clip-on speaker is waterproof, small enough for a backpack strap, and $30 off at Best Buy. A safe stocking-stuffer pick for teens and adults alike.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-nex-playground-bestbuy-dec20",
+   "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
+   "external_url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
+   "title": "Nex Playground Interactive Game System, 64 GB",
+   "content_text": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/google-nest-learning-thermostat-4-bestbuy/",
+   "url": "https://viewdeals.com/deals/google-nest-learning-thermostat-4-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/google-nest-learning-thermostat-4th-gen-with-nest-temperature-sensor-2nd-gen-polished-obsidian/JJ8T5CCSRJ/sku/6587626",
+   "title": "Google Nest Learning Thermostat (4th gen) with Nest Temperature Sensor (2nd gen), Polished Obsidian",
+   "content_text": "Google’s newest Nest Learning Thermostat, bundled with a room temperature sensor, is a Best Buy Last Minute Deal. A practical upgrade for anyone heating a home through January.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Smart Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/ninja-foodi-dz950-bestbuy/",
+   "url": "https://viewdeals.com/deals/ninja-foodi-dz950-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/ninja-foodi-air-fryer-10-qt-2-dualzone-baskets-4-in-1-smart-finish-cook-2-foods-at-once-black/JXJVXL2PXW",
+   "title": "Ninja Foodi 10-Qt 4-in-1 Air Fryer with 2 DualZone Baskets (DZ950)",
+   "content_text": "Ninja’s big two-basket air fryer cooks a main and a side at once and finishes them together. Best Buy has it as a Last Minute Deal through Christmas Eve.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-sony-ult-tower-10-bestbuy",
+   "url": "https://www.bestbuy.com/product/sony-ult-tower-10-party-speaker-with-wireless-microphone-black/J7XSRH5SY2",
+   "external_url": "https://www.bestbuy.com/product/sony-ult-tower-10-party-speaker-with-wireless-microphone-black/J7XSRH5SY2",
+   "title": "Sony ULT TOWER 10 Party Speaker with Wireless Microphone",
+   "content_text": "Sony’s big party speaker comes with a wireless mic for karaoke, and Best Buy has it as a Last Minute Deal well under its comparable value. Built for basements and backyard parties, not bookshelves.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-shark-powerdetect-speed-ia1121-bestbuy",
+   "url": "https://www.bestbuy.com/product/shark-powerdetect-speed-cordless-stick-vacuum-cleaner-hepa-filtration-60-min-runtime-ia1121-ivory/JXJVXL847Y",
+   "external_url": "https://www.bestbuy.com/product/shark-powerdetect-speed-cordless-stick-vacuum-cleaner-hepa-filtration-60-min-runtime-ia1121-ivory/JXJVXL847Y",
+   "title": "Shark PowerDetect Speed Cordless Stick Vacuum, IA1121, Ivory",
+   "content_text": "A cordless Shark stick vacuum with HEPA filtration and up to an hour of runtime, as a Best Buy Last Minute Deal at well under its comparable value. Handy before the holiday guests arrive.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
    "id": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon/",
    "url": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon/",
    "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13-inch+M5+16GB+512GB&tag=viewdeals01-20",
@@ -15,17 +114,6 @@
    "date_published": "2026-12-19T06:00:00Z",
    "tags": [
     "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
-   "url": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Nespresso+Vertuo+Pop%2B+Deluxe+Coffee+and+Espresso+Maker&tag=viewdeals01-20",
-   "title": "Nespresso Vertuo Pop+ Deluxe Coffee and Espresso Maker",
-   "content_text": "The Deluxe version of Nespresso’s compact pod machine, with a bigger water tank and chrome trim, is marked down at Amazon this weekend. It brews five cup sizes, from espresso to a full mug, at one touch.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Home"
    ]
   },
   {
@@ -70,6 +158,17 @@
    "date_published": "2026-12-19T06:00:00Z",
    "tags": [
     "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
+   "url": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Nespresso+Vertuo+Pop%2B+Deluxe+Coffee+and+Espresso+Maker&tag=viewdeals01-20",
+   "title": "Nespresso Vertuo Pop+ Deluxe Coffee and Espresso Maker",
+   "content_text": "The Deluxe version of Nespresso’s compact pod machine, with a bigger water tank and chrome trim, is marked down at Amazon this weekend. It brews five cup sizes, from espresso to a full mug, at one touch.",
+   "date_published": "2026-12-19T06:00:00Z",
+   "tags": [
+    "Home"
    ]
   },
   {

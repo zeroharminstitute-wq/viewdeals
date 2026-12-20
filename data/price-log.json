@@ -61,6 +61,12 @@
           "retailer": "bestbuy",
           "price": 99.99,
           "deal": "amazon-echo-show-8-bestbuy-dec19"
+        },
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 99.99,
+          "deal": "amazon-echo-show-8-bestbuy-dec19"
         }
       ]
     },
@@ -162,6 +168,12 @@
         },
         {
           "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 379,
+          "deal": "apple-watch-series-12-46mm-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
           "retailer": "bestbuy",
           "price": 379,
           "deal": "apple-watch-series-12-46mm-bestbuy"
@@ -275,6 +287,12 @@
       "points": [
         {
           "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 44.99,
+          "deal": "blink-outdoor-4-3cam-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
           "retailer": "bestbuy",
           "price": 44.99,
           "deal": "blink-outdoor-4-3cam-bestbuy"
@@ -406,6 +424,17 @@
         }
       ]
     },
+    "google-nest-learning-thermostat-4-bestbuy": {
+      "title": "Nest Learning Thermostat",
+      "points": [
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy"
+        }
+      ]
+    },
     "google-nest-wifi-pro-bestbuy": {
       "title": "Google Nest Wifi Pro 6E Mesh Router, 1-Pack (Snow)",
       "points": [
@@ -451,6 +480,12 @@
         },
         {
           "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 749,
+          "deal": "ipad-air-11-m4-256gb-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
           "retailer": "bestbuy",
           "price": 749,
           "deal": "ipad-air-11-m4-256gb-bestbuy"
@@ -500,6 +535,17 @@
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy"
+        }
+      ]
+    },
+    "jbl-clip-5-bestbuy": {
+      "title": "JBL Clip 5 Portable Bluetooth Speaker, Black",
+      "points": [
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 49.95,
+          "deal": "jbl-clip-5-bestbuy"
         }
       ]
     },
@@ -612,6 +658,12 @@
       "points": [
         {
           "date": "2026-12-19",
+          "retailer": "bestbuy",
+          "price": 55.99,
+          "deal": "lego-pokemon-pikachu-training-house-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
           "retailer": "bestbuy",
           "price": 55.99,
           "deal": "lego-pokemon-pikachu-training-house-bestbuy"
@@ -771,6 +823,12 @@
           "retailer": "bestbuy",
           "price": 199,
           "deal": "nex-playground-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 239,
+          "deal": "nex-playground-bestbuy-dec20"
         }
       ]
     },
@@ -846,6 +904,23 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
+        }
+      ]
+    },
+    "ninja-foodi-dz950-bestbuy": {
+      "title": "Ninja DZ950 Air Fryer",
+      "points": [
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "ninja-foodi-dz950-bestbuy"
         }
       ]
     },
@@ -1221,6 +1296,17 @@
         }
       ]
     },
+    "shark-powerdetect-speed-ia1121-bestbuy": {
+      "title": "Shark PowerDetect Speed Cordless Stick Vacuum, IA1121, Ivory",
+      "points": [
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-powerdetect-speed-ia1121-bestbuy"
+        }
+      ]
+    },
     "skullcandy-crusher-evo-bestbuy": {
       "title": "Skullcandy Crusher Evo Over-the-Ear Wireless Headphones (Matte Black)",
       "points": [
@@ -1258,6 +1344,23 @@
           "retailer": "bestbuy",
           "price": 849,
           "deal": "sonos-arc-ultra-bestbuy"
+        },
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 849,
+          "deal": "sonos-arc-ultra-bestbuy"
+        }
+      ]
+    },
+    "sony-ult-tower-10-bestbuy": {
+      "title": "Sony ULT TOWER 10 Party Speaker with Wireless Microphone",
+      "points": [
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 749,
+          "deal": "sony-ult-tower-10-bestbuy"
         }
       ]
     },
@@ -1351,6 +1454,17 @@
           "retailer": "bestbuy",
           "price": 949.99,
           "deal": "surface-pro-x-plus-16gb-keyboard-bestbuy"
+        }
+      ]
+    },
+    "tcl-50-m8lf-bestbuy": {
+      "title": "TCL 50-Inch M8LF",
+      "points": [
+        {
+          "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 269.99,
+          "deal": "tcl-50-m8lf-bestbuy"
         }
       ]
     },
