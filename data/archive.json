@@ -3106,6 +3106,107 @@
       "source": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c?id=pcmcat248000050016",
       "price": 949.99,
       "price_checked": "2026-12-18"
+    },
+    {
+      "id": "apple-watch-se-3-40mm-walmart-dec16",
+      "product": "apple-watch-se-3-40mm-walmart",
+      "title": "Apple Watch SE 3 (GPS, 40mm) Starlight Aluminum Case with Sand Sport Band - S/M",
+      "short_name": "Apple Watch SE 3",
+      "hook": "First Smartwatch Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Apple-Watch-SE-3-GPS-40mm-Starlight-Aluminum-Case-with-Sand-Sport-Band-S-M/20954762345",
+      "category": "tech",
+      "blurb": "Walmart has the 40mm GPS Apple Watch SE 3 on Rollback, sold by Walmart.com. It's the cheapest way into a current Apple Watch, and it costs less here than at Best Buy today.",
+      "label": "Gift idea",
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals",
+      "write_up": [
+        "Walmart has the 40mm GPS Apple Watch SE 3 in Starlight with the Sand Sport Band (S/M) marked down today, sold by Walmart.com, with no end date shown. When we checked this morning it was the lower of the two big stores carrying this exact model, so Walmart is the place to buy it today. The retailer's page shows the current price.",
+        "The SE 3 is Apple's entry-level watch for the current year. Walmart's listing highlights health and fitness tracking, including sleep score and cycle tracking, Activity rings, and Siri. It lacks some of the extras on the Series 12, but for notifications, workouts and Apple Pay it covers what most people use.",
+        "It is a strong first Apple Watch for an iPhone owner, a teen, or someone who wants fitness tracking without paying Series prices. Skip it if the person uses Android, since Apple Watch needs an iPhone, or if they want the larger screen and added sensors of the Series 12, which is also on sale at Best Buy.",
+        "Before you buy, check the case size and band size: this listing is the 40mm case with the small/medium band, and the 44mm and cellular versions are separate options on the same page at different prices. Walmart's return window for Apple products is shorter than for many other items, so check the terms on the page before gifting."
+      ],
+      "who_for": "An iPhone owner who wants a first smartwatch for fitness, notifications and Apple Pay.",
+      "skip_if": "They use an Android phone, or want the bigger screen and extra sensors of the Series 12.",
+      "related": [
+        "apple-watch-series-12-42mm-bestbuy",
+        "apple-airpods-max-2-bestbuy",
+        "kindle-paperwhite-16gb-bestbuy-dec"
+      ]
+    },
+    {
+      "id": "toniebox-2-bluey-walmart-dec16",
+      "product": "toniebox-2-bluey-starter-set",
+      "title": "tonies Toniebox 2 Screen-Free Audio Player Starter Set with Bluey - Sky Blue",
+      "short_name": "Toniebox 2 Bluey Set",
+      "hook": "Screen-Free Kids Gift",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+      "category": "toys",
+      "blurb": "The Toniebox 2 starter set with a Bluey Tonie is back on Rollback at Walmart, sold by Walmart.com. Kids put a figure on the box to play stories and songs, with no screen involved.",
+      "label": "Gift idea",
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals",
+      "write_up": [
+        "Walmart has the Toniebox 2 Starter Set in Sky Blue with a Bluey Tonie marked down today, sold by Walmart.com. It is back at the same level as when the set was last on our site earlier this month, which suggests this is the usual low point rather than a one-off. The retailer's page shows the current price.",
+        "Toniebox 2 is a soft, kid-proof speaker: a child puts a Tonie figure on top and it plays the stories or songs linked to that figure, with no screen and no app needed once it is set up. Walmart's listing says this starter set includes the box, a Bluey Tonie and what you need to start listening, and describes the box as made for ages 1 to 12-plus.",
+        "It suits preschool and early-school kids who love Bluey, and parents who want something independent for quiet time or the car that isn't a tablet. Skip it if the child already has a first-generation Toniebox; their Tonies should still work, but the upgrade is less exciting than a few new figures.",
+        "Check the colour and bundle before you buy: Walmart groups several Toniebox 2 versions on one page, and some bundles cost more. Extra Tonies are sold separately and add up, so budget for one or two more. For a bigger toy under the tree, the Barbie DreamHouse and the LEGO Pokemon Umbreon vs Garchomp set are also on sale at Walmart."
+      ],
+      "who_for": "Bluey-loving kids around three to seven, and parents who want a screen-free audio player.",
+      "skip_if": "The child already has a Toniebox and would get more out of a few new Tonie figures.",
+      "related": [
+        "barbie-dreamhouse-jkg84-walmart",
+        "beyblade-x-sneak-attack-walmart",
+        "huffy-spider-man-16-bike-walmart"
+      ]
+    },
+    {
+      "id": "beyblade-x-sneak-attack-walmart",
+      "title": "Beyblade X Sneak Attack Battle Set with Beystadium, 2 Tops and 2 Launchers",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Beyblade-X-Sneak-Attack-Battle-Set-with-Beystadium-2-Tops-2-Launchers-Yellow-and-Green-Ages-8-and-up/18839256368",
+      "category": "toys",
+      "blurb": "A complete two-player Beyblade X set on Rollback at Walmart, sold by Walmart.com: stadium, two tops and two launchers. An easy stocking-adjacent gift for kids eight and up.",
+      "label": "Gift idea",
+      "added": "2026-12-16",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "beats-studio-pro-bestbuy-dec18",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Black)",
+      "short_name": "Beats Studio Pro",
+      "hook": "ANC Headphones Gift Deal",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-black/JJ8ZHR9K2T",
+      "category": "tech",
+      "blurb": "Beats' flagship over-ear noise-cancelling headphones are half their comparable value at Best Buy through December 20, sold by Best Buy. They pair quickly with both iPhone and Android and plug in over USB-C for wired listening.",
+      "label": "Ends tonight",
+      "added": "2026-12-18",
+      "expires": "2026-12-19",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
+      "price": 149.99,
+      "price_checked": "2026-12-19",
+      "write_up": [
+        "Best Buy has Beats Studio Pro in black (model MQTP3LL/A) at $149.99, against a comparable value of $299.99, and the page says the deal ends December 20, 2026. It's sold by Best Buy, which matters here because marketplace listings of Beats can be grey-market stock.",
+        "Studio Pro is Beats' top over-ear model. Best Buy's listing describes active noise cancelling with a transparency mode, Personalized Spatial Audio with head tracking, one-touch pairing with both Apple and Android phones, and three ways to connect: Bluetooth, USB-C audio and a 3.5mm cable. Battery life is rated at up to 40 hours with noise cancelling off, by Apple's own testing.",
+        "They're a good fit for a commuter or student who wants recognisable, comfortable noise-cancelling headphones and switches between phones and a laptop. Skip them if noise cancelling is the top priority and the budget stretches further; Sony's WH-1000XM6, also in Best Buy's top deals today, is the model to compare before you decide.",
+        "Check the colour before checking out, since Best Buy prices finishes separately, and choose the new unit rather than open-box. Best Buy showed several free gifts attached to this offer this morning; read those terms on the page, along with its holiday return window. For earbuds instead, AirPods Pro 3 are on sale at Walmart."
+      ],
+      "who_for": "A commuter or student who wants comfortable noise-cancelling headphones that work with iPhone and Android alike.",
+      "skip_if": "Maximum noise cancelling for flights matters more than the lower price.",
+      "related": [
+        "apple-airpods-pro-3-walmart-dec17",
+        "sonos-arc-ultra-bestbuy",
+        "ipad-air-11-m4-256gb-bestbuy"
+      ]
     }
   ]
 }
