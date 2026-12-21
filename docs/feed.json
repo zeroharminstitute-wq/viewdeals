@@ -7,12 +7,78 @@
  "language": "en-US",
  "items": [
   {
-   "id": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
-   "url": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Apple+AirPods+5&tag=viewdeals01-20",
-   "title": "Apple AirPods 5 with Active Noise Cancellation",
-   "content_text": "Apple’s newest standard AirPods, with noise cancelling, are back in stock and marked down at Amazon for the last sale weekend before Christmas. An easy gift for anyone with an iPhone.",
-   "date_published": "2026-12-20T06:00:00Z",
+   "id": "https://viewdeals.com/deals/amazon-kindle-16gb-2026-amazon/",
+   "url": "https://viewdeals.com/deals/amazon-kindle-16gb-2026-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Kindle+16GB+2026&tag=viewdeals01-20",
+   "title": "Amazon Kindle 16GB (2026 release)",
+   "content_text": "The newest basic Kindle is on sale in Amazon’s holiday device deals. It’s lighter and thinner than the last one, and the cheapest way to give someone a proper e-reader this Christmas.",
+   "date_published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/breville-barista-express-bestbuy/",
+   "url": "https://viewdeals.com/deals/breville-barista-express-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/breville-the-barista-express-espresso-machine-with-15-bars-of-pressure-milk-frother-and-integrated-grinder-stainless-steel/J72668V6ZR",
+   "title": "Breville Barista Express Espresso Machine with Integrated Grinder - Stainless Steel",
+   "content_text": "Breville’s long-running Barista Express, with a burr grinder, steam wand and pressure gauge in one machine, is a Best Buy Last Minute Deal through Christmas Eve, sold by Best Buy.",
+   "date_published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/amazon-fire-tv-stick-4k-2026-dec21/",
+   "url": "https://viewdeals.com/deals/amazon-fire-tv-stick-4k-2026-dec21/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+4K+2026&tag=viewdeals01-20",
+   "title": "Amazon Fire TV Stick 4K (2026 release)",
+   "content_text": "Amazon’s newest 4K streaming stick is back on sale in its holiday device deals. It’s an easy way to put 4K streaming on an older TV, with a redesigned remote.",
+   "date_published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon-dec21/",
+   "url": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon-dec21/",
+   "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13+inch+M5+16GB+512GB&tag=viewdeals01-20",
+   "title": "Apple MacBook Air 13-inch, M5 chip, 16GB memory, 512GB SSD",
+   "content_text": "Apple’s 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is still on sale at Amazon after the weekend sale ended. It’s the laptop Tom’s Guide calls the one to get for most people.",
+   "date_published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/philips-oneblade-360-pro-qp6552-bestbuy/",
+   "url": "https://viewdeals.com/deals/philips-oneblade-360-pro-qp6552-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/philips-norelco-oneblade-360-pro-hybrid-face-body-electric-trimmer-qp6552-70-black/J79GGJ97YZ",
+   "title": "Philips Norelco OneBlade 360 Pro Hybrid Face & Body Trimmer QP6552/70",
+   "content_text": "The Pro version of Philips Norelco’s OneBlade 360, with a 20-setting comb, is a Best Buy Last Minute Deal, sold by Best Buy. One tool trims, edges and shaves, which makes it an easy gift.",
+   "date_published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Beauty"
+   ]
+  },
+  {
+   "id": "viewdeals-theraface-mask-glo-bestbuy",
+   "url": "https://www.bestbuy.com/product/therabody-theraface-mask-glo-clinically-proven-led-skincare-mask-with-504-leds-for-radiant-skin-white/J39H4883S5",
+   "external_url": "https://www.bestbuy.com/product/therabody-theraface-mask-glo-clinically-proven-led-skincare-mask-with-504-leds-for-radiant-skin-white/J39H4883S5",
+   "title": "Therabody TheraFace Mask Glo LED Skincare Mask - White",
+   "content_text": "Therabody’s cordless LED face mask, with red, red-plus-infrared and blue light modes and a built-in scalp massage, is marked down at Best Buy and sold by Best Buy. It’s a splurge gift for a skincare fan.",
+   "date_published": "2026-12-21T06:00:00Z",
+   "tags": [
+    "Beauty"
+   ]
+  },
+  {
+   "id": "viewdeals-apple-airtag-4-pack-2026-bestbuy",
+   "url": "https://www.bestbuy.com/product/apple-airtag-4-pack-2nd-generation-2026-white/JJGCQLTTF3",
+   "external_url": "https://www.bestbuy.com/product/apple-airtag-4-pack-2nd-generation-2026-white/JJGCQLTTF3",
+   "title": "Apple AirTag 4 pack (2nd generation, 2026) - White",
+   "content_text": "A four-pack of Apple’s second-generation AirTags is a Best Buy Last Minute Deal, sold by Best Buy. The new tags have a louder speaker and longer range, and four is enough for keys, a bag, a wallet and a suitcase.",
+   "date_published": "2026-12-21T06:00:00Z",
    "tags": [
     "Tech"
    ]
@@ -23,6 +89,17 @@
    "external_url": "https://www.bestbuy.com/product/tcl-50-class-m8lf-series-4k-uhd-hdr-mini-led-smart-tv-with-fire-tv-2026/J36QYTHZT7/sku/6684148",
    "title": "TCL 50” Class M8LF Series 4K Mini LED Smart TV with Fire TV (2026)",
    "content_text": "A 2026 mini-LED TV at a small-TV price: Best Buy’s doorbuster on the 50-inch TCL M8LF runs through Christmas Eve. A strong pick for a bedroom, dorm or second room.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
+   "url": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Apple+AirPods+5&tag=viewdeals01-20",
+   "title": "Apple AirPods 5 with Active Noise Cancellation",
+   "content_text": "Apple’s newest standard AirPods, with noise cancelling, are back in stock and marked down at Amazon for the last sale weekend before Christmas. An easy gift for anyone with an iPhone.",
    "date_published": "2026-12-20T06:00:00Z",
    "tags": [
     "Tech"
@@ -106,17 +183,6 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon/",
-   "url": "https://viewdeals.com/deals/apple-macbook-air-13-m5-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13-inch+M5+16GB+512GB&tag=viewdeals01-20",
-   "title": "Apple MacBook Air 13-inch (M5, 16GB, 512GB)",
-   "content_text": "Apple’s current 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is part of Amazon’s Super Saturday sale. It’s the Mac most people should buy, and 9to5Toys reports it can still arrive for the holiday.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/blink-outdoor-4-3cam-bestbuy/",
    "url": "https://viewdeals.com/deals/blink-outdoor-4-3cam-bestbuy/",
    "external_url": "https://www.bestbuy.com/product/blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-3-cameras-black/J39TLSR2CY/sku/6625859",
@@ -125,61 +191,6 @@
    "date_published": "2026-12-19T06:00:00Z",
    "tags": [
     "Smart Home"
-   ]
-  },
-  {
-   "id": "viewdeals-amazon-super-saturday-sale-2026",
-   "url": "https://www.amazon.com/deals?tag=viewdeals01-20",
-   "external_url": "https://www.amazon.com/deals?tag=viewdeals01-20",
-   "title": "Amazon Super Saturday and Super Sunday Sale",
-   "content_text": "Amazon’s last big sale before Christmas runs today and tomorrow, December 19 and 20, across electronics, toys, home, fashion and beauty. Look for the “Arrives before Christmas” note on each product page before you order.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Events"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/apple-macbook-neo-256gb-amazon/",
-   "url": "https://viewdeals.com/deals/apple-macbook-neo-256gb-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+13-inch+256GB&tag=viewdeals01-20",
-   "title": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
-   "content_text": "Apple’s least expensive laptop, the 13-inch MacBook Neo, is marked down in Amazon’s Super Saturday sale. A sensible first Mac for a student or for email, documents and streaming.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "viewdeals-apple-mac-mini-m6-amazon",
-   "url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB&tag=viewdeals01-20",
-   "external_url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB&tag=viewdeals01-20",
-   "title": "Apple Mac mini (M6, 16GB, 256GB)",
-   "content_text": "Apple’s small desktop with the new M6 chip and 16GB of memory is marked down in Amazon’s Super Saturday sale. Tom’s Guide calls it the best compact Mac desktop you can buy; you supply the screen, keyboard and mouse.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
-   "url": "https://viewdeals.com/deals/nespresso-vertuo-pop-plus-deluxe-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Nespresso+Vertuo+Pop%2B+Deluxe+Coffee+and+Espresso+Maker&tag=viewdeals01-20",
-   "title": "Nespresso Vertuo Pop+ Deluxe Coffee and Espresso Maker",
-   "content_text": "The Deluxe version of Nespresso’s compact pod machine, with a bigger water tank and chrome trim, is marked down at Amazon this weekend. It brews five cup sizes, from espresso to a full mug, at one touch.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "viewdeals-lego-pokemon-pikachu-training-house-bestbuy",
-   "url": "https://www.bestbuy.com/product/lego-pokemon-smart-play-training-house-with-pikachu-72164/JXPLL2WXZV",
-   "external_url": "https://www.bestbuy.com/product/lego-pokemon-smart-play-training-house-with-pikachu-72164/JXPLL2WXZV",
-   "title": "LEGO Pokémon SMART Play: Training House with Pikachu (72164)",
-   "content_text": "The LEGO Pokémon SMART Play starter set with Pikachu is a Best Buy Last Minute Deal at $55.99, sold by Best Buy. 9to5Toys says some of Best Buy’s LEGO prices end with the weekend.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Toys"
    ]
   },
   {
@@ -235,61 +246,6 @@
    "date_published": "2026-12-18T06:00:00Z",
    "tags": [
     "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/apple-airpods-pro-3-walmart-dec17/",
-   "url": "https://viewdeals.com/deals/apple-airpods-pro-3-walmart-dec17/",
-   "external_url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-   "title": "Apple AirPods Pro 3",
-   "content_text": "Walmart has AirPods Pro 3 on sale again, sold by Walmart.com. For an iPhone owner they’re the safest earbud gift on the list.",
-   "date_published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/ninja-slushi-fs300-walmart-dec17/",
-   "url": "https://viewdeals.com/deals/ninja-slushi-fs300-walmart-dec17/",
-   "external_url": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
-   "title": "Ninja SLUSHi 72-Oz Frozen Drink Machine FS300",
-   "content_text": "The Ninja SLUSHi is back on Rollback at Walmart, sold by Walmart.com. It makes slushies and frozen drinks from whatever you pour in, which makes it a fun gift for a host or a house full of teens.",
-   "date_published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/razor-mx650-dirt-rocket-walmart-dec17/",
-   "url": "https://viewdeals.com/deals/razor-mx650-dirt-rocket-walmart-dec17/",
-   "external_url": "https://www.walmart.com/ip/Razor-Dirt-Rocket-MX650-36V-Electric-Powered-Dirt-Bike-up-to-17-mph-Ride-On-for-Teens-Adults/355721902",
-   "title": "Razor Dirt Rocket MX650 36V Electric Dirt Bike",
-   "content_text": "Walmart has Razor’s MX650 electric dirt bike on Rollback, sold by Walmart.com. It’s a full-size teen ride-on that tops out around 17 mph, and it’s a big Christmas-morning gift for a kid who’s outgrown scooters.",
-   "date_published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "Outdoors"
-   ]
-  },
-  {
-   "id": "viewdeals-keurig-k-duo-essentials-walmart-dec17",
-   "url": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-   "external_url": "https://www.walmart.com/ip/Keurig-K-Duo-Essentials-Hot-Iced-Single-Serve-K-Cup-Pod-Coffee-Maker-Carafe-Black/5091952167",
-   "title": "Keurig K-Duo Essentials Hot & Iced Single Serve & Carafe Coffee Maker",
-   "content_text": "Walmart has the Keurig K-Duo Essentials on Rollback again. It brews a single pod cup or a full carafe, so it suits a household where one person wants a quick cup and guests want a pot.",
-   "date_published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "viewdeals-bissell-little-green-3369-walmart-dec17",
-   "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
-   "external_url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
-   "title": "BISSELL Little Green Portable Deep Cleaner 3369",
-   "content_text": "The BISSELL Little Green spot cleaner is on Rollback at Walmart, sold by Walmart.com. It’s the tool to have on hand before holiday guests spill wine on the couch or the dog tracks in the yard.",
-   "date_published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "Home"
    ]
   },
   {

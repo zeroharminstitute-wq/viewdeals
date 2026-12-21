@@ -1,0 +1,57 @@
+{
+  "slug": "gifts-for-new-homeowners-on-sale",
+  "title": "Gifts for New Homeowners That Are on Sale Now",
+  "kicker": "Gift guide",
+  "dek": "Seven practical gifts for someone with a new place: a coffee setup, a big air fryer, cameras, a smart thermostat and more. Each was on sale on the retailer's page or in two deal roundups on December 21.",
+  "author": "viewdeals-desk",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
+  "image": "assets/art/share-cat-home.svg",
+  "image_alt": "Illustration of household goods for the home department",
+  "meta_description": "Christmas gifts for new homeowners on sale now: an espresso machine, a two-basket air fryer, Blink cameras, a Nest thermostat and a Sonos soundbar.",
+  "sections": [
+    {
+      "heading": "How we chose these",
+      "paragraphs": [
+        "A first home comes with a long list of things to buy, and the useful gifts are the ones people put off: security, heating, a decent coffee setup, a vacuum that's actually charged. We picked seven things that fill those gaps from known brands. Each one was on sale on the morning of Monday, December 21.",
+        "Six of them are Best Buy deals that we checked on Best Buy's own product pages, sold by Best Buy. Best Buy says its Last-Minute Savings run through Thursday, December 24, with limited quantities and no rainchecks. The seventh, Amazon's Echo Time, is confirmed by two deal roundups, because Amazon blocks the browser we check with. With Christmas this close, read the delivery date for your ZIP code on each page, or choose store pickup."
+      ]
+    },
+    {
+      "heading": "For the kitchen",
+      "paragraphs": [
+        "For a coffee person with counter space, the Breville Barista Express puts a burr grinder, a pressure gauge and a steam wand in one machine. It is the hands-on choice: someone has to grind, tamp and steam milk. If they'd rather press a button, the Ninja DualBrew Pro in our holiday deals is the easier gift.",
+        "For someone who cooks for a family or has people over, the Ninja Foodi DualZone air fryer has two baskets, so a main and a side cook at once and finish together. It's a big machine, so it suits a real kitchen better than a studio counter."
+      ]
+    },
+    {
+      "heading": "For security and comfort",
+      "paragraphs": [
+        "The Blink Outdoor 4 three-camera kit is the easiest way to cover a front door, a back door and a driveway without an electrician. The cameras run on batteries and the Sync Module Core is in the box. Note that saving clips needs a Blink plan or local storage.",
+        "If the house has a compatible heating system, the 4th-gen Nest Learning Thermostat with its room sensor is a gift they'll use every day through the winter. Check that your wiring is supported before you buy, and skip it if the new owner's smart home runs on Apple Home or Alexa."
+      ]
+    },
+    {
+      "heading": "For the living room",
+      "paragraphs": [
+        "The Sonos Arc Ultra is the splurge here: one soundbar with Dolby Atmos that can grow into a full surround system later. It suits a living room that the TV is the center of; the TV needs an HDMI eARC port.",
+        "For a smaller gift, Amazon's Echo Time is a camera-free bedside clock with Alexa+. It can also run compatible smart lights, which helps in a house that's still being set up."
+      ]
+    },
+    {
+      "heading": "For keeping it clean",
+      "paragraphs": [
+        "A cordless stick vacuum is the gift a new homeowner rarely buys for themselves. The Shark PowerDetect Speed has HEPA filtration and up to an hour of runtime per charge, as listed on Best Buy's page, which is enough for most homes in one go."
+      ]
+    }
+  ],
+  "deal_ids": [
+    "breville-barista-express-bestbuy",
+    "ninja-foodi-dz950-bestbuy",
+    "blink-outdoor-4-3cam-bestbuy",
+    "google-nest-learning-thermostat-4-bestbuy",
+    "sonos-arc-ultra-bestbuy",
+    "amazon-echo-time-amazon",
+    "shark-powerdetect-speed-ia1121-bestbuy"
+  ]
+}

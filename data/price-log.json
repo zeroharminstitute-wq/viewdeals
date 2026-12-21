@@ -67,6 +67,12 @@
           "retailer": "bestbuy",
           "price": 99.99,
           "deal": "amazon-echo-show-8-bestbuy-dec19"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 99.99,
+          "deal": "amazon-echo-show-8-bestbuy-dec19"
         }
       ]
     },
@@ -96,6 +102,17 @@
           "retailer": "bestbuy",
           "price": 429,
           "deal": "apple-airpods-max-2-bestbuy"
+        }
+      ]
+    },
+    "apple-airtag-4-pack-2026-bestbuy": {
+      "title": "Apple AirTag 4 pack (2nd generation, 2026) - White",
+      "points": [
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 78.99,
+          "deal": "apple-airtag-4-pack-2026-bestbuy"
         }
       ]
     },
@@ -174,6 +191,12 @@
         },
         {
           "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 379,
+          "deal": "apple-watch-series-12-46mm-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
           "retailer": "bestbuy",
           "price": 379,
           "deal": "apple-watch-series-12-46mm-bestbuy"
@@ -296,6 +319,23 @@
           "retailer": "bestbuy",
           "price": 44.99,
           "deal": "blink-outdoor-4-3cam-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 44.99,
+          "deal": "blink-outdoor-4-3cam-bestbuy"
+        }
+      ]
+    },
+    "breville-barista-express-bestbuy": {
+      "title": "Breville Barista Express",
+      "points": [
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 499.95,
+          "deal": "breville-barista-express-bestbuy"
         }
       ]
     },
@@ -432,6 +472,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "google-nest-learning-thermostat-4-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy"
         }
       ]
     },
@@ -489,6 +535,12 @@
           "retailer": "bestbuy",
           "price": 749,
           "deal": "ipad-air-11-m4-256gb-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 749,
+          "deal": "ipad-air-11-m4-256gb-bestbuy"
         }
       ]
     },
@@ -543,6 +595,12 @@
       "points": [
         {
           "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 49.95,
+          "deal": "jbl-clip-5-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
           "retailer": "bestbuy",
           "price": 49.95,
           "deal": "jbl-clip-5-bestbuy"
@@ -829,6 +887,12 @@
           "retailer": "bestbuy",
           "price": 239,
           "deal": "nex-playground-bestbuy-dec20"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 239,
+          "deal": "nex-playground-bestbuy-dec20"
         }
       ]
     },
@@ -910,6 +974,12 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "ninja-dualbrew-pro-cfp305-bestbuy"
         }
       ]
     },
@@ -918,6 +988,12 @@
       "points": [
         {
           "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "ninja-foodi-dz950-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "ninja-foodi-dz950-bestbuy"
@@ -1059,6 +1135,17 @@
           "retailer": "bestbuy",
           "price": 299,
           "deal": "oura-ring-5-bestbuy-dec"
+        }
+      ]
+    },
+    "philips-oneblade-360-pro-qp6552-bestbuy": {
+      "title": "OneBlade 360 Pro",
+      "points": [
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "philips-oneblade-360-pro-qp6552-bestbuy"
         }
       ]
     },
@@ -1304,6 +1391,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-powerdetect-speed-ia1121-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-powerdetect-speed-ia1121-bestbuy"
         }
       ]
     },
@@ -1350,6 +1443,12 @@
           "retailer": "bestbuy",
           "price": 849,
           "deal": "sonos-arc-ultra-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 849,
+          "deal": "sonos-arc-ultra-bestbuy"
         }
       ]
     },
@@ -1358,6 +1457,12 @@
       "points": [
         {
           "date": "2026-12-20",
+          "retailer": "bestbuy",
+          "price": 749,
+          "deal": "sony-ult-tower-10-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
           "retailer": "bestbuy",
           "price": 749,
           "deal": "sony-ult-tower-10-bestbuy"
@@ -1465,6 +1570,12 @@
           "retailer": "bestbuy",
           "price": 269.99,
           "deal": "tcl-50-m8lf-bestbuy"
+        },
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 269.99,
+          "deal": "tcl-50-m8lf-bestbuy"
         }
       ]
     },
@@ -1521,6 +1632,17 @@
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "therabody-smartgoggles-2-bestbuy"
+        }
+      ]
+    },
+    "theraface-mask-glo-bestbuy": {
+      "title": "Therabody TheraFace Mask Glo LED Skincare Mask - White",
+      "points": [
+        {
+          "date": "2026-12-21",
+          "retailer": "bestbuy",
+          "price": 299.99,
+          "deal": "theraface-mask-glo-bestbuy"
         }
       ]
     }
