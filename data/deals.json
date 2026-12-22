@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "deals": [
     {
       "id": "sonos-arc-ultra-bestbuy",
@@ -15,7 +15,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 849,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy lists the black Sonos Arc Ultra at $849 today, with a comparable value of $1,099 on the page. It sits on Best Buy's Top Deals page and is sold by Best Buy; the page doesn't give an end date, so treat it as a short-lived markdown.",
         "The Arc Ultra is Sonos's flagship soundbar. Best Buy describes it as a 9.1.4-channel bar with Dolby Atmos, so it is meant to fill a room from one box, and like other Sonos speakers it joins a Sonos system run from the Sonos app. You can add a Sonos sub and a pair of rear speakers later rather than buying everything at once.",
@@ -32,63 +32,6 @@
       "label": "Ends Dec 24"
     },
     {
-      "id": "ipad-air-11-m4-256gb-bestbuy",
-      "title": "Apple 11-inch iPad Air (M4, Wi-Fi, 256GB, Space Gray)",
-      "short_name": "iPad Air 11 M4 256GB",
-      "hook": "256GB Gift Markdown",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/apple-11-inch-ipad-air-m4-chip-wi-fi-256gb-space-gray/JJGCQYCKXQ",
-      "category": "tech",
-      "blurb": "Apple's current 11-inch iPad Air with the M4 chip is marked down at Best Buy in the 256GB size, sold by Best Buy. Double the base storage makes it a better long-term tablet for games, offline video and school work.",
-      "label": "Gift idea",
-      "added": "2026-12-18",
-      "expires": "2026-12-21",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
-      "price": 749,
-      "price_checked": "2026-12-21",
-      "write_up": [
-        "Best Buy has the 11-inch iPad Air with Apple's M4 chip, Wi-Fi only, in 256GB Space Gray (model MH354LL/A) at $749 this morning, against a comparable value of $849 on the same page. It's sold by Best Buy and listed in its top deals, with no end date shown, so treat it as a holiday price that could change any day.",
-        "The reason to pick the 256GB model is storage. Games, downloaded shows and school files fill a tablet faster than people expect, and an iPad can't take a memory card. Best Buy's listing covers the rest: an 11-inch Liquid Retina display at 2360 by 1640, Touch ID, Wi-Fi 7, Apple Intelligence support, and compatibility with Apple Pencil Pro and the Magic Keyboard for iPad Air.",
-        "It suits a student, a creative who sketches or edits photos, or anyone replacing an older iPad who wants something that will stay fast for years. Skip it if the tablet is mainly for streaming and reading; a base iPad does that for much less, and the iPad Air's extra power goes unused.",
-        "Before you buy, check you've chosen the 11-inch size, Wi-Fi rather than cellular, and the 256GB storage option, since each changes the price. Best Buy showed free shipping for tomorrow and same-day pickup this morning; read its holiday return window on the page. If the gift is for music rather than screens, the Beats Studio Pro headphones are also on sale at Best Buy today."
-      ],
-      "who_for": "A student or creative who wants a fast iPad with room for games, downloads and school files.",
-      "skip_if": "The tablet is just for streaming and reading, where a cheaper base iPad does the job.",
-      "related": [
-        "beats-studio-pro-bestbuy-dec18",
-        "apple-airpods-pro-3-walmart-dec17"
-      ]
-    },
-    {
-      "id": "ninja-dualbrew-pro-cfp305-bestbuy",
-      "title": "Ninja DualBrew Pro 12-Cup Specialty Coffee System with Thermal Carafe (CFP305)",
-      "short_name": "Ninja DualBrew Pro",
-      "hook": "Pod + Carafe Doorbuster",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-frother-black-silver/JXJVXGZS9V/sku/6471084",
-      "category": "home",
-      "blurb": "Ninja's DualBrew Pro is a Best Buy doorbuster today, sold by Best Buy. It brews a full thermal carafe from grounds or a single cup from a K-Cup pod, with a separate hot-water spout and a fold-away milk frother.",
-      "label": "Doorbuster",
-      "added": "2026-12-18",
-      "expires": "2026-12-21",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
-      "price": 149.99,
-      "price_checked": "2026-12-21",
-      "write_up": [
-        "Best Buy has the Ninja DualBrew Pro with thermal carafe (model CFP305) at $149.99 as a doorbuster this morning, against a comparable value of $259.99. It's sold by Best Buy and the page shows no end date, so it may not last into next week.",
-        "This is the machine for a house that argues about coffee. Best Buy's listing says it brews ground coffee in nine sizes, from a small cup to a full 12-cup carafe, and K-Cup-style pods in 6, 8, 10 or 12 ounces, each in Classic, Rich, Over Ice or Specialty strength. Specialty makes a concentrate for lattes using the built-in fold-away frother. A separate hot-water spout, with hot and boil settings, handles tea, oatmeal or cocoa without coffee taste, and the 60-ounce reservoir can sit at the side or the back.",
-        "It suits a household where one person brews a pot and another wants a quick pod, or a host who wants a carafe that stays hot without a warming plate. Skip it if you only ever brew pods, where a small pod-only machine costs far less, or if you want real espresso.",
-        "It's a large machine, so measure the counter under your cabinets first. Best Buy showed free shipping for tomorrow and same-day pickup this morning; read its holiday return window on the page."
-      ],
-      "who_for": "A household that brews both full pots and single pods and wants lattes and hot water from one machine.",
-      "skip_if": "You only brew pods, want true espresso, or are short on counter space.",
-      "related": [
-        "ninja-slushi-fs300-walmart-dec17"
-      ]
-    },
-    {
       "id": "apple-watch-series-12-46mm-bestbuy",
       "title": "Apple Watch Series 12 (GPS) 46mm Aluminum, Black Sport Band M/L",
       "retailer": "bestbuy",
@@ -101,7 +44,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
       "price": 379,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
     },
     {
       "id": "theragun-relief-amazon",
@@ -148,7 +91,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-3-cameras-black/J39TLSR2CY/sku/6625859",
       "price": 44.99,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy has the three-camera Blink Outdoor 4 kit at $44.99 this morning, marked as a Last Minute Deal against a comparable value of $189.99 on the same page. That works out to about $15 a camera, with the Sync Module Core included. Best Buy's banner says its Last-Minute Savings end December 24, with limited quantities and no rainchecks, so it may sell out sooner. NBC Select listed the same kit at the same price on December 18.",
         "Blink is Amazon's budget camera brand. The Outdoor 4 is wireless and runs on batteries that Blink says last up to two years, so there's no wiring to do. NBC Select notes 1080p video with infrared night vision, two-way audio for talking to a visitor or a delivery driver, and that the cameras work with Alexa devices.",
@@ -178,7 +121,7 @@
       "product": "amazon-echo-show-8-bestbuy",
       "source": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
       "price": 99.99,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
     },
     {
       "id": "apple-airpods-5-amazon",
@@ -195,18 +138,18 @@
       "event": "holiday-gifts",
       "source": "https://www.nbcnews.com/select/shopping/super-saturday-sales-2026-rcna615385",
       "write_up": [
-        "Two deal desks we trust both list Apple's AirPods 5 as an Amazon deal in their December 19 Super Saturday coverage: NBC Select has them in its roundup, and 9to5Toys lists them as back in stock. 9to5Mac, writing the same day, describes the price as matching the all-time low. Amazon blocks our automated checks, so we could not open the listing ourselves; this deal rests on those reports. Amazon's sale page says Super Saturday and Super Sunday end today, December 20, and we will drop the deal if the markdown goes.",
+        "Two deal desks we trust both list Apple's AirPods 5 as an Amazon deal in their December 19 Super Saturday coverage: NBC Select has them in its roundup, and 9to5Toys lists them as back in stock. 9to5Mac, writing the same day, describes the price as matching the all-time low. Amazon blocks our automated checks, so we could not open the listing ourselves; this deal rests on those reports. That sale event ended on December 20, but 9to5Toys still listed the AirPods 5 on sale at Amazon on December 22.",
         "The AirPods 5 are Apple's standard, open-fit earbuds rather than the in-ear Pro model, and this version has active noise cancellation. They pair with an iPhone in one tap and switch between Apple devices on the same account, which is most of the appeal for an Apple household.",
         "They suit an iPhone owner who wants a simple, comfortable pair for calls, podcasts and the commute. Skip them if the person uses Android, where most of the Apple extras disappear, or if they want the stronger seal and quieter noise cancelling of an in-ear design.",
         "Before you buy, check which case the listing shows. Reports this month say the markdown applies to the version with the USB-C charging case, not the wireless-charging case. Make sure it is sold by Amazon.com, not a marketplace seller, and read the delivery date: MacRumors warned on December 14 that some orders were showing arrival after Christmas.",
-        "For more noise cancelling, Walmart still lists the AirPods Pro 3 today. For an Android user, the JBL Clip 5 speaker at Best Buy is a cheaper, brand-neutral gift."
+        "For stronger noise cancelling, the AirPods Pro 3 are on sale at Amazon too. For an Android user, the JBL Clip 5 speaker at Best Buy is a cheaper, brand-neutral gift."
       ],
       "who_for": "An iPhone owner who wants comfortable, open-fit earbuds with noise cancelling for calls and the commute.",
       "skip_if": "They use an Android phone, or want the tighter in-ear fit and stronger noise cancelling of a Pro model.",
       "related": [
-        "apple-airpods-pro-3-walmart-dec17",
+        "apple-airpods-pro-3-amazon-dec22",
         "jbl-clip-5-bestbuy",
-        "ipad-air-11-m4-256gb-bestbuy"
+        "beats-studio-pro-duotone-bestbuy-dec22"
       ]
     },
     {
@@ -224,7 +167,7 @@
       "event": "holiday-gifts",
       "source": "https://www.tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026",
       "write_up": [
-        "Tom's Guide and 9to5Toys both list the Echo Time as an Amazon deal in their December 19 Super Saturday roundups, and 9to5Toys calls it an all-time low. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Amazon's two-day sale ends today, December 20.",
+        "Tom's Guide and 9to5Toys both list the Echo Time as an Amazon deal in their December 19 Super Saturday roundups, and 9to5Toys calls it an all-time low. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Amazon's two-day sale ended on December 20, and 9to5Toys still listed this deal on December 21.",
         "The Echo Time is a bedside alarm clock built around Alexa+. Engadget and BGR both describe a round 3.2-inch touchscreen with many clock faces and no camera, which matters to people who don't want a lens in the bedroom. Its headline feature is an optional smart alarm: contactless sensing tracks your breathing and tries to wake you during lighter sleep within a window before your set time. It also has sleep sounds, a sunrise mode that can work with compatible smart lights, and a built-in hub for Zigbee and Matter-over-Thread devices.",
         "It's for someone who wants a tidy, camera-free clock that can also run the lights and answer questions. Skip it if sound quality matters: both reviews call the speaker middling, and BGR says HomePod mini-class speakers sound better. Skip it too if you won't pay for Alexa+, because BGR says the smart alarm and sleep sensing need it once the free access ends; Alexa+ is included with Prime.",
         "Check that the listing is the Echo Time itself, not a bundle with a stand, and that it is sold by Amazon.com. Read the delivery date if it's a Christmas gift.",
@@ -254,7 +197,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 269.99,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy lists the 50-inch TCL M8LF as one of its Last-Minute Savings doorbusters. This morning the product page showed $269.99 against a comparable value of $659.99, sold by Best Buy and marked Only at Best Buy. The top-deals page says doorbusters end December 24 at 11:59 p.m. Central, with limited quantities and no rainchecks, so it can sell out first.",
         "The M8LF is TCL's 2026 mini-LED line with Fire TV built in. Mini-LED backlighting uses many small LEDs, which usually gives brighter highlights and better contrast than a basic LED TV, and it is unusual to see it at this size and price. Fire TV means the apps are built in, with no streaming stick needed.",
@@ -285,7 +228,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 229.99,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy has the fourth-generation Nest Learning Thermostat, with a second-generation Nest Temperature Sensor in the box, as a Last Minute Deal this morning. The product page showed $229.99, a $50 saving against a comparable value of $279.99, sold by Best Buy, and the thermostat is featured on Best Buy's top-deals page. Best Buy's Last-Minute Savings event ends December 24.",
         "This is Google's current Learning Thermostat, the model that builds a heating and cooling schedule from how you adjust it. The bundled sensor goes in another room, such as a bedroom, so the system can aim for the temperature where you actually are rather than only at the hallway wall. You control it from the Google Home app.",
@@ -316,7 +259,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/ninja-foodi-air-fryer-10-qt-2-dualzone-baskets-4-in-1-smart-finish-cook-2-foods-at-once-black/JXJVXL2PXW",
       "price": 129.99,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy has Ninja's 10-quart Foodi DualZone air fryer, model DZ950, as a Last Minute Deal this morning. The product page showed $129.99, a $140 saving against a comparable value of $269.99, sold by Best Buy and in stock for shipping. Best Buy's Last-Minute Savings event runs through December 24, while stock lasts.",
         "The DualZone design is the point: two separate baskets, each with its own settings, so you can air fry chicken in one and roast vegetables in the other. The Smart Finish setting times both so they're done together. Ninja calls it 4-in-1, and 10 quarts in total is enough for a family dinner rather than a snack for one.",
@@ -327,9 +270,9 @@
       "who_for": "A family or batch cook who wants a main and a side ready at the same time without using the oven.",
       "skip_if": "Your counter is short on space, or you usually cook for one.",
       "related": [
-        "ninja-dualbrew-pro-cfp305-bestbuy",
+        "ninja-dualbrew-pro-bestbuy-dec22",
         "shark-powerdetect-speed-ia1121-bestbuy",
-        "nespresso-vertuo-pop-plus-deluxe-amazon"
+        "breville-barista-express-bestbuy"
       ]
     },
     {
@@ -345,7 +288,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
       "price": 49.95,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
     },
     {
       "id": "sony-ult-tower-10-bestbuy",
@@ -360,7 +303,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 749,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
     },
     {
       "id": "nex-playground-bestbuy-dec20",
@@ -370,13 +313,13 @@
       "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
       "category": "toys",
       "blurb": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
-      "label": "Gift idea",
+      "label": "Ends Dec 22",
       "added": "2026-12-20",
-      "expires": "2026-12-23",
+      "expires": "2026-12-22",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 239,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
     },
     {
       "id": "shark-powerdetect-speed-ia1121-bestbuy",
@@ -391,37 +334,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/shark-powerdetect-speed-cordless-stick-vacuum-cleaner-hepa-filtration-60-min-runtime-ia1121-ivory/JXJVXL847Y",
       "price": 199.99,
-      "price_checked": "2026-12-21"
-    },
-    {
-      "id": "amazon-kindle-16gb-2026-amazon",
-      "title": "Amazon Kindle 16GB (2026 release)",
-      "short_name": "Kindle 16GB (2026)",
-      "hook": "Lighter, Faster Reader",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Kindle+16GB+2026",
-      "category": "tech",
-      "blurb": "The newest basic Kindle is on sale in Amazon's holiday device deals. It's lighter and thinner than the last one, and the cheapest way to give someone a proper e-reader this Christmas.",
-      "label": "Gift idea",
-      "featured": true,
-      "added": "2026-12-21",
-      "expires": "2026-12-24",
-      "event": "holiday-gifts",
-      "source": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/",
-      "write_up": [
-        "Two deal sites list the 2026 Kindle 16GB on sale at Amazon within the last two days: Tom's Guide in its December 19 weekend roundup, and 9to5Toys in its December 21 Amazon device roundup, which calls the price an all-time low. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
-        "This is the entry-level Kindle, not the Paperwhite. Tom's Guide says the 2026 model is lighter and thinner than the one before, opens books noticeably faster and has a flush front. It comes in Ube and Graphite; 9to5Toys also lists a Matcha color at the same sale price.",
-        "It suits a reader who wants a light, glare-free screen for novels in bed or on a commute, and a first e-reader for an older child. Skip it if the person reads in the bath or by the pool, or wants warm light and a bigger screen. The Paperwhite is the step up for that, and 9to5Toys lists it on sale too.",
-        "Check two things before you order. Tom's Guide says the sale price is for the version with lockscreen ads, which you can pay to remove later, and that it includes three months of Kindle Unlimited. Also confirm the storage size and that it is sold by Amazon.com, and read the delivery date for your ZIP code if it has to arrive by Christmas.",
-        "If the gift is for a TV watcher rather than a reader, the Fire TV Stick 4K is in the same Amazon sale. For an Apple household, the AirTag 4-pack at Best Buy is a smaller stocking gift."
-      ],
-      "who_for": "A reader who wants a light, simple e-reader, or a first Kindle for an older child.",
-      "skip_if": "The reader wants waterproofing, warm light or a bigger screen; look at the Paperwhite instead.",
-      "related": [
-        "amazon-fire-tv-stick-4k-2026-dec21",
-        "amazon-echo-time-amazon",
-        "apple-airtag-4-pack-2026-bestbuy"
-      ]
+      "price_checked": "2026-12-22"
     },
     {
       "id": "amazon-fire-tv-stick-4k-2026-dec21",
@@ -443,12 +356,12 @@
         "Tom's Guide describes it as Amazon's new entry-level 4K stick, running Amazon's newer Vega OS software. It can take power straight from the TV's USB port, and it has a redesigned remote that is easier to use in the dark. Tom's Guide calls it one of the best-value ways to get 4K streaming at this price.",
         "It's for someone with an older or not-so-smart TV, a bedroom set, or a TV whose built-in apps have become slow. Skip it if the TV already runs Google TV, Roku or Fire TV well. Skip it too if the household lives in Apple's world, where an Apple TV box fits better, or if you want the faster Wi-Fi of Amazon's Max model.",
         "Check that the TV has a spare HDMI port and supports 4K, or you won't see the benefit. Make sure the listing says 2026 or newest model, since older sticks are still sold, and that it is sold by Amazon.com. Delivery dates this week vary by address.",
-        "For a reader on your list, the Kindle 16GB is in the same Amazon sale. If the TV itself is the problem, the TCL 50-inch M8LF is a Best Buy Last Minute Deal and has Fire TV built in."
+        "For a TV that isn't 4K, the cheaper Fire TV Stick HD is on sale at Amazon too. If the TV itself is the problem, the TCL 50-inch M8LF is a Best Buy Last Minute Deal and has Fire TV built in."
       ],
       "who_for": "Anyone with an older or sluggish TV who wants 4K streaming apps without buying a new set.",
       "skip_if": "The TV already has a good built-in platform, or the household prefers Apple TV.",
       "related": [
-        "amazon-kindle-16gb-2026-amazon",
+        "amazon-fire-tv-stick-hd-2026-dec22",
         "tcl-50-m8lf-bestbuy",
         "amazon-echo-time-amazon"
       ]
@@ -498,7 +411,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/breville-the-barista-express-espresso-machine-with-15-bars-of-pressure-milk-frother-and-integrated-grinder-stainless-steel/J72668V6ZR",
       "price": 499.95,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy has the Breville Barista Express marked as a Last Minute Deal this morning, sold by Best Buy, at $200 under the comparable value shown on the same page. Best Buy's Last-Minute Savings end Thursday, December 24, with limited quantities and no rainchecks.",
         "The Barista Express is the machine many people start home espresso on, because the grinder is built in. Best Buy's page lists a conical burr grinder with 16 grind settings and a dose dial, PID temperature control, a pressure gauge, a steam wand for milk, a hot-water outlet and a removable 67-ounce water tank. Shot volumes are preset for one or two cups, and you can reprogram them.",
@@ -509,7 +422,7 @@
       "who_for": "A coffee lover who wants to learn hands-on espresso and milk drinks at home.",
       "skip_if": "The person wants push-button coffee with no grinding, tamping or cleanup.",
       "related": [
-        "ninja-dualbrew-pro-cfp305-bestbuy",
+        "ninja-dualbrew-pro-bestbuy-dec22",
         "ninja-foodi-dz950-bestbuy",
         "shark-powerdetect-speed-ia1121-bestbuy"
       ]
@@ -529,7 +442,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/philips-norelco-oneblade-360-pro-hybrid-face-body-electric-trimmer-qp6552-70-black/J79GGJ97YZ",
       "price": 69.99,
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-22",
       "write_up": [
         "Best Buy lists the OneBlade 360 Pro (model QP6552/70) as a Last Minute Deal this morning, sold by Best Buy, at $20 under the comparable value on the same page. Best Buy's Last-Minute Savings end December 24.",
         "The OneBlade is a hybrid: it trims, edges and shaves any length of hair with one blade, without shaving as close as a razor. Best Buy's page lists a flexible 360 blade that follows the jaw, a trimming comb with 20 lengths from 0.4 to 10 mm, wet or dry use, rinse-clean water resistance and up to 90 minutes of runtime. Philips says a replacement blade lasts up to four months at two full shaves a week.",
@@ -558,7 +471,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/therabody-theraface-mask-glo-clinically-proven-led-skincare-mask-with-504-leds-for-radiant-skin-white/J39H4883S5",
       "price": 299.99,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
     },
     {
       "id": "apple-airtag-4-pack-2026-bestbuy",
@@ -573,7 +486,203 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/apple-airtag-4-pack-2nd-generation-2026-white/JJGCQLTTF3",
       "price": 78.99,
-      "price_checked": "2026-12-21"
+      "price_checked": "2026-12-22"
+    },
+    {
+      "id": "apple-airpods-pro-3-amazon-dec22",
+      "product": "apple-airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "short_name": "AirPods Pro 3",
+      "hook": "Top iPhone Earbud Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3",
+      "category": "tech",
+      "blurb": "Apple's best noise-cancelling earbuds are still marked down at Amazon three days before Christmas. Delivery is the catch: check the date for your ZIP code, or look at in-store pickup.",
+      "label": "Check delivery",
+      "featured": true,
+      "expires": "2026-12-25",
+      "source": "https://9to5toys.com/2026/12/22/best-buy-deals-last-chance-airpods-pro-3-christmas/",
+      "write_up": [
+        "AirPods Pro 3 are still on sale at Amazon. 9to5Toys reported the deal on December 21 and again on the morning of December 22, and calls the price an all-time low. Slickdeals put the same Amazon deal on its front page on December 21. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date.",
+        "The catch is timing. 9to5Toys says most people will not get an Amazon order before Christmas Day, though some Prime members might. If the gift has to be under the tree, Best Buy has the same earbuds as its Deal of the Day for December 22 only, and store pickup may be possible. If a few days late is fine, there is no need to rush to a store.",
+        "They suit an iPhone owner who wants noise cancelling for commuting, flights or the gym, with heart-rate sensing built in for workouts. Skip them if the person uses Android, because most of what sets these apart needs an Apple device. An owner of AirPods Pro 2 who is happy with them doesn't need to hurry either.",
+        "Before you order, check that the listing says AirPods Pro 3 and not Pro 2, that the seller is Amazon.com, and what the return window is for a gift.",
+        "For less, the AirPods 5 with noise cancelling are in the same Amazon sale. If over-ear headphones would suit better, the Beats Studio Pro are a Best Buy doorbuster and work well with both iPhone and Android."
+      ],
+      "who_for": "An iPhone owner who wants strong noise cancelling for travel, commuting or the gym.",
+      "skip_if": "They use Android, or the gift must arrive by Christmas and your ZIP code shows a later date.",
+      "related": [
+        "apple-airpods-5-amazon",
+        "beats-studio-pro-duotone-bestbuy-dec22",
+        "apple-watch-series-12-46mm-bestbuy"
+      ],
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "amazon-fire-tv-stick-hd-2026-dec22",
+      "title": "Amazon Fire TV Stick HD (2026 release)",
+      "short_name": "Fire TV Stick HD (2026)",
+      "hook": "Easy Stocking Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026",
+      "category": "tech",
+      "blurb": "The simplest way to add streaming to an older HD set, and one of the smallest gifts in Amazon's holiday device deals. The 2026 version draws its power from the TV, so there's no outlet to hunt for.",
+      "label": "Stocking stuffer",
+      "expires": "2026-12-25",
+      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
+      "write_up": [
+        "Two sites listed the Fire TV Stick HD on sale at Amazon on December 21: Tom's Guide, in its roundup of small Amazon gifts it expects to arrive before Christmas, and 9to5Toys, in its list of Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "Tom's Guide says the 2026 version is easier to set up than the last one and takes its power from the TV itself, so there is no wall plug and less cable behind the set. That makes it handy for a wall-mounted TV, a guest room or a holiday rental.",
+        "It's for a TV that tops out at HD, or for someone who just wants the main streaming apps on an older set. Skip it for a 4K TV. Tom's Guide recommends a 4K stick for those, and the Fire TV Stick 4K is on sale at Amazon as well. Skip it too if the TV's own apps still work well.",
+        "Before you order, confirm the listing says HD and is the newest model, since Amazon sells several sticks with similar names. Check that the TV has a free HDMI port and a USB port nearby, that the seller is Amazon.com, and that the delivery date for your address works.",
+        "If the TV itself is due for replacement, the TCL 50-inch M8LF at Best Buy has Fire TV built in, so it needs no stick at all."
+      ],
+      "who_for": "Anyone who wants streaming apps on an older HD TV with as little setup as possible.",
+      "skip_if": "The TV is 4K, or its built-in apps already work well.",
+      "related": [
+        "amazon-fire-tv-stick-4k-2026-dec21",
+        "tcl-50-m8lf-bestbuy",
+        "amazon-echo-time-amazon"
+      ],
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "apple-earpods-lightning-amazon",
+      "title": "Apple EarPods with Lightning Connector",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+EarPods+Lightning+Connector",
+      "category": "tech",
+      "blurb": "Apple's wired earbuds never need charging or pairing, which makes them a handy spare for a bag or a desk. This version is only for iPhones with a Lightning port, so iPhone 14 and earlier.",
+      "label": "Stocking stuffer",
+      "expires": "2026-12-25",
+      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "hp-omnibook-3-16-bestbuy",
+      "title": "HP OmniBook 3 16\" 2K Touchscreen Laptop (Intel Core 5 320, 8GB, 256GB)",
+      "short_name": "HP OmniBook 3 16\"",
+      "hook": "Big-Screen Doorbuster",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/hp-omnibook-3-16-2k-touchscreen-laptop-intel-core-5-320-2026-8gb-memory-256gb-storage-mica-silver/J3PPHV93GQ/sku/6686571",
+      "category": "tech",
+      "blurb": "A Best Buy doorbuster on a 2026 HP laptop with a 16-inch touchscreen, sold by Best Buy. It's a sensible pick for schoolwork, email and streaming, as long as 256GB of storage is enough.",
+      "label": "Doorbuster",
+      "expires": "2026-12-24",
+      "source": "https://www.bestbuy.com/product/hp-omnibook-3-16-2k-touchscreen-laptop-intel-core-5-320-2026-8gb-memory-256gb-storage-mica-silver/J3PPHV93GQ/sku/6686571",
+      "price": 399.99,
+      "price_checked": "2026-12-22",
+      "write_up": [
+        "Best Buy has this 16-inch HP OmniBook 3 at $399.99 as a doorbuster on December 22, against a comparable value of $849.99 on the same page. It's sold by Best Buy. The store says its doorbusters end on December 24 and that quantities are limited; there are no rainchecks.",
+        "For the money you get a current chip, Intel's Core 5 320, plus a large touchscreen, Wi-Fi 6 and a full-HD webcam. HP claims up to 14 and a half hours of video playback, and a charge from empty to half in about 45 minutes. Treat both as best-case figures from the maker.",
+        "It suits a student, a parent or anyone who mostly browses, writes, streams and takes video calls, and wants a bigger screen than a 13-inch laptop offers. Skip it for gaming, video editing or heavy multitasking: 8GB of memory and Intel's built-in graphics are fine for everyday work and not much more.",
+        "Check three things. The \"2K\" screen is 1920 x 1200 according to Best Buy's own listing, which is slightly taller than full HD, not close to 4K. Storage is 256GB, and the page also offers a 512GB version, so make sure the right one is selected. A 16-inch laptop is also a lot to carry to class every day.",
+        "If you'd rather have a lighter machine and can spend more, the 13-inch MacBook Air with the M5 chip is on sale at Amazon, with twice the memory and storage."
+      ],
+      "who_for": "A student or home user who wants a big touchscreen for everyday work on a tight budget.",
+      "skip_if": "You game, edit video, keep dozens of tabs open, or carry a laptop around all day.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "beats-studio-pro-duotone-bestbuy-dec22",
+        "tcl-50-m8lf-bestbuy"
+      ],
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "beats-studio-pro-duotone-bestbuy-dec22",
+      "product": "beats-studio-pro-bestbuy",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
+      "short_name": "Beats Studio Pro",
+      "hook": "Gray Pair Doorbuster",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8/sku/6397387",
+      "category": "tech",
+      "blurb": "The two-tone gray Beats Studio Pro, a Best Buy exclusive color, are a doorbuster through Christmas Eve. They're an easy over-ear gift when you don't know whether someone uses iPhone or Android.",
+      "label": "Doorbuster",
+      "expires": "2026-12-24",
+      "source": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8/sku/6397387",
+      "price": 139.99,
+      "price_checked": "2026-12-22",
+      "write_up": [
+        "Best Buy has the Beats Studio Pro in Duotone Gray at $139.99 as a doorbuster on December 22, against a comparable value of $299.99. They're sold by Best Buy, which says this color is only available there. Doorbusters end on December 24, with limited quantities.",
+        "This is not the lowest we've seen. We recorded the same gray pair at $129.99 on December 9, when it was a one-day deal. If you can wait, that price may come back; if you need a gift this week, the difference is small.",
+        "These are Beats' full-size noise-cancelling headphones, with a Transparency mode for hearing what's around you and up to 40 hours of battery life by Beats' own figure. Beats designs them to work with both Apple and Android phones, which makes them safer than AirPods when you aren't sure what phone someone carries.",
+        "They suit a commuter, a student in a noisy house or a frequent flyer. Skip them if the person prefers small earbuds, or already has a recent pair of noise-cancelling headphones they like.",
+        "Check that Duotone Gray is the color selected, since the other colors are priced separately. The page also lists open-box pairs, so make sure you're buying new for a gift. Store pickup was offered near us, but look at your own store's stock before you go. For an iPhone owner who wants something smaller, the AirPods Pro 3 are on sale at Amazon."
+      ],
+      "who_for": "Someone who wants over-ear noise cancelling and might use either an iPhone or an Android phone.",
+      "skip_if": "They prefer earbuds, or you can wait to see whether the early-December price returns.",
+      "related": [
+        "apple-airpods-pro-3-amazon-dec22",
+        "jbl-clip-5-bestbuy",
+        "apple-airpods-5-amazon"
+      ],
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "ninja-dualbrew-pro-bestbuy-dec22",
+      "product": "ninja-dualbrew-pro-cfp305-bestbuy",
+      "title": "Ninja DualBrew Pro 12-Cup Specialty Coffee System with Thermal Carafe (CFP305)",
+      "short_name": "Ninja DualBrew Pro",
+      "hook": "Doorbuster to Dec 24",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-frother-black-silver/JXJVXGZS9V/sku/6471084",
+      "category": "home",
+      "blurb": "Best Buy's doorbuster on this Ninja runs through Christmas Eve. One machine makes a full thermal carafe from grounds or a single cup from a pod, but store stock is getting thin, so check yours first.",
+      "label": "Doorbuster",
+      "expires": "2026-12-24",
+      "source": "https://www.bestbuy.com/product/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-frother-black-silver/JXJVXGZS9V/sku/6471084",
+      "price": 149.99,
+      "price_checked": "2026-12-22",
+      "write_up": [
+        "The Ninja DualBrew Pro is still a Best Buy doorbuster on December 22, at $149.99 against a comparable value of $259.99, sold by Best Buy. We've checked it several times since December 18. Best Buy says its doorbusters end on December 24.",
+        "Stock is the thing to watch now. When we looked, our nearest store had sold out and another had one left, while free shipping showed Thursday, December 24. That leaves no slack before Christmas, so pickup is the safer choice if a store near you has one.",
+        "The reason to buy it is flexibility. It brews ground coffee by the cup or by the 12-cup thermal carafe, takes K-Cup pods for a quick single, has a separate hot-water system for tea or oatmeal, and includes a fold-away frother for milk drinks. A thermal carafe keeps coffee hot without a warming plate cooking it.",
+        "It suits a house where one person wants a pot and another wants a pod. Skip it if everyone uses pods, because a small pod machine takes less room, or if someone wants true espresso. For that, the Breville Barista Express is also on sale at Best Buy, though it costs more and takes practice.",
+        "Before you buy, measure the space under your cabinets. Check that the model number is CFP305, since Ninja sells similar DualBrew machines, and that you've picked the new one and not an open-box unit."
+      ],
+      "who_for": "A household that brews both full pots and single pods, and likes the odd milk drink.",
+      "skip_if": "Everyone drinks pods, you want real espresso, or your counter is already full.",
+      "related": [
+        "breville-barista-express-bestbuy",
+        "ninja-foodi-dz950-bestbuy",
+        "shark-powerdetect-speed-ia1121-bestbuy"
+      ],
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "toniebox-2-bluey-walmart-dec22",
+      "product": "toniebox-2-bluey-starter-set",
+      "title": "tonies Toniebox 2 Screen-Free Audio Player with Bluey - Sky Blue",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+      "category": "toys",
+      "blurb": "Back on Rollback at Walmart: a soft speaker that plays stories and songs when a child puts a figure on top, with no screen. Check the seller and the delivery or pickup date before you order.",
+      "label": "Gift idea",
+      "expires": "2026-12-25",
+      "source": "https://www.walmart.com/shop/deals",
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "lego-pokemon-mewtwo-lab-walmart-dec22",
+      "product": "lego-pokemon-mewtwo-lab-walmart",
+      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+      "category": "toys",
+      "blurb": "A 605-piece build for ages 10 and up, on Rollback at Walmart. It's a compatible set, so the interactive play needs a SMART Brick from a starter set such as Pikachu's Training House.",
+      "label": "Gift idea",
+      "expires": "2026-12-25",
+      "source": "https://www.walmart.com/shop/deals",
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
     }
   ]
 }

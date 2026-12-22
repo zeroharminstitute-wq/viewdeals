@@ -7,14 +7,91 @@
  "language": "en-US",
  "items": [
   {
-   "id": "https://viewdeals.com/deals/amazon-kindle-16gb-2026-amazon/",
-   "url": "https://viewdeals.com/deals/amazon-kindle-16gb-2026-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Kindle+16GB+2026&tag=viewdeals01-20",
-   "title": "Amazon Kindle 16GB (2026 release)",
-   "content_text": "The newest basic Kindle is on sale in Amazon’s holiday device deals. It’s lighter and thinner than the last one, and the cheapest way to give someone a proper e-reader this Christmas.",
-   "date_published": "2026-12-21T06:00:00Z",
+   "id": "https://viewdeals.com/deals/apple-airpods-pro-3-amazon-dec22/",
+   "url": "https://viewdeals.com/deals/apple-airpods-pro-3-amazon-dec22/",
+   "external_url": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3&tag=viewdeals01-20",
+   "title": "Apple AirPods Pro 3",
+   "content_text": "Apple’s best noise-cancelling earbuds are still marked down at Amazon three days before Christmas. Delivery is the catch: check the date for your ZIP code, or look at in-store pickup.",
+   "date_published": "2026-12-22T06:00:00Z",
    "tags": [
     "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/hp-omnibook-3-16-bestbuy/",
+   "url": "https://viewdeals.com/deals/hp-omnibook-3-16-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/hp-omnibook-3-16-2k-touchscreen-laptop-intel-core-5-320-2026-8gb-memory-256gb-storage-mica-silver/J3PPHV93GQ/sku/6686571",
+   "title": "HP OmniBook 3 16” 2K Touchscreen Laptop (Intel Core 5 320, 8GB, 256GB)",
+   "content_text": "A Best Buy doorbuster on a 2026 HP laptop with a 16-inch touchscreen, sold by Best Buy. It’s a sensible pick for schoolwork, email and streaming, as long as 256GB of storage is enough.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/beats-studio-pro-duotone-bestbuy-dec22/",
+   "url": "https://viewdeals.com/deals/beats-studio-pro-duotone-bestbuy-dec22/",
+   "external_url": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8/sku/6397387",
+   "title": "Beats Studio Pro Wireless Noise Cancelling Headphones (Duotone Gray)",
+   "content_text": "The two-tone gray Beats Studio Pro, a Best Buy exclusive color, are a doorbuster through Christmas Eve. They’re an easy over-ear gift when you don’t know whether someone uses iPhone or Android.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/ninja-dualbrew-pro-bestbuy-dec22/",
+   "url": "https://viewdeals.com/deals/ninja-dualbrew-pro-bestbuy-dec22/",
+   "external_url": "https://www.bestbuy.com/product/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-frother-black-silver/JXJVXGZS9V/sku/6471084",
+   "title": "Ninja DualBrew Pro 12-Cup Specialty Coffee System with Thermal Carafe (CFP305)",
+   "content_text": "Best Buy’s doorbuster on this Ninja runs through Christmas Eve. One machine makes a full thermal carafe from grounds or a single cup from a pod, but store stock is getting thin, so check yours first.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/amazon-fire-tv-stick-hd-2026-dec22/",
+   "url": "https://viewdeals.com/deals/amazon-fire-tv-stick-hd-2026-dec22/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026&tag=viewdeals01-20",
+   "title": "Amazon Fire TV Stick HD (2026 release)",
+   "content_text": "The simplest way to add streaming to an older HD set, and one of the smallest gifts in Amazon’s holiday device deals. The 2026 version draws its power from the TV, so there’s no outlet to hunt for.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-apple-earpods-lightning-amazon",
+   "url": "https://www.amazon.com/s?k=Apple+EarPods+Lightning+Connector&tag=viewdeals01-20",
+   "external_url": "https://www.amazon.com/s?k=Apple+EarPods+Lightning+Connector&tag=viewdeals01-20",
+   "title": "Apple EarPods with Lightning Connector",
+   "content_text": "Apple’s wired earbuds never need charging or pairing, which makes them a handy spare for a bag or a desk. This version is only for iPhones with a Lightning port, so iPhone 14 and earlier.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-toniebox-2-bluey-walmart-dec22",
+   "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+   "external_url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+   "title": "tonies Toniebox 2 Screen-Free Audio Player with Bluey - Sky Blue",
+   "content_text": "Back on Rollback at Walmart: a soft speaker that plays stories and songs when a child puts a figure on top, with no screen. Check the seller and the delivery or pickup date before you order.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
+   "id": "viewdeals-lego-pokemon-mewtwo-lab-walmart-dec22",
+   "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+   "external_url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+   "title": "LEGO Pokémon SMART Play: Mewtwo’s Lab Break (72163)",
+   "content_text": "A 605-piece build for ages 10 and up, on Rollback at Walmart. It’s a compatible set, so the interactive play needs a SMART Brick from a starter set such as Pikachu’s Training House.",
+   "date_published": "2026-12-22T06:00:00Z",
+   "tags": [
+    "Toys"
    ]
   },
   {
@@ -95,6 +172,17 @@
    ]
   },
   {
+   "id": "viewdeals-nex-playground-bestbuy-dec20",
+   "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
+   "external_url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
+   "title": "Nex Playground Interactive Game System, 64 GB",
+   "content_text": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
+   "date_published": "2026-12-20T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
    "id": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
    "url": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
    "external_url": "https://www.amazon.com/s?k=Apple+AirPods+5&tag=viewdeals01-20",
@@ -125,17 +213,6 @@
    "date_published": "2026-12-20T06:00:00Z",
    "tags": [
     "Tech"
-   ]
-  },
-  {
-   "id": "viewdeals-nex-playground-bestbuy-dec20",
-   "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
-   "external_url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
-   "title": "Nex Playground Interactive Game System, 64 GB",
-   "content_text": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
-   "date_published": "2026-12-20T06:00:00Z",
-   "tags": [
-    "Toys"
    ]
   },
   {
@@ -213,28 +290,6 @@
    "date_published": "2026-12-19T06:00:00Z",
    "tags": [
     "Smart Home"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/ipad-air-11-m4-256gb-bestbuy/",
-   "url": "https://viewdeals.com/deals/ipad-air-11-m4-256gb-bestbuy/",
-   "external_url": "https://www.bestbuy.com/product/apple-11-inch-ipad-air-m4-chip-wi-fi-256gb-space-gray/JJGCQYCKXQ",
-   "title": "Apple 11-inch iPad Air (M4, Wi-Fi, 256GB, Space Gray)",
-   "content_text": "Apple’s current 11-inch iPad Air with the M4 chip is marked down at Best Buy in the 256GB size, sold by Best Buy. Double the base storage makes it a better long-term tablet for games, offline video and school work.",
-   "date_published": "2026-12-18T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/ninja-dualbrew-pro-cfp305-bestbuy/",
-   "url": "https://viewdeals.com/deals/ninja-dualbrew-pro-cfp305-bestbuy/",
-   "external_url": "https://www.bestbuy.com/product/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-frother-black-silver/JXJVXGZS9V/sku/6471084",
-   "title": "Ninja DualBrew Pro 12-Cup Specialty Coffee System with Thermal Carafe (CFP305)",
-   "content_text": "Ninja’s DualBrew Pro is a Best Buy doorbuster today, sold by Best Buy. It brews a full thermal carafe from grounds or a single cup from a K-Cup pod, with a separate hot-water spout and a fold-away milk frother.",
-   "date_published": "2026-12-18T06:00:00Z",
-   "tags": [
-    "Home"
    ]
   },
   {
