@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "deals": [
     {
       "id": "sonos-arc-ultra-bestbuy",
@@ -15,7 +15,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 849,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy lists the black Sonos Arc Ultra at $849 today, with a comparable value of $1,099 on the page. It sits on Best Buy's Top Deals page and is sold by Best Buy; the page doesn't give an end date, so treat it as a short-lived markdown.",
         "The Arc Ultra is Sonos's flagship soundbar. Best Buy describes it as a 9.1.4-channel bar with Dolby Atmos, so it is meant to fill a room from one box, and like other Sonos speakers it joins a Sonos system run from the Sonos app. You can add a Sonos sub and a pair of rear speakers later rather than buying everything at once.",
@@ -44,36 +44,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/site/electronics/top-deals/pcmcat1563299784494.c?id=pcmcat1563299784494",
       "price": 379,
-      "price_checked": "2026-12-22"
-    },
-    {
-      "id": "theragun-relief-amazon",
-      "title": "Therabody Theragun Relief Massage Gun",
-      "short_name": "Theragun Relief",
-      "hook": "Simple Massage Gun Gift",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Therabody+Theragun+Relief+Massage+Gun",
-      "category": "beauty",
-      "blurb": "Therabody's simplest massage gun, with three speeds and three attachments, is marked down in Theragun's own Amazon store. An easy gift for sore shoulders, runners and anyone who sits all day.",
-      "label": "Gift idea",
-      "added": "2026-12-19",
-      "expires": "2026-12-22",
-      "event": "holiday-gifts",
-      "source": "https://9to5toys.com/2026/12/18/theragun-relief-massage-gun/",
-      "write_up": [
-        "The Theragun Relief is the entry model in Therabody's line of massage guns, and it is on sale at Amazon ahead of Christmas. 9to5Toys reported the deal on December 18 from Theragun's official Amazon storefront, in three colors, and said that in the past year the price has been lower only during one short Lightning deal over Black Friday weekend. NBC Select listed the same deal on December 18 and found matching prices at Best Buy and at Therabody's own site. We could not open Amazon's page ourselves, so this rests on those two reports.",
-        "It is a simple tool. NBC Select describes three speed settings and up to 2,400 percussions per minute. 9to5Toys notes the triangular grip, which lets you hold it at different angles, and the three attachments in the box: a dampener for tender spots, a standard ball for general use and a thumb for the lower back.",
-        "It suits someone with everyday aches, a new runner or gym-goer, or a parent who would never buy one for themselves. Skip it for a serious athlete who wants deeper pressure, more speeds or app-guided routines; Therabody's Prime and Pro models are built for that and cost more.",
-        "Before you buy, check that the seller is Theragun's or Therabody's own store, or Amazon.com, because massage guns attract look-alike listings. Confirm the color, since not every color is always in the deal, and read the delivery date and the return window for gifts.",
-        "If you'd rather see it in person or pick it up today, NBC Select found the same deal at Best Buy. For another self-care gift on this site, the Nespresso Vertuo Pop+ Deluxe is in Amazon's weekend sale."
-      ],
-      "who_for": "Someone with everyday aches or a new workout habit who would enjoy a simple, well-made massage gun.",
-      "skip_if": "They are a serious athlete who wants deeper pressure, more speeds or app-guided routines.",
-      "related": [
-        "nespresso-vertuo-pop-plus-deluxe-amazon",
-        "beats-studio-pro-bestbuy-dec18",
-        "apple-watch-series-12-46mm-bestbuy"
-      ]
+      "price_checked": "2026-12-23"
     },
     {
       "id": "blink-outdoor-4-3cam-bestbuy",
@@ -85,13 +56,12 @@
       "category": "smart-home",
       "blurb": "Three battery-powered Blink Outdoor 4 cameras with the Sync Module Core are a Best Buy Last Minute Deal at a fraction of the kit's comparable value. A cheap way to cover a front door, a back door and a driveway.",
       "label": "Ends Dec 24",
-      "featured": true,
       "added": "2026-12-19",
       "expires": "2026-12-24",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-3-cameras-black/J39TLSR2CY/sku/6625859",
       "price": 44.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy has the three-camera Blink Outdoor 4 kit at $44.99 this morning, marked as a Last Minute Deal against a comparable value of $189.99 on the same page. That works out to about $15 a camera, with the Sync Module Core included. Best Buy's banner says its Last-Minute Savings end December 24, with limited quantities and no rainchecks, so it may sell out sooner. NBC Select listed the same kit at the same price on December 18.",
         "Blink is Amazon's budget camera brand. The Outdoor 4 is wireless and runs on batteries that Blink says last up to two years, so there's no wiring to do. NBC Select notes 1080p video with infrared night vision, two-way audio for talking to a visitor or a delivery driver, and that the cameras work with Alexa devices.",
@@ -121,7 +91,7 @@
       "product": "amazon-echo-show-8-bestbuy",
       "source": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
       "price": 99.99,
-      "price_checked": "2026-12-22"
+      "price_checked": "2026-12-23"
     },
     {
       "id": "apple-airpods-5-amazon",
@@ -197,7 +167,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 269.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy lists the 50-inch TCL M8LF as one of its Last-Minute Savings doorbusters. This morning the product page showed $269.99 against a comparable value of $659.99, sold by Best Buy and marked Only at Best Buy. The top-deals page says doorbusters end December 24 at 11:59 p.m. Central, with limited quantities and no rainchecks, so it can sell out first.",
         "The M8LF is TCL's 2026 mini-LED line with Fire TV built in. Mini-LED backlighting uses many small LEDs, which usually gives brighter highlights and better contrast than a basic LED TV, and it is unusual to see it at this size and price. Fire TV means the apps are built in, with no streaming stick needed.",
@@ -228,7 +198,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 229.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy has the fourth-generation Nest Learning Thermostat, with a second-generation Nest Temperature Sensor in the box, as a Last Minute Deal this morning. The product page showed $229.99, a $50 saving against a comparable value of $279.99, sold by Best Buy, and the thermostat is featured on Best Buy's top-deals page. Best Buy's Last-Minute Savings event ends December 24.",
         "This is Google's current Learning Thermostat, the model that builds a heating and cooling schedule from how you adjust it. The bundled sensor goes in another room, such as a bedroom, so the system can aim for the temperature where you actually are rather than only at the hallway wall. You control it from the Google Home app.",
@@ -259,7 +229,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/ninja-foodi-air-fryer-10-qt-2-dualzone-baskets-4-in-1-smart-finish-cook-2-foods-at-once-black/JXJVXL2PXW",
       "price": 129.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy has Ninja's 10-quart Foodi DualZone air fryer, model DZ950, as a Last Minute Deal this morning. The product page showed $129.99, a $140 saving against a comparable value of $269.99, sold by Best Buy and in stock for shipping. Best Buy's Last-Minute Savings event runs through December 24, while stock lasts.",
         "The DualZone design is the point: two separate baskets, each with its own settings, so you can air fry chicken in one and roast vegetables in the other. The Smart Finish setting times both so they're done together. Ninja calls it 4-in-1, and 10 quarts in total is enough for a family dinner rather than a snack for one.",
@@ -288,7 +258,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
       "price": 49.95,
-      "price_checked": "2026-12-22"
+      "price_checked": "2026-12-23"
     },
     {
       "id": "sony-ult-tower-10-bestbuy",
@@ -303,23 +273,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 749,
-      "price_checked": "2026-12-22"
-    },
-    {
-      "id": "nex-playground-bestbuy-dec20",
-      "product": "nex-playground-bestbuy",
-      "title": "Nex Playground Interactive Game System, 64 GB",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
-      "category": "toys",
-      "blurb": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
-      "label": "Ends Dec 22",
-      "added": "2026-12-20",
-      "expires": "2026-12-22",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/top-deals",
-      "price": 239,
-      "price_checked": "2026-12-22"
+      "price_checked": "2026-12-23"
     },
     {
       "id": "shark-powerdetect-speed-ia1121-bestbuy",
@@ -334,7 +288,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/shark-powerdetect-speed-cordless-stick-vacuum-cleaner-hepa-filtration-60-min-runtime-ia1121-ivory/JXJVXL847Y",
       "price": 199.99,
-      "price_checked": "2026-12-22"
+      "price_checked": "2026-12-23"
     },
     {
       "id": "amazon-fire-tv-stick-4k-2026-dec21",
@@ -411,7 +365,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/breville-the-barista-express-espresso-machine-with-15-bars-of-pressure-milk-frother-and-integrated-grinder-stainless-steel/J72668V6ZR",
       "price": 499.95,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy has the Breville Barista Express marked as a Last Minute Deal this morning, sold by Best Buy, at $200 under the comparable value shown on the same page. Best Buy's Last-Minute Savings end Thursday, December 24, with limited quantities and no rainchecks.",
         "The Barista Express is the machine many people start home espresso on, because the grinder is built in. Best Buy's page lists a conical burr grinder with 16 grind settings and a dose dial, PID temperature control, a pressure gauge, a steam wand for milk, a hot-water outlet and a removable 67-ounce water tank. Shot volumes are preset for one or two cups, and you can reprogram them.",
@@ -442,7 +396,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/philips-norelco-oneblade-360-pro-hybrid-face-body-electric-trimmer-qp6552-70-black/J79GGJ97YZ",
       "price": 69.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy lists the OneBlade 360 Pro (model QP6552/70) as a Last Minute Deal this morning, sold by Best Buy, at $20 under the comparable value on the same page. Best Buy's Last-Minute Savings end December 24.",
         "The OneBlade is a hybrid: it trims, edges and shaves any length of hair with one blade, without shaving as close as a razor. Best Buy's page lists a flexible 360 blade that follows the jaw, a trimming comb with 20 lengths from 0.4 to 10 mm, wet or dry use, rinse-clean water resistance and up to 90 minutes of runtime. Philips says a replacement blade lasts up to four months at two full shaves a week.",
@@ -470,8 +424,8 @@
       "expires": "2026-12-24",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/therabody-theraface-mask-glo-clinically-proven-led-skincare-mask-with-504-leds-for-radiant-skin-white/J39H4883S5",
-      "price": 299.99,
-      "price_checked": "2026-12-22"
+      "price": 279.99,
+      "price_checked": "2026-12-23"
     },
     {
       "id": "apple-airtag-4-pack-2026-bestbuy",
@@ -486,7 +440,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/product/apple-airtag-4-pack-2nd-generation-2026-white/JJGCQLTTF3",
       "price": 78.99,
-      "price_checked": "2026-12-22"
+      "price_checked": "2026-12-23"
     },
     {
       "id": "apple-airpods-pro-3-amazon-dec22",
@@ -497,14 +451,14 @@
       "retailer": "amazon",
       "url": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3",
       "category": "tech",
-      "blurb": "Apple's best noise-cancelling earbuds are still marked down at Amazon three days before Christmas. Delivery is the catch: check the date for your ZIP code, or look at in-store pickup.",
+      "blurb": "Apple's best noise-cancelling earbuds are still marked down at Amazon two days before Christmas. Delivery is the catch: check the date for your ZIP code before you pay.",
       "label": "Check delivery",
       "featured": true,
       "expires": "2026-12-25",
-      "source": "https://9to5toys.com/2026/12/22/best-buy-deals-last-chance-airpods-pro-3-christmas/",
+      "source": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/",
       "write_up": [
-        "AirPods Pro 3 are still on sale at Amazon. 9to5Toys reported the deal on December 21 and again on the morning of December 22, and calls the price an all-time low. Slickdeals put the same Amazon deal on its front page on December 21. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date.",
-        "The catch is timing. 9to5Toys says most people will not get an Amazon order before Christmas Day, though some Prime members might. If the gift has to be under the tree, Best Buy has the same earbuds as its Deal of the Day for December 22 only, and store pickup may be possible. If a few days late is fine, there is no need to rush to a store.",
+        "AirPods Pro 3 are still on sale at Amazon. 9to5Toys listed the deal again on the morning of December 23, and on December 22 it called the price an all-time low. Slickdeals put the same Amazon deal on its front page on December 21. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date.",
+        "The catch is timing. 9to5Toys says only some of Amazon's Apple deals can still land before Christmas, so treat the delivery date shown for your ZIP code as the answer. If the gift has to be under the tree, look for store pickup near you, even if the price is less good. If a few days late is fine, there is no need to rush to a store.",
         "They suit an iPhone owner who wants noise cancelling for commuting, flights or the gym, with heart-rate sensing built in for workouts. Skip them if the person uses Android, because most of what sets these apart needs an Apple device. An owner of AirPods Pro 2 who is happy with them doesn't need to hurry either.",
         "Before you order, check that the listing says AirPods Pro 3 and not Pro 2, that the seller is Amazon.com, and what the return window is for a gift.",
         "For less, the AirPods 5 with noise cancelling are in the same Amazon sale. If over-ear headphones would suit better, the Beats Studio Pro are a Best Buy doorbuster and work well with both iPhone and Android."
@@ -574,7 +528,7 @@
       "expires": "2026-12-24",
       "source": "https://www.bestbuy.com/product/hp-omnibook-3-16-2k-touchscreen-laptop-intel-core-5-320-2026-8gb-memory-256gb-storage-mica-silver/J3PPHV93GQ/sku/6686571",
       "price": 399.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy has this 16-inch HP OmniBook 3 at $399.99 as a doorbuster on December 22, against a comparable value of $849.99 on the same page. It's sold by Best Buy. The store says its doorbusters end on December 24 and that quantities are limited; there are no rainchecks.",
         "For the money you get a current chip, Intel's Core 5 320, plus a large touchscreen, Wi-Fi 6 and a full-HD webcam. HP claims up to 14 and a half hours of video playback, and a charge from empty to half in about 45 minutes. Treat both as best-case figures from the maker.",
@@ -606,7 +560,7 @@
       "expires": "2026-12-24",
       "source": "https://www.bestbuy.com/product/beats-studio-pro-wireless-noise-cancelling-over-the-ear-headphones-duotone-gray/JJGCQP9KV8/sku/6397387",
       "price": 139.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "Best Buy has the Beats Studio Pro in Duotone Gray at $139.99 as a doorbuster on December 22, against a comparable value of $299.99. They're sold by Best Buy, which says this color is only available there. Doorbusters end on December 24, with limited quantities.",
         "This is not the lowest we've seen. We recorded the same gray pair at $129.99 on December 9, when it was a one-day deal. If you can wait, that price may come back; if you need a gift this week, the difference is small.",
@@ -638,7 +592,7 @@
       "expires": "2026-12-24",
       "source": "https://www.bestbuy.com/product/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-frother-black-silver/JXJVXGZS9V/sku/6471084",
       "price": 149.99,
-      "price_checked": "2026-12-22",
+      "price_checked": "2026-12-23",
       "write_up": [
         "The Ninja DualBrew Pro is still a Best Buy doorbuster on December 22, at $149.99 against a comparable value of $259.99, sold by Best Buy. We've checked it several times since December 18. Best Buy says its doorbusters end on December 24.",
         "Stock is the thing to watch now. When we looked, our nearest store had sold out and another had one left, while free shipping showed Thursday, December 24. That leaves no slack before Christmas, so pickup is the safer choice if a store near you has one.",
@@ -682,6 +636,158 @@
       "expires": "2026-12-25",
       "source": "https://www.walmart.com/shop/deals",
       "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "bose-soundlink-max-se-bestbuy",
+      "title": "Bose SoundLink Max SE Portable Bluetooth Speaker, Black",
+      "short_name": "Bose SoundLink Max SE",
+      "hook": "Loud, Until Dec 24",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/bose-soundlink-max-se-portable-bluetooth-speaker-with-powerful-stereo-sound-deep-bass-black/J7C5V6WH5P/sku/6689816",
+      "category": "tech",
+      "blurb": "A big Bose speaker with a rope handle, stereo sound and an IP67 rating, now a Best Buy doorbuster through Christmas Eve. Pick it up in store if it has to be wrapped by Friday.",
+      "label": "Doorbuster",
+      "featured": true,
+      "expires": "2026-12-24",
+      "price": 199,
+      "price_checked": "2026-12-23",
+      "write_up": [
+        "Best Buy has the SoundLink Max SE at $199 on December 23, against a comparable value of $349 shown on the page, with Best Buy as the seller. It's one of the store's Last-Minute doorbusters. The page says the deal ends tomorrow, December 24, and Best Buy warns that quantities are limited with no rainchecks.",
+        "This is the size of speaker you buy for a backyard, not a bathroom shelf. Best Buy's listing gives it stereo sound, up to 16 hours of battery life, and an IP67 rating, which means it's built to shrug off dust, spills and rain. The rope handle comes off, there's a wired AUX input for a turntable or an old music player, and the Bose app lets you adjust bass, mids and treble.",
+        "It suits someone who hosts, camps or takes music to the beach. Skip it if the speaker will live in a backpack, because a clip-on model is far easier to carry. The listing also says there's no built-in voice assistant and no speakerphone, so it won't replace a smart speaker or take calls.",
+        "Before you buy, make sure the listing says SoundLink Max SE, since Bose sells several SoundLink speakers with similar names. Choose the new one, not the open-box unit offered on the same page, and check the holiday return window.",
+        "For something pocket-sized, the JBL Clip 5 is on sale at Best Buy too. For a full-on party with a microphone, the Sony ULT Tower 10 is much bigger and much louder, and costs a good deal more."
+      ],
+      "who_for": "Someone who hosts, camps or tailgates and wants big sound from a speaker they can carry.",
+      "skip_if": "You want something pocket-sized, or a speaker with a voice assistant.",
+      "related": [
+        "sony-ult-tower-10-bestbuy",
+        "beats-studio-pro-duotone-bestbuy-dec22",
+        "sonos-arc-ultra-bestbuy"
+      ],
+      "source": "https://www.bestbuy.com/product/bose-soundlink-max-se-portable-bluetooth-speaker-with-powerful-stereo-sound-deep-bass-black/J7C5V6WH5P/sku/6689816",
+      "added": "2026-12-23",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "segway-e2-pro-bestbuy-dec23",
+      "product": "segway-e2-pro-bestbuy",
+      "title": "Segway E2 Pro Electric Scooter, Black",
+      "short_name": "Segway E2 Pro",
+      "hook": "Commuter Scooter Is Back",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
+      "category": "outdoors",
+      "blurb": "Back in Best Buy's Last-Minute sale at the same price we recorded earlier this month. A commuter scooter with a quoted 21.7-mile range and Apple Find My tracking, sold by Best Buy.",
+      "label": "Ends Dec 24",
+      "expires": "2026-12-24",
+      "price": 399.99,
+      "price_checked": "2026-12-23",
+      "write_up": [
+        "The Segway E2 Pro is back on sale at Best Buy. It's $399.99 on December 23 against a comparable value of $599.99, and Best Buy is the seller. That matches what we saw when we checked it in the middle of December, so it's a repeat of a good price and not a new low. The store's Last-Minute Savings event ends December 24.",
+        "This is a commuter scooter, not a toy. Best Buy's listing quotes a range of up to 21.7 miles and a top speed of 18.6 mph, and it works with Apple's Find My, so an iPhone owner can see where it was last parked. Expect less than the quoted range in cold weather, on hills or with a heavier rider.",
+        "It fits a teenager or adult with a short, mostly flat trip to school, work or the train. Skip it for a young child, and skip it if the daily route is long or steep.",
+        "Before you buy, look up your local rules on electric scooters, and check the age and weight limits on the page. Confirm that it says E2 Pro, because Segway's scooter names are easy to mix up. Budget for a helmet and a lock as well. A boxed scooter is awkward to ship at the last minute, so store pickup is worth checking first.",
+        "If the rider really wants a gadget for fitness and getting around, the Apple Watch Series 12 is in the same sale, and it's a lot easier to wrap."
+      ],
+      "who_for": "A teenager or adult with a short, mostly flat ride to school, work or a train station.",
+      "skip_if": "The rider is a young child, or the daily route is long or hilly.",
+      "related": [
+        "apple-watch-series-12-46mm-bestbuy",
+        "apple-airtag-4-pack-2026-bestbuy",
+        "bose-soundlink-max-se-bestbuy"
+      ],
+      "source": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
+      "added": "2026-12-23",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "bambu-lab-a1-combo-bestbuy",
+      "title": "Bambu Lab A1 Combo 3D Printer",
+      "short_name": "Bambu Lab A1 Combo",
+      "hook": "Multi-Color 3D Printer",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/bambu-lab-a1-combo-3d-printer-silver/CZW2ZH33WC",
+      "category": "tech",
+      "blurb": "A 3D printer that calibrates itself and prints in more than one color, so a beginner spends less time fiddling. It's a modest markdown at Best Buy, but on the full kit with the color unit.",
+      "label": "Big gift",
+      "expires": "2026-12-26",
+      "price": 359.99,
+      "price_checked": "2026-12-23",
+      "write_up": [
+        "Best Buy has the A1 Combo at $359.99 on December 23, against a comparable value of $399.99, and Best Buy is the seller. That isn't a dramatic cut. The reason to look is what's in the box: the Combo version adds Bambu Lab's AMS lite, the unit that feeds several spools so one print can use more than one color. The page doesn't give an end date for the deal.",
+        "Early 3D printers were a hobby in themselves, with a lot of leveling and tinkering before anything useful came out. Best Buy's listing says this one handles calibration automatically and cancels some of its own motor noise. The build area is 256 mm in each direction, roughly 10 inches, which is enough for helmets in sections, desk organizers and most toys.",
+        "It suits a curious teenager, a tabletop gamer or anyone who keeps saying they could just print that. Skip it for a small child, since the nozzle and the bed get hot and the frame is open. Skip it too if you want to print tougher engineering plastics, which do better in an enclosed machine.",
+        "Before you buy, check that the listing says A1 Combo and not the plain A1. Measure the desk, leaving room for the spools beside the printer. Add filament to the order as well, so there's something to print with on day one, and read the return window.",
+        "If the person needs a computer to design on first, the HP OmniBook 3 is a Best Buy doorbuster through December 24."
+      ],
+      "who_for": "A beginner, teenager or tabletop gamer who wants color prints without much tinkering.",
+      "skip_if": "It's for a small child, or you need an enclosed printer for tougher plastics.",
+      "related": [
+        "hp-omnibook-3-16-bestbuy",
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "nintendo-splatoon-raiders-amazon"
+      ],
+      "source": "https://www.bestbuy.com/product/bambu-lab-a1-combo-3d-printer-silver/CZW2ZH33WC",
+      "added": "2026-12-23",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "life360-tile-amazon",
+      "title": "Life360 Tile Bluetooth Tracker",
+      "short_name": "Life360 Tile",
+      "hook": "Finds Keys on Any Phone",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Life360+Tile+Bluetooth+Tracker",
+      "category": "tech",
+      "blurb": "A small tracker for keys or a bag that works with both iPhone and Android, which AirTag doesn't. Tom's Guide calls it the best key finder it has tested, and it's marked down at Amazon.",
+      "label": "Stocking stuffer",
+      "expires": "2026-12-26",
+      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
+      "write_up": [
+        "Two outlets listed the Life360 Tile on sale at Amazon on December 21: Tom's Guide, in its list of small last-minute gifts, and Today, in an Amazon gift guide it updated that afternoon. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "The case for a Tile is simple: it doesn't care which phone you carry. Tom's Guide calls it the best key finder it has tested and says it works with both Apple and Android phones. Today explains how it's used. You clip it to keys, a wallet or a suitcase, make it ring when it's close by, or look up its last known location in the free Life360 app. It works the other way too, so pressing the Tile twice rings a lost phone, even one on silent.",
+        "It's a good small gift for an Android user, or for a household with a mix of phones. Skip it if everyone has an iPhone. Apple's AirTag is built into the Find My app they already use, and the four-pack is on sale at Best Buy through December 24.",
+        "Before you order, check which Tile the listing shows, because the range includes different shapes, and whether it's a single tracker or a pack. Confirm the seller, read what the free app covers and what needs a paid plan, and look at the delivery date for your address."
+      ],
+      "who_for": "Android users, or families with a mix of phones, who are always hunting for keys or a bag.",
+      "skip_if": "Everyone in the house has an iPhone; an AirTag fits in better there.",
+      "related": [
+        "apple-airtag-4-pack-2026-bestbuy",
+        "apple-earpods-lightning-amazon",
+        "amazon-fire-tv-stick-hd-2026-dec22"
+      ],
+      "added": "2026-12-23",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "nintendo-splatoon-raiders-amazon",
+      "title": "Splatoon Raiders for Nintendo Switch 2",
+      "short_name": "Splatoon Raiders",
+      "hook": "Rare Switch 2 Discount",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Splatoon+Raiders+Nintendo+Switch+2",
+      "category": "toys",
+      "blurb": "Nintendo rarely marks down its own new games, so this one stands out. It's Splatoon's paint-splashing action built for solo players, on sale as a physical copy at Amazon. Needs a Switch 2.",
+      "label": "Gift idea",
+      "expires": "2026-12-26",
+      "source": "https://www.tomsguide.com/gaming/nintendo/17-best-nintendo-switch-2-christmas-deals-on-console-bundles-must-play-games-and-essential-accessories",
+      "write_up": [
+        "Splatoon Raiders is one of this year's Nintendo Switch 2 games, and it's on sale at Amazon. Tom's Guide listed the deal on December 21 in its Switch 2 Christmas roundup. 9to5Toys picked it out on December 22 from the physical Switch 2 games on sale at Amazon and Best Buy, calling it a rare discount and the lowest price in nearly six months. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports.",
+        "The main Splatoon games are team shooters played online. This one is different. Tom's Guide describes it as a spin-off for solo players, where you take on waves of enemies with the same bright, messy style. That makes it a better fit for someone who likes the look of Splatoon but not the pressure of playing against strangers.",
+        "It's for a Switch 2 owner who likes action games and plays alone. Skip it if the person has the original Switch, because this game is made for Switch 2. Skip it too if what they really want is online team battles.",
+        "Before you order, confirm that the listing says Nintendo Switch 2 and shows the physical game, not a download code, if you want something to wrap. Check that the seller is Amazon.com, and look at the delivery date. A game that arrives after Christmas may be fine with a note in the stocking.",
+        "For younger children, the Toniebox 2 at Walmart is a screen-free choice."
+      ],
+      "who_for": "A Switch 2 owner who likes colorful action games and prefers to play solo.",
+      "skip_if": "They have the original Switch, or mainly want online team battles.",
+      "related": [
+        "toniebox-2-bluey-walmart-dec22",
+        "lego-pokemon-mewtwo-lab-walmart-dec22",
+        "amazon-fire-tv-stick-4k-2026-dec21"
+      ],
+      "added": "2026-12-23",
       "event": "holiday-gifts"
     }
   ]

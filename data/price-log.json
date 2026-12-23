@@ -79,6 +79,12 @@
           "retailer": "bestbuy",
           "price": 99.99,
           "deal": "amazon-echo-show-8-bestbuy-dec19"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 99.99,
+          "deal": "amazon-echo-show-8-bestbuy-dec19"
         }
       ]
     },
@@ -122,6 +128,12 @@
         },
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 78.99,
+          "deal": "apple-airtag-4-pack-2026-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 78.99,
           "deal": "apple-airtag-4-pack-2026-bestbuy"
@@ -218,6 +230,12 @@
           "retailer": "bestbuy",
           "price": 379,
           "deal": "apple-watch-series-12-46mm-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 379,
+          "deal": "apple-watch-series-12-46mm-bestbuy"
         }
       ]
     },
@@ -255,6 +273,17 @@
         }
       ]
     },
+    "bambu-lab-a1-combo-bestbuy": {
+      "title": "Bambu Lab A1 Combo",
+      "points": [
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 359.99,
+          "deal": "bambu-lab-a1-combo-bestbuy"
+        }
+      ]
+    },
     "barbie-dreamhouse-2026-target": {
       "title": "Barbie DreamHouse Dollhouse (2026) with 2 Pools, 2 Slides and Elevator",
       "points": [
@@ -277,6 +306,12 @@
         },
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 139.99,
+          "deal": "beats-studio-pro-duotone-bestbuy-dec22"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 139.99,
           "deal": "beats-studio-pro-duotone-bestbuy-dec22"
@@ -355,6 +390,23 @@
           "retailer": "bestbuy",
           "price": 44.99,
           "deal": "blink-outdoor-4-3cam-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 44.99,
+          "deal": "blink-outdoor-4-3cam-bestbuy"
+        }
+      ]
+    },
+    "bose-soundlink-max-se-bestbuy": {
+      "title": "Bose SoundLink Max SE",
+      "points": [
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 199,
+          "deal": "bose-soundlink-max-se-bestbuy"
         }
       ]
     },
@@ -369,6 +421,12 @@
         },
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 499.95,
+          "deal": "breville-barista-express-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 499.95,
           "deal": "breville-barista-express-bestbuy"
@@ -520,6 +578,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "google-nest-learning-thermostat-4-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy"
         }
       ]
     },
@@ -562,6 +626,12 @@
       "points": [
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "hp-omnibook-3-16-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "hp-omnibook-3-16-bestbuy"
@@ -660,6 +730,12 @@
         },
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 49.95,
+          "deal": "jbl-clip-5-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 49.95,
           "deal": "jbl-clip-5-bestbuy"
@@ -1051,6 +1127,12 @@
           "retailer": "bestbuy",
           "price": 149.99,
           "deal": "ninja-dualbrew-pro-bestbuy-dec22"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 149.99,
+          "deal": "ninja-dualbrew-pro-bestbuy-dec22"
         }
       ]
     },
@@ -1071,6 +1153,12 @@
         },
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "ninja-foodi-dz950-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "ninja-foodi-dz950-bestbuy"
@@ -1229,6 +1317,12 @@
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "philips-oneblade-360-pro-qp6552-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "philips-oneblade-360-pro-qp6552-bestbuy"
         }
       ]
     },
@@ -1371,6 +1465,12 @@
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "segway-e2-pro-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "segway-e2-pro-bestbuy-dec23"
         }
       ]
     },
@@ -1486,6 +1586,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-powerdetect-speed-ia1121-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "shark-powerdetect-speed-ia1121-bestbuy"
         }
       ]
     },
@@ -1544,6 +1650,12 @@
           "retailer": "bestbuy",
           "price": 849,
           "deal": "sonos-arc-ultra-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 849,
+          "deal": "sonos-arc-ultra-bestbuy"
         }
       ]
     },
@@ -1564,6 +1676,12 @@
         },
         {
           "date": "2026-12-22",
+          "retailer": "bestbuy",
+          "price": 749,
+          "deal": "sony-ult-tower-10-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
           "retailer": "bestbuy",
           "price": 749,
           "deal": "sony-ult-tower-10-bestbuy"
@@ -1683,6 +1801,12 @@
           "retailer": "bestbuy",
           "price": 269.99,
           "deal": "tcl-50-m8lf-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 269.99,
+          "deal": "tcl-50-m8lf-bestbuy"
         }
       ]
     },
@@ -1755,6 +1879,12 @@
           "date": "2026-12-22",
           "retailer": "bestbuy",
           "price": 299.99,
+          "deal": "theraface-mask-glo-bestbuy"
+        },
+        {
+          "date": "2026-12-23",
+          "retailer": "bestbuy",
+          "price": 279.99,
           "deal": "theraface-mask-glo-bestbuy"
         }
       ]

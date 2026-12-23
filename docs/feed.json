@@ -7,11 +7,66 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://viewdeals.com/deals/bose-soundlink-max-se-bestbuy/",
+   "url": "https://viewdeals.com/deals/bose-soundlink-max-se-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/bose-soundlink-max-se-portable-bluetooth-speaker-with-powerful-stereo-sound-deep-bass-black/J7C5V6WH5P/sku/6689816",
+   "title": "Bose SoundLink Max SE Portable Bluetooth Speaker, Black",
+   "content_text": "A big Bose speaker with a rope handle, stereo sound and an IP67 rating, now a Best Buy doorbuster through Christmas Eve. Pick it up in store if it has to be wrapped by Friday.",
+   "date_published": "2026-12-23T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/segway-e2-pro-bestbuy-dec23/",
+   "url": "https://viewdeals.com/deals/segway-e2-pro-bestbuy-dec23/",
+   "external_url": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
+   "title": "Segway E2 Pro Electric Scooter, Black",
+   "content_text": "Back in Best Buy’s Last-Minute sale at the same price we recorded earlier this month. A commuter scooter with a quoted 21.7-mile range and Apple Find My tracking, sold by Best Buy.",
+   "date_published": "2026-12-23T06:00:00Z",
+   "tags": [
+    "Outdoors"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/bambu-lab-a1-combo-bestbuy/",
+   "url": "https://viewdeals.com/deals/bambu-lab-a1-combo-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/bambu-lab-a1-combo-3d-printer-silver/CZW2ZH33WC",
+   "title": "Bambu Lab A1 Combo 3D Printer",
+   "content_text": "A 3D printer that calibrates itself and prints in more than one color, so a beginner spends less time fiddling. It’s a modest markdown at Best Buy, but on the full kit with the color unit.",
+   "date_published": "2026-12-23T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/life360-tile-amazon/",
+   "url": "https://viewdeals.com/deals/life360-tile-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Life360+Tile+Bluetooth+Tracker&tag=viewdeals01-20",
+   "title": "Life360 Tile Bluetooth Tracker",
+   "content_text": "A small tracker for keys or a bag that works with both iPhone and Android, which AirTag doesn’t. Tom’s Guide calls it the best key finder it has tested, and it’s marked down at Amazon.",
+   "date_published": "2026-12-23T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/nintendo-splatoon-raiders-amazon/",
+   "url": "https://viewdeals.com/deals/nintendo-splatoon-raiders-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Splatoon+Raiders+Nintendo+Switch+2&tag=viewdeals01-20",
+   "title": "Splatoon Raiders for Nintendo Switch 2",
+   "content_text": "Nintendo rarely marks down its own new games, so this one stands out. It’s Splatoon’s paint-splashing action built for solo players, on sale as a physical copy at Amazon. Needs a Switch 2.",
+   "date_published": "2026-12-23T06:00:00Z",
+   "tags": [
+    "Toys"
+   ]
+  },
+  {
    "id": "https://viewdeals.com/deals/apple-airpods-pro-3-amazon-dec22/",
    "url": "https://viewdeals.com/deals/apple-airpods-pro-3-amazon-dec22/",
    "external_url": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3&tag=viewdeals01-20",
    "title": "Apple AirPods Pro 3",
-   "content_text": "Apple’s best noise-cancelling earbuds are still marked down at Amazon three days before Christmas. Delivery is the catch: check the date for your ZIP code, or look at in-store pickup.",
+   "content_text": "Apple’s best noise-cancelling earbuds are still marked down at Amazon two days before Christmas. Delivery is the catch: check the date for your ZIP code before you pay.",
    "date_published": "2026-12-22T06:00:00Z",
    "tags": [
     "Tech"
@@ -172,17 +227,6 @@
    ]
   },
   {
-   "id": "viewdeals-nex-playground-bestbuy-dec20",
-   "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
-   "external_url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
-   "title": "Nex Playground Interactive Game System, 64 GB",
-   "content_text": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
-   "date_published": "2026-12-20T06:00:00Z",
-   "tags": [
-    "Toys"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
    "url": "https://viewdeals.com/deals/apple-airpods-5-amazon/",
    "external_url": "https://www.amazon.com/s?k=Apple+AirPods+5&tag=viewdeals01-20",
@@ -268,17 +312,6 @@
    "date_published": "2026-12-19T06:00:00Z",
    "tags": [
     "Smart Home"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/theragun-relief-amazon/",
-   "url": "https://viewdeals.com/deals/theragun-relief-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Therabody+Theragun+Relief+Massage+Gun&tag=viewdeals01-20",
-   "title": "Therabody Theragun Relief Massage Gun",
-   "content_text": "Therabody’s simplest massage gun, with three speeds and three attachments, is marked down in Theragun’s own Amazon store. An easy gift for sore shoulders, runners and anyone who sits all day.",
-   "date_published": "2026-12-19T06:00:00Z",
-   "tags": [
-    "Beauty"
    ]
   },
   {

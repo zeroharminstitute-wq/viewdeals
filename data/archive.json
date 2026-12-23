@@ -3533,6 +3533,51 @@
         "amazon-echo-time-amazon",
         "apple-airtag-4-pack-2026-bestbuy"
       ]
+    },
+    {
+      "id": "theragun-relief-amazon",
+      "title": "Therabody Theragun Relief Massage Gun",
+      "short_name": "Theragun Relief",
+      "hook": "Simple Massage Gun Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Therabody+Theragun+Relief+Massage+Gun",
+      "category": "beauty",
+      "blurb": "Therabody's simplest massage gun, with three speeds and three attachments, is marked down in Theragun's own Amazon store. An easy gift for sore shoulders, runners and anyone who sits all day.",
+      "label": "Gift idea",
+      "added": "2026-12-19",
+      "expires": "2026-12-22",
+      "event": "holiday-gifts",
+      "source": "https://9to5toys.com/2026/12/18/theragun-relief-massage-gun/",
+      "write_up": [
+        "The Theragun Relief is the entry model in Therabody's line of massage guns, and it is on sale at Amazon ahead of Christmas. 9to5Toys reported the deal on December 18 from Theragun's official Amazon storefront, in three colors, and said that in the past year the price has been lower only during one short Lightning deal over Black Friday weekend. NBC Select listed the same deal on December 18 and found matching prices at Best Buy and at Therabody's own site. We could not open Amazon's page ourselves, so this rests on those two reports.",
+        "It is a simple tool. NBC Select describes three speed settings and up to 2,400 percussions per minute. 9to5Toys notes the triangular grip, which lets you hold it at different angles, and the three attachments in the box: a dampener for tender spots, a standard ball for general use and a thumb for the lower back.",
+        "It suits someone with everyday aches, a new runner or gym-goer, or a parent who would never buy one for themselves. Skip it for a serious athlete who wants deeper pressure, more speeds or app-guided routines; Therabody's Prime and Pro models are built for that and cost more.",
+        "Before you buy, check that the seller is Theragun's or Therabody's own store, or Amazon.com, because massage guns attract look-alike listings. Confirm the color, since not every color is always in the deal, and read the delivery date and the return window for gifts.",
+        "If you'd rather see it in person or pick it up today, NBC Select found the same deal at Best Buy. For another self-care gift on this site, the Nespresso Vertuo Pop+ Deluxe is in Amazon's weekend sale."
+      ],
+      "who_for": "Someone with everyday aches or a new workout habit who would enjoy a simple, well-made massage gun.",
+      "skip_if": "They are a serious athlete who wants deeper pressure, more speeds or app-guided routines.",
+      "related": [
+        "nespresso-vertuo-pop-plus-deluxe-amazon",
+        "beats-studio-pro-bestbuy-dec18",
+        "apple-watch-series-12-46mm-bestbuy"
+      ]
+    },
+    {
+      "id": "nex-playground-bestbuy-dec20",
+      "product": "nex-playground-bestbuy",
+      "title": "Nex Playground Interactive Game System, 64 GB",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/nex-playground-interactive-game-system-64-gb/J3Q5RY2VVT/sku/6593566",
+      "category": "toys",
+      "blurb": "The motion-camera console that gets kids up and moving, with no controllers to lose, is $60 off at Best Buy. Shipping still showed arrival before Christmas this morning.",
+      "label": "Ends Dec 22",
+      "added": "2026-12-20",
+      "expires": "2026-12-22",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals",
+      "price": 239,
+      "price_checked": "2026-12-22"
     }
   ]
 }
