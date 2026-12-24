@@ -3578,6 +3578,79 @@
       "source": "https://www.bestbuy.com/top-deals",
       "price": 239,
       "price_checked": "2026-12-22"
+    },
+    {
+      "id": "apple-airpods-5-amazon",
+      "title": "Apple AirPods 5 with Active Noise Cancellation",
+      "short_name": "Apple AirPods 5",
+      "hook": "Last-Minute Apple Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+AirPods+5",
+      "category": "tech",
+      "blurb": "Apple's newest standard AirPods, with noise cancelling, are back in stock and marked down at Amazon for the last sale weekend before Christmas. An easy gift for anyone with an iPhone.",
+      "label": "Gift idea",
+      "added": "2026-12-20",
+      "expires": "2026-12-23",
+      "event": "holiday-gifts",
+      "source": "https://www.nbcnews.com/select/shopping/super-saturday-sales-2026-rcna615385",
+      "write_up": [
+        "Two deal desks we trust both list Apple's AirPods 5 as an Amazon deal in their December 19 Super Saturday coverage: NBC Select has them in its roundup, and 9to5Toys lists them as back in stock. 9to5Mac, writing the same day, describes the price as matching the all-time low. Amazon blocks our automated checks, so we could not open the listing ourselves; this deal rests on those reports. That sale event ended on December 20, but 9to5Toys still listed the AirPods 5 on sale at Amazon on December 22.",
+        "The AirPods 5 are Apple's standard, open-fit earbuds rather than the in-ear Pro model, and this version has active noise cancellation. They pair with an iPhone in one tap and switch between Apple devices on the same account, which is most of the appeal for an Apple household.",
+        "They suit an iPhone owner who wants a simple, comfortable pair for calls, podcasts and the commute. Skip them if the person uses Android, where most of the Apple extras disappear, or if they want the stronger seal and quieter noise cancelling of an in-ear design.",
+        "Before you buy, check which case the listing shows. Reports this month say the markdown applies to the version with the USB-C charging case, not the wireless-charging case. Make sure it is sold by Amazon.com, not a marketplace seller, and read the delivery date: MacRumors warned on December 14 that some orders were showing arrival after Christmas.",
+        "For stronger noise cancelling, the AirPods Pro 3 are on sale at Amazon too. For an Android user, the JBL Clip 5 speaker at Best Buy is a cheaper, brand-neutral gift."
+      ],
+      "who_for": "An iPhone owner who wants comfortable, open-fit earbuds with noise cancelling for calls and the commute.",
+      "skip_if": "They use an Android phone, or want the tighter in-ear fit and stronger noise cancelling of a Pro model.",
+      "related": [
+        "apple-airpods-pro-3-amazon-dec22",
+        "jbl-clip-5-bestbuy",
+        "beats-studio-pro-duotone-bestbuy-dec22"
+      ]
+    },
+    {
+      "id": "amazon-echo-time-amazon",
+      "title": "Amazon Echo Time Smart Alarm Clock with Alexa+",
+      "short_name": "Amazon Echo Time",
+      "hook": "Alexa+ Bedside Clock",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Echo+Time",
+      "category": "smart-home",
+      "blurb": "Amazon's new nightstand Echo has a small round touchscreen, no camera, and a smart alarm that tries to wake you during lighter sleep. It is part of Amazon's last big sale before Christmas.",
+      "label": "Gift idea",
+      "added": "2026-12-20",
+      "expires": "2026-12-23",
+      "event": "holiday-gifts",
+      "source": "https://www.tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026",
+      "write_up": [
+        "Tom's Guide and 9to5Toys both list the Echo Time as an Amazon deal in their December 19 Super Saturday roundups, and 9to5Toys calls it an all-time low. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Amazon's two-day sale ended on December 20, and 9to5Toys still listed this deal on December 21.",
+        "The Echo Time is a bedside alarm clock built around Alexa+. Engadget and BGR both describe a round 3.2-inch touchscreen with many clock faces and no camera, which matters to people who don't want a lens in the bedroom. Its headline feature is an optional smart alarm: contactless sensing tracks your breathing and tries to wake you during lighter sleep within a window before your set time. It also has sleep sounds, a sunrise mode that can work with compatible smart lights, and a built-in hub for Zigbee and Matter-over-Thread devices.",
+        "It's for someone who wants a tidy, camera-free clock that can also run the lights and answer questions. Skip it if sound quality matters: both reviews call the speaker middling, and BGR says HomePod mini-class speakers sound better. Skip it too if you won't pay for Alexa+, because BGR says the smart alarm and sleep sensing need it once the free access ends; Alexa+ is included with Prime.",
+        "Check that the listing is the Echo Time itself, not a bundle with a stand, and that it is sold by Amazon.com. Read the delivery date if it's a Christmas gift.",
+        "If you want a bigger screen for video calls and camera feeds, the Echo Show 8 is a Best Buy Last Minute Deal. For a smarter thermostat rather than a clock, see the Nest Learning Thermostat deal."
+      ],
+      "who_for": "Someone who wants a camera-free bedside clock with Alexa, sleep sounds and a gentler wake-up.",
+      "skip_if": "Speaker quality matters to you, or you won't pay for Alexa+, which the smart alarm needs.",
+      "related": [
+        "amazon-echo-show-8-bestbuy-dec19",
+        "google-nest-learning-thermostat-4-bestbuy",
+        "blink-outdoor-4-3cam-bestbuy"
+      ]
+    },
+    {
+      "id": "jbl-clip-5-bestbuy",
+      "title": "JBL Clip 5 Portable Bluetooth Speaker, Black",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
+      "category": "tech",
+      "blurb": "JBL's clip-on speaker is waterproof, small enough for a backpack strap, and $30 off at Best Buy. A safe stocking-stuffer pick for teens and adults alike.",
+      "label": "Stocking stuffer",
+      "added": "2026-12-20",
+      "expires": "2026-12-23",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
+      "price": 49.95,
+      "price_checked": "2026-12-23"
     }
   ]
 }

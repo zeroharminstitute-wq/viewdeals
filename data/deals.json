@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "deals": [
     {
       "id": "sonos-arc-ultra-bestbuy",
@@ -15,7 +15,7 @@
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals",
       "price": 849,
-      "price_checked": "2026-12-23",
+      "price_checked": "2026-12-24",
       "write_up": [
         "Best Buy lists the black Sonos Arc Ultra at $849 today, with a comparable value of $1,099 on the page. It sits on Best Buy's Top Deals page and is sold by Best Buy; the page doesn't give an end date, so treat it as a short-lived markdown.",
         "The Arc Ultra is Sonos's flagship soundbar. Best Buy describes it as a 9.1.4-channel bar with Dolby Atmos, so it is meant to fill a room from one box, and like other Sonos speakers it joins a Sonos system run from the Sonos app. You can add a Sonos sub and a pair of rear speakers later rather than buying everything at once.",
@@ -92,64 +92,6 @@
       "source": "https://www.bestbuy.com/product/amazon-echo-show-8-newest-model-vibrant-hd-8-7-display-with-spatial-audio-designed-for-alexa-graphite/J39TLSRKP2",
       "price": 99.99,
       "price_checked": "2026-12-23"
-    },
-    {
-      "id": "apple-airpods-5-amazon",
-      "title": "Apple AirPods 5 with Active Noise Cancellation",
-      "short_name": "Apple AirPods 5",
-      "hook": "Last-Minute Apple Gift",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Apple+AirPods+5",
-      "category": "tech",
-      "blurb": "Apple's newest standard AirPods, with noise cancelling, are back in stock and marked down at Amazon for the last sale weekend before Christmas. An easy gift for anyone with an iPhone.",
-      "label": "Gift idea",
-      "added": "2026-12-20",
-      "expires": "2026-12-23",
-      "event": "holiday-gifts",
-      "source": "https://www.nbcnews.com/select/shopping/super-saturday-sales-2026-rcna615385",
-      "write_up": [
-        "Two deal desks we trust both list Apple's AirPods 5 as an Amazon deal in their December 19 Super Saturday coverage: NBC Select has them in its roundup, and 9to5Toys lists them as back in stock. 9to5Mac, writing the same day, describes the price as matching the all-time low. Amazon blocks our automated checks, so we could not open the listing ourselves; this deal rests on those reports. That sale event ended on December 20, but 9to5Toys still listed the AirPods 5 on sale at Amazon on December 22.",
-        "The AirPods 5 are Apple's standard, open-fit earbuds rather than the in-ear Pro model, and this version has active noise cancellation. They pair with an iPhone in one tap and switch between Apple devices on the same account, which is most of the appeal for an Apple household.",
-        "They suit an iPhone owner who wants a simple, comfortable pair for calls, podcasts and the commute. Skip them if the person uses Android, where most of the Apple extras disappear, or if they want the stronger seal and quieter noise cancelling of an in-ear design.",
-        "Before you buy, check which case the listing shows. Reports this month say the markdown applies to the version with the USB-C charging case, not the wireless-charging case. Make sure it is sold by Amazon.com, not a marketplace seller, and read the delivery date: MacRumors warned on December 14 that some orders were showing arrival after Christmas.",
-        "For stronger noise cancelling, the AirPods Pro 3 are on sale at Amazon too. For an Android user, the JBL Clip 5 speaker at Best Buy is a cheaper, brand-neutral gift."
-      ],
-      "who_for": "An iPhone owner who wants comfortable, open-fit earbuds with noise cancelling for calls and the commute.",
-      "skip_if": "They use an Android phone, or want the tighter in-ear fit and stronger noise cancelling of a Pro model.",
-      "related": [
-        "apple-airpods-pro-3-amazon-dec22",
-        "jbl-clip-5-bestbuy",
-        "beats-studio-pro-duotone-bestbuy-dec22"
-      ]
-    },
-    {
-      "id": "amazon-echo-time-amazon",
-      "title": "Amazon Echo Time Smart Alarm Clock with Alexa+",
-      "short_name": "Amazon Echo Time",
-      "hook": "Alexa+ Bedside Clock",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Echo+Time",
-      "category": "smart-home",
-      "blurb": "Amazon's new nightstand Echo has a small round touchscreen, no camera, and a smart alarm that tries to wake you during lighter sleep. It is part of Amazon's last big sale before Christmas.",
-      "label": "Gift idea",
-      "added": "2026-12-20",
-      "expires": "2026-12-23",
-      "event": "holiday-gifts",
-      "source": "https://www.tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026",
-      "write_up": [
-        "Tom's Guide and 9to5Toys both list the Echo Time as an Amazon deal in their December 19 Super Saturday roundups, and 9to5Toys calls it an all-time low. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Amazon's two-day sale ended on December 20, and 9to5Toys still listed this deal on December 21.",
-        "The Echo Time is a bedside alarm clock built around Alexa+. Engadget and BGR both describe a round 3.2-inch touchscreen with many clock faces and no camera, which matters to people who don't want a lens in the bedroom. Its headline feature is an optional smart alarm: contactless sensing tracks your breathing and tries to wake you during lighter sleep within a window before your set time. It also has sleep sounds, a sunrise mode that can work with compatible smart lights, and a built-in hub for Zigbee and Matter-over-Thread devices.",
-        "It's for someone who wants a tidy, camera-free clock that can also run the lights and answer questions. Skip it if sound quality matters: both reviews call the speaker middling, and BGR says HomePod mini-class speakers sound better. Skip it too if you won't pay for Alexa+, because BGR says the smart alarm and sleep sensing need it once the free access ends; Alexa+ is included with Prime.",
-        "Check that the listing is the Echo Time itself, not a bundle with a stand, and that it is sold by Amazon.com. Read the delivery date if it's a Christmas gift.",
-        "If you want a bigger screen for video calls and camera feeds, the Echo Show 8 is a Best Buy Last Minute Deal. For a smarter thermostat rather than a clock, see the Nest Learning Thermostat deal."
-      ],
-      "who_for": "Someone who wants a camera-free bedside clock with Alexa, sleep sounds and a gentler wake-up.",
-      "skip_if": "Speaker quality matters to you, or you won't pay for Alexa+, which the smart alarm needs.",
-      "related": [
-        "amazon-echo-show-8-bestbuy-dec19",
-        "google-nest-learning-thermostat-4-bestbuy",
-        "blink-outdoor-4-3cam-bestbuy"
-      ]
     },
     {
       "id": "tcl-50-m8lf-bestbuy",
@@ -246,21 +188,6 @@
       ]
     },
     {
-      "id": "jbl-clip-5-bestbuy",
-      "title": "JBL Clip 5 Portable Bluetooth Speaker, Black",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
-      "category": "tech",
-      "blurb": "JBL's clip-on speaker is waterproof, small enough for a backpack strap, and $30 off at Best Buy. A safe stocking-stuffer pick for teens and adults alike.",
-      "label": "Stocking stuffer",
-      "added": "2026-12-20",
-      "expires": "2026-12-23",
-      "event": "holiday-gifts",
-      "source": "https://www.bestbuy.com/product/jbl-clip-5-portable-bluetooth-speaker-2024-black/J7LXFWXQ2C/sku/6582044",
-      "price": 49.95,
-      "price_checked": "2026-12-23"
-    },
-    {
       "id": "sony-ult-tower-10-bestbuy",
       "title": "Sony ULT TOWER 10 Party Speaker with Wireless Microphone",
       "retailer": "bestbuy",
@@ -331,9 +258,9 @@
       "category": "tech",
       "blurb": "Apple's 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is still on sale at Amazon after the weekend sale ended. It's the laptop Tom's Guide calls the one to get for most people.",
       "added": "2026-12-21",
-      "expires": "2026-12-24",
+      "expires": "2026-12-26",
       "event": "holiday-gifts",
-      "source": "https://www.tomsguide.com/sales-events/37-best-amazon-weekend-deals-to-shop-before-christmas-last-minute-finds-from-apple-lego-skechers-and-more",
+      "source": "https://9to5toys.com/2026/12/23/most-affordable-m5-macbook-air-deal-holiday-delivery/",
       "write_up": [
         "Tom's Guide lists the 13-inch M5 MacBook Air as an Amazon deal in its December 19 weekend roundup. 9to5Toys listed the same price in its December 20 Super Sunday roundup and says it has been at that level since Black Friday. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. We listed it for Super Saturday; it's back because both sources still show it.",
         "Tom's Guide gives the specs: a 13.6-inch 2560 x 1664 display, the M5 chip, 16GB of memory, a 512GB SSD, Wi-Fi 7 and Bluetooth 6. Its review calls it the laptop to get for most people, and says owners of an M3 Mac or older will notice a big jump in speed. The base model now starts with 512GB of storage instead of 256GB.",
@@ -359,7 +286,6 @@
       "category": "home",
       "blurb": "Breville's long-running Barista Express, with a burr grinder, steam wand and pressure gauge in one machine, is a Best Buy Last Minute Deal through Christmas Eve, sold by Best Buy.",
       "label": "Ends Dec 24",
-      "featured": true,
       "added": "2026-12-21",
       "expires": "2026-12-24",
       "event": "holiday-gifts",
@@ -454,8 +380,8 @@
       "blurb": "Apple's best noise-cancelling earbuds are still marked down at Amazon two days before Christmas. Delivery is the catch: check the date for your ZIP code before you pay.",
       "label": "Check delivery",
       "featured": true,
-      "expires": "2026-12-25",
-      "source": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/",
+      "expires": "2026-12-26",
+      "source": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts",
       "write_up": [
         "AirPods Pro 3 are still on sale at Amazon. 9to5Toys listed the deal again on the morning of December 23, and on December 22 it called the price an all-time low. Slickdeals put the same Amazon deal on its front page on December 21. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date.",
         "The catch is timing. 9to5Toys says only some of Amazon's Apple deals can still land before Christmas, so treat the delivery date shown for your ZIP code as the answer. If the gift has to be under the tree, look for store pickup near you, even if the price is less good. If a few days late is fine, there is no need to rush to a store.",
@@ -648,7 +574,6 @@
       "category": "tech",
       "blurb": "A big Bose speaker with a rope handle, stereo sound and an IP67 rating, now a Best Buy doorbuster through Christmas Eve. Pick it up in store if it has to be wrapped by Friday.",
       "label": "Doorbuster",
-      "featured": true,
       "expires": "2026-12-24",
       "price": 199,
       "price_checked": "2026-12-23",
@@ -789,6 +714,179 @@
       ],
       "added": "2026-12-23",
       "event": "holiday-gifts"
+    },
+    {
+      "id": "bose-quietcomfort-headphones-amazon",
+      "title": "Bose QuietComfort Headphones (first generation)",
+      "short_name": "Bose QuietComfort",
+      "hook": "Older Model, Record Low",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Bose+QuietComfort+Headphones",
+      "category": "tech",
+      "blurb": "Bose has a newer QuietComfort now, and the original is deeply marked down. It still does the job most people buy Bose for: quiet, comfortable listening on a plane or in an office.",
+      "featured": true,
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts",
+      "write_up": [
+        "TechRadar and 9to5Toys both list the original Bose QuietComfort Headphones as an Amazon deal in articles dated December 23. TechRadar calls it a new lowest-ever price. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports.",
+        "The timing makes sense: Bose released a second-generation QuietComfort this year, and older versions usually get cheaper once a replacement arrives. TechRadar's writer, who has used a pair for a long time, still calls the original a top choice for noise cancelling on a budget and cites 24 hours of battery life.",
+        "It's for someone who wants over-ear noise cancelling for flights, commuting or a shared office and doesn't need this year's model. Skip it if you want Bose's strongest noise cancelling, which is the job of the pricier QuietComfort Ultra, or if you find over-ear headphones too warm for the gym.",
+        "The names are easy to mix up, so read the listing slowly. This deal is for the QuietComfort Headphones, not the QuietComfort Headphones (2nd Gen), the QuietComfort Ultra or the QuietComfort Earbuds, all of which are also on sale. TechRadar notes that not every finish is discounted, so click through the colors. Check that the seller is Amazon.com, that the item is new rather than renewed, and how long you have to return it. Most orders placed now will arrive after Christmas.",
+        "If you use an iPhone and want Apple's extras, compare the AirPods Max 2. For something pocketable, the AirPods Pro 3 are on sale at Amazon too."
+      ],
+      "who_for": "A traveler or office worker who wants comfortable noise cancelling and doesn't mind last generation's model.",
+      "skip_if": "You want Bose's newest version or its strongest noise cancelling, or you prefer earbuds.",
+      "related": [
+        "bose-quietcomfort-ultra-2-amazon",
+        "apple-airpods-max-2-amazon",
+        "apple-airpods-pro-3-amazon-dec22"
+      ]
+    },
+    {
+      "id": "apple-airpods-max-2-amazon",
+      "product": "apple-airpods-max-2-walmart",
+      "title": "Apple AirPods Max 2 Over-Ear Headphones",
+      "short_name": "AirPods Max 2",
+      "hook": "Back at Its Record Low",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+AirPods+Max+2",
+      "category": "tech",
+      "blurb": "Apple's top headphones rarely move far from list price, and two deal desks say Amazon has them back at their lowest yet. Best for people already deep in Apple gear.",
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts",
+      "write_up": [
+        "TechRadar and 9to5Toys both reported this Amazon deal on December 23. TechRadar describes it as a return to the cheapest the AirPods Max 2 have been, and says it covers every color; 9to5Toys also labels it an all-time low. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports.",
+        "These are Apple's over-ear headphones with noise cancelling. TechRadar's audio editor, who uses a pair daily, rates them the best sound and noise cancellation you can get for an iPhone. As with other AirPods, much of what you pay for is how easily they pair and switch between Apple devices.",
+        "They suit someone with an iPhone and a Mac or iPad who wears headphones for hours at a desk and wants one pair for all of it. Skip them if you use Android or Windows, where most of those extras disappear, or if you want something light for travel or exercise.",
+        "Before you buy, check that the listing says AirPods Max 2 and not the older AirPods Max, which can look nearly the same in photos. Pick the color first, since 9to5Toys lists the Silver (RED) version as a smaller markdown. Confirm that Amazon.com is the seller, and read the delivery date and return window. If you'd rather shop in person, Best Buy's Top Deals page also shows savings on select AirPods Max 2, ending tonight.",
+        "For far less money, the original Bose QuietComfort Headphones are the better value and work equally well with any phone. The AirPods Pro 3 give an iPhone owner noise cancelling in a pocket-size case."
+      ],
+      "who_for": "Someone with several Apple devices who wears over-ear headphones for hours a day.",
+      "skip_if": "You use Android or Windows, or want light headphones for travel or the gym.",
+      "related": [
+        "bose-quietcomfort-headphones-amazon",
+        "apple-airpods-pro-3-amazon-dec22",
+        "apple-macbook-air-13-m5-amazon-dec21"
+      ]
+    },
+    {
+      "id": "google-fitbit-air-amazon",
+      "title": "Google Fitbit Air Fitness Tracker",
+      "short_name": "Google Fitbit Air",
+      "hook": "First Price Cut",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Google+Fitbit+Air",
+      "category": "tech",
+      "blurb": "A small, simple tracker for people who don't want a smartwatch. This is its first markdown at Amazon, just as New Year fitness plans get written.",
+      "label": "New Year pick",
+      "featured": true,
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more",
+      "write_up": [
+        "The Fitbit Air is one of Google's newest trackers, and TechRadar reported its first price cut in a December 23 roundup of Amazon deals, calling it a record low. 9to5Google's deals column said the same that day, and lists the Special Edition and the Fitbit Edge as marked down too. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. The saving is modest, so buy it because you want it, not because of the size of the cut.",
+        "TechRadar describes the Air as a lightweight, minimalist way to track your health. It measures heart rate, steps, calories, skin temperature and blood oxygen, runs for about seven days on a charge and charges quickly. The data goes to the Google Health app, which handles workouts, sleep and guidance.",
+        "It's a good fit for someone starting a walking, running or sleep habit in January who wants the numbers without another screen asking for attention. Skip it if you want apps, maps, calls or message replies on your wrist; that's a smartwatch's job. Serious runners who train by pace and distance should look at a dedicated running watch.",
+        "Before you buy, check that your phone is supported and which Google Health features are free, because some fitness services keep their deeper coaching behind a subscription. Check whether you're looking at the standard or Special Edition band, that Amazon.com is the seller, and the return window in case it isn't comfortable to sleep in.",
+        "If you'd rather have a full smartwatch and use an iPhone, the Apple Watch Series 12 is a Best Buy Last Minute Deal through tonight."
+      ],
+      "who_for": "Someone starting a fitness or sleep habit in January who wants simple tracking, not a smartwatch.",
+      "skip_if": "You want apps, maps or message replies on your wrist, or you train seriously by pace and distance.",
+      "related": [
+        "bose-quietcomfort-headphones-amazon",
+        "apple-airpods-pro-3-amazon-dec22",
+        "samsung-galaxy-s26-ultra-512gb-amazon"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s26-ultra-512gb-amazon",
+      "title": "Samsung Galaxy S26 Ultra, 512GB, Unlocked",
+      "short_name": "Galaxy S26 Ultra",
+      "hook": "512GB Without a Contract",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Samsung+Galaxy+S26+Ultra+512GB+unlocked",
+      "category": "tech",
+      "blurb": "Samsung's biggest flagship is marked down with no trade-in or new phone line needed. The 512GB version is the one both of our sources list, and it leaves room for years of photos and video.",
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more",
+      "write_up": [
+        "TechRadar and 9to5Google both list the 512GB Galaxy S26 Ultra as an Amazon deal in articles dated December 23. TechRadar says it's back to its lowest price since Black Friday. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports.",
+        "What makes this worth a look is what it doesn't ask for. Many of the biggest phone offers need a trade-in, a new line or years of bill credits. 9to5Google describes this one as a straight discount on a new phone. TechRadar, for its part, calls the S26 Ultra the best Android phone on the market, for its fast chip, its cameras and its large display.",
+        "It's for an Android user who keeps a phone for years, shoots a lot of video and wants to own the phone outright. Skip it if you'd be happy with a smaller or cheaper phone, or if you like to have the newest model: Samsung has tended to announce its next Galaxy S phones early in the year.",
+        "Before you buy, check the storage size, since the 256GB and 1TB versions sit on the same page. Make sure the listing says unlocked and US version, that it's new rather than renewed, and that Amazon.com is the seller. Then compare Samsung's own store, where 9to5Google found a separate discount for people paying with PayPal.",
+        "For headphones to go with it, the Bose QuietComfort works well with any Android phone, unlike AirPods."
+      ],
+      "who_for": "An Android user who wants a top-end phone outright, with no trade-in or carrier plan.",
+      "skip_if": "A smaller or cheaper phone would do, or you'd rather wait for Samsung's next model.",
+      "related": [
+        "bose-quietcomfort-headphones-amazon",
+        "google-fitbit-air-amazon",
+        "bose-quietcomfort-ultra-2-amazon"
+      ]
+    },
+    {
+      "id": "bose-quietcomfort-ultra-2-amazon",
+      "title": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Headphones+2nd+Gen",
+      "category": "tech",
+      "blurb": "Bose's flagship noise-cancelling headphones, at what TechRadar calls their lowest yet. The pick for Android owners who care most about silence. Check each color, because markdowns can differ.",
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts"
+    },
+    {
+      "id": "apple-macbook-neo-256gb-walmart",
+      "product": "apple-macbook-neo-256gb-amazon",
+      "title": "Apple MacBook Neo 13-inch, A18 Pro, 8GB, 256GB SSD",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-256GB-SSD-Indigo/19717318352",
+      "category": "tech",
+      "blurb": "Apple's budget laptop is a Rollback on Walmart's deals page. Plenty for school, email and streaming; pick the MacBook Air for heavier work. Resold units share the page, so check the seller and condition.",
+      "label": "Rollback",
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "bissell-little-green-3369-walmart-dec24",
+      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+      "category": "home",
+      "blurb": "A small spot cleaner for carpet, sofas and car seats, and a Rollback again on Walmart's deals page. Well timed for whatever gets spilled at Christmas dinner.",
+      "label": "Rollback",
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "lego-pokemon-pikachu-training-house-walmart-dec24",
+      "title": "LEGO Pokémon SMART Play: Training House with Pikachu (72164)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Training-House-Pikachu-All-in-One-Set-SMART-Brick-Pok-mon-Figure-4-Tags-Charger-Interactive-Toy-Gift-Boys-Girls-Ages-6-72164/18677920901",
+      "category": "toys",
+      "blurb": "The set to start with in LEGO's interactive Pokémon line, because the SMART Brick and charger are in the box. It's a Rollback at Walmart, whose deals page showed store pickup this morning.",
+      "label": "Rollback",
+      "added": "2026-12-24",
+      "expires": "2026-12-27",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "hisense-75-qd5-roku-bestbuy",
+      "title": "Hisense 75\" Class QD5 Hi-QLED 4K Smart Roku TV (2026)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/hisense-75-class-qd5-hi-qled-series-4k-uhd-smart-roku-tv-2026/J3Z9Z42ZQG/sku/6685579",
+      "category": "tech",
+      "blurb": "The headline TV among Best Buy's last doorbusters before Christmas: a 75-inch 2026 set with Roku built in. A lot of screen for a family room, if there's still stock near you today.",
+      "label": "Ends tonight",
+      "added": "2026-12-24",
+      "expires": "2026-12-24",
+      "event": "holiday-gifts",
+      "source": "https://www.bestbuy.com/top-deals"
     }
   ]
 }
