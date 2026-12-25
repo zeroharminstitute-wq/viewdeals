@@ -281,6 +281,12 @@
           "retailer": "bestbuy",
           "price": 359.99,
           "deal": "bambu-lab-a1-combo-bestbuy"
+        },
+        {
+          "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 359.99,
+          "deal": "bambu-lab-a1-combo-bestbuy"
         }
       ]
     },
@@ -584,6 +590,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "google-nest-learning-thermostat-4-bestbuy"
+        },
+        {
+          "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
         }
       ]
     },
@@ -1323,6 +1335,12 @@
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "philips-oneblade-360-pro-qp6552-bestbuy"
+        },
+        {
+          "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "philips-oneblade-360-pro-qp6552-bestbuy-dec25"
         }
       ]
     },
@@ -1471,6 +1489,12 @@
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "segway-e2-pro-bestbuy-dec23"
+        },
+        {
+          "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "segway-e2-pro-bestbuy-dec25"
         }
       ]
     },
@@ -1858,6 +1882,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "tcl-65-s4cf-fire-tv"
+        },
+        {
+          "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 279.99,
+          "deal": "tcl-65-s4cf-fire-tv-dec25"
         }
       ]
     },
