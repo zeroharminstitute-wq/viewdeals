@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "deals": [
     {
       "id": "apple-macbook-air-13-m5-amazon-dec21",
       "product": "apple-macbook-air-13-m5-amazon",
       "title": "Apple MacBook Air 13-inch, M5 chip, 16GB memory, 512GB SSD",
       "short_name": "MacBook Air 13 M5",
-      "hook": "512GB Base Model Gift",
+      "hook": "512GB, Still on Sale",
       "retailer": "amazon",
       "url": "https://www.amazon.com/s?k=Apple+MacBook+Air+13+inch+M5+16GB+512GB",
       "category": "tech",
-      "blurb": "Apple's 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is still on sale at Amazon after the weekend sale ended. It's the laptop Tom's Guide calls the one to get for most people.",
+      "blurb": "Apple's 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB drive is still on sale at Amazon after Christmas. It's the laptop Tom's Guide calls the one to get for most people.",
       "added": "2026-12-21",
-      "expires": "2026-12-26",
+      "expires": "2026-12-29",
       "event": "holiday-gifts",
-      "source": "https://9to5toys.com/2026/12/23/most-affordable-m5-macbook-air-deal-holiday-delivery/",
+      "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026",
       "write_up": [
-        "Tom's Guide lists the 13-inch M5 MacBook Air as an Amazon deal in its December 19 weekend roundup. 9to5Toys listed the same price in its December 20 Super Sunday roundup and says it has been at that level since Black Friday. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. We listed it for Super Saturday and kept it because 9to5Toys reported it again on December 23.",
+        "The 13-inch M5 MacBook Air is still an Amazon deal after Christmas. Tom's Guide lists it in its December 26 after-Christmas roundup, and 9to5Toys has it at the same price in its December 25 look at Amazon's Winter Sale. 9to5Toys reported on December 20 that the price had held since Black Friday. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports.",
         "Tom's Guide gives the specs: a 13.6-inch 2560 x 1664 display, the M5 chip, 16GB of memory, a 512GB SSD, Wi-Fi 7 and Bluetooth 6. Its review calls it the laptop to get for most people, and says owners of an M3 Mac or older will notice a big jump in speed. The base model now starts with 512GB of storage instead of 256GB.",
-        "It's for a student, a writer or anyone moving off an aging Mac who wants a quiet, fanless laptop with long battery life. Skip it if you mainly need a bigger screen, where the 15-inch Air is the better buy, or if the person uses Windows-only software. If the budget is tighter, Apple's MacBook Neo sits below it.",
+        "It's for a student, a writer or anyone moving off an aging Mac who wants a quiet, fanless laptop with long battery life. Skip it if you mainly need a bigger screen, where the 15-inch Air, also on sale at Amazon, is the better buy, or if the person uses Windows-only software. If the budget is tighter, Apple's MacBook Neo sits below it.",
         "Before you order, check the color, which the sources say sells at the same price in several finishes, and the memory and storage on the listing, since other configurations cost more. Make sure it's sold by Amazon.com rather than a third-party seller, and read the delivery date for your ZIP code.",
         "If you want headphones to go with it, the AirPods Pro 3 and AirPods Max 2 are both on sale at Amazon too."
       ],
       "who_for": "A student, writer or older-Mac owner who wants a fast, quiet everyday laptop.",
       "skip_if": "You need a 15-inch screen or Windows-only software, or the budget is under MacBook Air money.",
       "related": [
+        "apple-macbook-air-15-m5-amazon",
         "apple-airpods-max-2-amazon",
-        "apple-airpods-pro-3-amazon-dec22",
         "bambu-lab-a1-combo-bestbuy"
       ]
     },
@@ -35,16 +35,16 @@
       "product": "apple-airpods-pro-3",
       "title": "Apple AirPods Pro 3",
       "short_name": "AirPods Pro 3",
-      "hook": "Top iPhone Earbud Gift",
+      "hook": "Top iPhone Earbuds",
       "retailer": "amazon",
       "url": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3",
       "category": "tech",
       "blurb": "Apple's best noise-cancelling earbuds are still marked down at Amazon. Our sources have shown different sale prices, so compare a second store before you pay.",
-      "expires": "2026-12-26",
-      "source": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts",
+      "expires": "2026-12-29",
+      "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026",
       "write_up": [
-        "AirPods Pro 3 are still on sale at Amazon. 9to5Toys listed the deal again on the morning of December 23, and on December 22 it called the price an all-time low. Slickdeals put the same Amazon deal on its front page on December 21. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date.",
-        "The catch is that the size of the markdown may be moving. The holiday-week reports we read did not all show the same Amazon price for these earbuds, so look at what the listing says now and compare it with Walmart and Best Buy before you order. With the Christmas rush over, a delivery date a few days out is no reason to settle for a worse price.",
+        "AirPods Pro 3 are still on sale at Amazon after Christmas. Tom's Guide lists them in its December 26 roundup of Amazon deals, and 9to5Toys includes them in its December 25 report on Amazon's Winter Sale. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date.",
+        "The catch is that the size of the markdown may be moving. Those two reports did not show the same Amazon price for these earbuds, so look at what the listing says now and compare it with another store before you order. With the Christmas rush over, a delivery date a few days out is no reason to settle for a worse price.",
         "They suit an iPhone owner who wants noise cancelling for commuting, flights or the gym, with heart-rate sensing built in for workouts. Skip them if the person uses Android, because most of what sets these apart needs an Apple device. An owner of AirPods Pro 2 who is happy with them doesn't need to hurry either.",
         "Before you order, check that the listing says AirPods Pro 3 and not Pro 2, that the seller is Amazon.com, and what the return window is for a gift.",
         "If over-ear headphones would suit you better, the original Bose QuietComfort are on sale at Amazon and work well with both iPhone and Android. The AirPods Max 2 are Apple's own over-ear pair."
@@ -60,76 +60,6 @@
       "event": "holiday-gifts"
     },
     {
-      "id": "amazon-fire-tv-stick-hd-2026-dec22",
-      "title": "Amazon Fire TV Stick HD (2026 release)",
-      "short_name": "Fire TV Stick HD (2026)",
-      "hook": "Easy Stocking Gift",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026",
-      "category": "tech",
-      "blurb": "The simplest way to add streaming to an older HD set, and one of the smallest gifts in Amazon's holiday device deals. The 2026 version draws its power from the TV, so there's no outlet to hunt for.",
-      "label": "Stocking stuffer",
-      "expires": "2026-12-25",
-      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
-      "write_up": [
-        "Two sites listed the Fire TV Stick HD on sale at Amazon on December 21: Tom's Guide, in its roundup of small Amazon gifts it expects to arrive before Christmas, and 9to5Toys, in its list of Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
-        "Tom's Guide says the 2026 version is easier to set up than the last one and takes its power from the TV itself, so there is no wall plug and less cable behind the set. That makes it handy for a wall-mounted TV, a guest room or a holiday rental.",
-        "It's for a TV that tops out at HD, or for someone who just wants the main streaming apps on an older set. Skip it for a 4K TV. Tom's Guide recommends a 4K stick for those, and the Fire TV Stick 4K is on sale at Amazon as well. Skip it too if the TV's own apps still work well.",
-        "Before you order, confirm the listing says HD and is the newest model, since Amazon sells several sticks with similar names. Check that the TV has a free HDMI port and a USB port nearby, that the seller is Amazon.com, and that the delivery date for your address works.",
-        "If the TV itself is due for replacement, the TCL 50-inch M8LF at Best Buy has Fire TV built in, so it needs no stick at all."
-      ],
-      "who_for": "Anyone who wants streaming apps on an older HD TV with as little setup as possible.",
-      "skip_if": "The TV is 4K, or its built-in apps already work well.",
-      "related": [
-        "amazon-fire-tv-stick-4k-2026-dec21",
-        "tcl-50-m8lf-bestbuy",
-        "amazon-echo-time-amazon"
-      ],
-      "added": "2026-12-22",
-      "event": "holiday-gifts"
-    },
-    {
-      "id": "apple-earpods-lightning-amazon",
-      "title": "Apple EarPods with Lightning Connector",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Apple+EarPods+Lightning+Connector",
-      "category": "tech",
-      "blurb": "Apple's wired earbuds never need charging or pairing, which makes them a handy spare for a bag or a desk. This version is only for iPhones with a Lightning port, so iPhone 14 and earlier.",
-      "label": "Stocking stuffer",
-      "expires": "2026-12-25",
-      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
-      "added": "2026-12-22",
-      "event": "holiday-gifts"
-    },
-    {
-      "id": "toniebox-2-bluey-walmart-dec22",
-      "product": "toniebox-2-bluey-starter-set",
-      "title": "tonies Toniebox 2 Screen-Free Audio Player with Bluey - Sky Blue",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
-      "category": "toys",
-      "blurb": "Back on Rollback at Walmart: a soft speaker that plays stories and songs when a child puts a figure on top, with no screen. Check the seller and the delivery or pickup date before you order.",
-      "label": "Gift idea",
-      "expires": "2026-12-25",
-      "source": "https://www.walmart.com/shop/deals",
-      "added": "2026-12-22",
-      "event": "holiday-gifts"
-    },
-    {
-      "id": "lego-pokemon-mewtwo-lab-walmart-dec22",
-      "product": "lego-pokemon-mewtwo-lab-walmart",
-      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
-      "category": "toys",
-      "blurb": "A 605-piece build for ages 10 and up, on Rollback at Walmart. It's a compatible set, so the interactive play needs a SMART Brick from a starter set such as Pikachu's Training House.",
-      "label": "Gift idea",
-      "expires": "2026-12-25",
-      "source": "https://www.walmart.com/shop/deals",
-      "added": "2026-12-22",
-      "event": "holiday-gifts"
-    },
-    {
       "id": "bambu-lab-a1-combo-bestbuy",
       "title": "Bambu Lab A1 Combo 3D Printer",
       "short_name": "Bambu Lab A1 Combo",
@@ -141,7 +71,7 @@
       "label": "Year-End Deal",
       "expires": "2026-12-31",
       "price": 359.99,
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "write_up": [
         "Best Buy has the A1 Combo at $359.99 on December 25, against a comparable value of $399.99, and Best Buy is the seller. That isn't a dramatic cut. The reason to look is what's in the box: the Combo version adds Bambu Lab's AMS lite, the unit that feeds several spools so one print can use more than one color. The page now marks it a Year-End Deal, and Best Buy's Year-End Sale runs through December 31.",
         "Early 3D printers were a hobby in themselves, with a lot of leveling and tinkering before anything useful came out. Best Buy's listing says this one handles calibration automatically and cancels some of its own motor noise. The build area is 256 mm in each direction, roughly 10 inches, which is enough for helmets in sections, desk organizers and most toys.",
@@ -226,7 +156,6 @@
       "url": "https://www.amazon.com/s?k=Bose+QuietComfort+Headphones",
       "category": "tech",
       "blurb": "Bose has a newer QuietComfort now, and the original is deeply marked down. It still does the job most people buy Bose for: quiet, comfortable listening on a plane or in an office.",
-      "featured": true,
       "added": "2026-12-24",
       "expires": "2026-12-27",
       "source": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts",
@@ -500,7 +429,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
       "price": 279.99,
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "write_up": [
         "Best Buy's Year-End Sale opened on December 25, and this 65-inch TCL is in it. The product page showed $279.99 that morning, against a comparable value of $469.99, sold by Best Buy. The sale runs through December 31.",
         "Our own record adds some useful context. We saw this same TV at $229.99 at Best Buy on November 27 and 28, as a Black Friday doorbuster. So this isn't the best price of the season. If you missed that one and need a TV before the playoffs, it's still well under the comparable value. If you can wait for another big sale, waiting is reasonable.",
@@ -528,7 +457,7 @@
       "added": "2026-12-25",
       "expires": "2026-12-31",
       "price": 229.99,
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "source": "https://www.bestbuy.com/product/google-nest-learning-thermostat-4th-gen-with-nest-temperature-sensor-2nd-gen-polished-obsidian/JJ8T5CCSRJ/sku/6587626"
     },
     {
@@ -542,7 +471,7 @@
       "added": "2026-12-25",
       "expires": "2026-12-28",
       "price": 69.99,
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "source": "https://www.bestbuy.com/product/philips-norelco-oneblade-360-pro-hybrid-face-body-electric-trimmer-qp6552-70-black/J79GGJ97YZ"
     },
     {
@@ -556,7 +485,7 @@
       "added": "2026-12-25",
       "expires": "2026-12-28",
       "price": 399.99,
-      "price_checked": "2026-12-25",
+      "price_checked": "2026-12-26",
       "source": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH"
     },
     {
@@ -571,6 +500,163 @@
       "added": "2026-12-25",
       "expires": "2026-12-28",
       "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055"
+    },
+    {
+      "id": "apple-watch-ultra-3-49mm-bestbuy",
+      "title": "Apple Watch Ultra 3 49mm, GPS + Cellular, Black Ocean Band",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S",
+      "category": "tech",
+      "blurb": "Last year's top Apple Watch, new and sold by Best Buy, at $300 under its comparable value. The Ultra 4 has replaced it, which is why it's this cheap. Best Buy's timer on this deal runs out overnight.",
+      "label": "Ends tonight",
+      "featured": true,
+      "added": "2026-12-26",
+      "expires": "2026-12-26",
+      "price": 499,
+      "price_checked": "2026-12-26",
+      "source": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S"
+    },
+    {
+      "id": "apple-macbook-air-15-m5-amazon",
+      "title": "Apple MacBook Air 15-inch, M5 chip, 16GB memory, 512GB SSD",
+      "short_name": "MacBook Air 15 M5",
+      "hook": "Big Screen, Light Laptop",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+MacBook+Air+15+inch+M5+16GB+512GB",
+      "category": "tech",
+      "blurb": "The larger MacBook Air gives you a roomier screen without moving up to a MacBook Pro. It has the same M5 chip, memory and storage as the 13-inch, and both sizes are marked down at Amazon.",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
+      "write_up": [
+        "The 15-inch M5 MacBook Air is on sale at Amazon in two reports dated December 25: Tom's Guide's list of after-Christmas sales, and 9to5Toys' rundown of Amazon's new Winter Sale. Both show the same price for the version with 16GB of memory and a 512GB drive. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "The reason to pick this one is the screen. Tom's Guide lists a 15.3-inch display at 2880 x 1864, which gives you more room for two documents side by side, a wide spreadsheet or a photo timeline. Inside, it matches the 13-inch model: the M5 chip, Wi-Fi 7 and Bluetooth 6. You are paying for space, not speed.",
+        "It's for someone who works on the laptop itself most of the day and doesn't plug into a monitor. Skip it if you carry a computer everywhere or already use an external screen at your desk, because the 13-inch Air does the same work in a smaller bag for less. Skip it too for heavy video editing or 3D work, which is what the MacBook Pro is built for.",
+        "Before you order, check that the listing says 15-inch, M5, 16GB and 512GB, since older Airs and larger configurations show up in the same search. Make sure Amazon.com is the seller and that it's new rather than renewed. Then compare another store. Tom's Guide found it priced higher at Best Buy when it checked, but that can change during Best Buy's Year-End Sale.",
+        "The 13-inch M5 MacBook Air is the better value for most people. If you only need email, streaming and schoolwork, the MacBook Neo at Walmart is the budget choice."
+      ],
+      "who_for": "Someone who works on the laptop's own screen all day and wants more room without the weight of a Pro.",
+      "skip_if": "You travel with it daily, already use a monitor, or edit video for a living.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "apple-airpods-max-2-amazon",
+        "bose-quietcomfort-headphones-amazon"
+      ]
+    },
+    {
+      "id": "hisense-75-u6-pro-mini-led-amazon",
+      "title": "Hisense 75-inch U6 Pro Series Mini-LED 4K Fire TV",
+      "short_name": "Hisense 75\" U6 Pro",
+      "hook": "Mini-LED for Sports",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Hisense+75+inch+U6+Pro+Mini-LED+4K+Fire+TV",
+      "category": "tech",
+      "blurb": "A very large Mini-LED TV with a fast panel, well timed for the football playoffs. Tom's Guide counts it among the best budget TVs for sports fans, and two sites list it on sale at Amazon.",
+      "label": "Playoff pick",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
+      "write_up": [
+        "Tom's Guide lists this 75-inch Hisense as an Amazon deal in its December 25 roundup of after-Christmas sales, under the name U6SF Pro. The same deal reached the Slickdeals front page on December 24. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "Two things set it apart from the basic big TVs that fill year-end sales. It has a Mini-LED backlight, which uses many small lights to control bright and dark areas better than an ordinary LED set can. It also has a 144Hz panel, and Tom's Guide says that makes sports look very smooth. The same article praises the built-in speakers and the anti-glare screen, which should help in a room with windows. Fire TV is built in, so you don't need a streaming stick.",
+        "It's for a living room or den where people sit well back and watch a lot of games. Skip it if you mostly watch films in the dark and want perfect blacks; an OLED does that better. Skip it too if your room is small, because 75 inches is a lot of screen to sit close to.",
+        "Before you buy, measure the wall, the stand and the path through your front door. Check the model name closely, because Hisense sells the U6 in several versions and years, and this deal is for the Pro. Confirm the 75-inch size is selected, that Amazon.com is the seller, and how returns work for something this large, including who pays to ship it back.",
+        "For a smaller room, the 48-inch LG B6 OLED at Best Buy has the better picture. If you just want a big, cheap screen, the 65-inch TCL S4CF is a Year-End Deal at Best Buy."
+      ],
+      "who_for": "Sports fans who want a very large, smooth picture in a living room or den.",
+      "skip_if": "Your room is small, or you want OLED-level blacks for films in the dark.",
+      "related": [
+        "lg-48-b6-oled-bestbuy-dec26",
+        "tcl-65-s4cf-fire-tv-dec25",
+        "apple-macbook-air-15-m5-amazon"
+      ]
+    },
+    {
+      "id": "amazon-echo-time-amazon-dec26",
+      "product": "amazon-echo-time-amazon",
+      "title": "Amazon Echo Time Smart Alarm Clock with Alexa+",
+      "short_name": "Echo Time",
+      "hook": "Camera-Free Alexa Clock",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Echo+Time",
+      "category": "smart-home",
+      "blurb": "Amazon's newest bedside clock has a small round touchscreen, no camera, and an alarm that looks for a good moment to wake you. It stayed on sale after Christmas, in time for January mornings.",
+      "label": "New Year pick",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026",
+      "write_up": [
+        "The Echo Time was one of our picks before Christmas, and the deal has outlasted the holiday. Tom's Guide lists it in its December 26 roundup of Amazon deals. 9to5Toys includes it in its December 25 report on Amazon's Winter Sale and calls it an all-time low. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "It's an alarm clock first. When we first listed it, we read the Engadget and BGR write-ups, which describe a round 3.2-inch touchscreen with a choice of clock faces and no camera. The main feature is an optional smart alarm that senses your breathing without a wristband and tries to wake you during lighter sleep, within a window before the time you set. It can also control smart lights and other devices.",
+        "It suits someone who wants the phone out of the bedroom and doesn't want a camera in there either. Skip it if music quality matters, because both of those reviews were lukewarm on the speaker. Skip it as well if you don't have Prime and won't pay for Alexa+. BGR says the smart alarm needs Alexa+ once free access ends, and Prime includes it.",
+        "Before you buy, make sure the listing is the Echo Time and not the Echo Spot, a similar and simpler clock. Check whether you're looking at the clock alone or a bundle with a stand, and that Amazon.com is the seller. Once it's set up, open the Alexa app's privacy settings and decide whether you want sleep sensing on at all.",
+        "If you only need the time, an alarm and Alexa, the Echo Spot is on sale too and is the simpler choice. If you'd rather track sleep from your wrist, look at the Google Fitbit Air."
+      ],
+      "who_for": "Someone who wants a camera-free bedside clock with Alexa and a gentler wake-up.",
+      "skip_if": "You care about speaker quality, or you don't have Prime and won't pay for Alexa+.",
+      "related": [
+        "amazon-echo-spot-amazon",
+        "google-fitbit-air-amazon",
+        "kindle-colorsoft-amazon"
+      ]
+    },
+    {
+      "id": "lg-48-b6-oled-bestbuy-dec26",
+      "product": "lg-48-b6-oled-2026",
+      "title": "LG 48\" Class B6 OLED 4K Smart webOS TV (2026)",
+      "short_name": "LG 48\" B6 OLED",
+      "hook": "Small-Room OLED Returns",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
+      "category": "tech",
+      "blurb": "A real OLED picture in a size that fits a bedroom or a gaming desk, now a Best Buy Year-End Deal. It was cheaper over Black Friday, so buy it if you need it now, not because it's a record.",
+      "label": "Year-End Deal",
+      "added": "2026-12-26",
+      "expires": "2026-12-31",
+      "price": 699.99,
+      "price_checked": "2026-12-26",
+      "source": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
+      "write_up": [
+        "Best Buy's product page showed the 48-inch LG B6 at $699.99 on December 26, marked as a Year-End Deal, against a comparable value of $1,199.99. Best Buy is the seller, and the Year-End Sale runs through December 31.",
+        "Our own record says this isn't the low point. We saw this same TV at $599.99 at Best Buy on November 30. One roundup we read this week still quotes the older, lower price, so go by what the page says. If you can wait for another big sale, waiting is reasonable. If you need a TV this month, this is still a long way under the comparable value for an OLED from a major brand.",
+        "With OLED, each pixel makes its own light, so black areas are truly black and there's no glow around bright objects. Best Buy lists a native 120Hz refresh rate, HDMI 2.1 inputs, variable refresh rate support and Dolby Vision, which makes this a strong match for a current console or a gaming PC. At 48 inches it fits a bedroom, an office or a deep desk.",
+        "Skip it if your TV faces big windows. The B6 is LG's entry OLED line, and a bright Mini-LED set copes better with daylight. Skip it too if people will be watching from across a large room.",
+        "Before you order, check that new is selected, because Best Buy sells open-box units from the same page. Confirm the listing says B6 and 2026, measure your stand or desk, and read the return window for TVs. For a much bigger screen, the 75-inch Hisense U6 Pro is on sale at Amazon, and the 65-inch TCL S4CF is the low-cost choice."
+      ],
+      "who_for": "Anyone who wants an OLED picture for a bedroom, office or gaming desk.",
+      "skip_if": "The room is very bright, or you sit too far away for a 48-inch screen.",
+      "related": [
+        "hisense-75-u6-pro-mini-led-amazon",
+        "tcl-65-s4cf-fire-tv-dec25",
+        "bose-quietcomfort-headphones-amazon"
+      ]
+    },
+    {
+      "id": "shark-messmaster-vs101-bestbuy",
+      "title": "Shark MessMaster Portable Wet/Dry Vacuum (VS101), Blue",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3",
+      "category": "home",
+      "blurb": "A one-gallon wet/dry vacuum small enough to carry to the car or the kitchen. It takes spills and crumbs alike, and you can line the bin with a bag for the worst jobs. It has a cord, so plan for an outlet.",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "price": 119.99,
+      "price_checked": "2026-12-26",
+      "source": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3"
+    },
+    {
+      "id": "philips-sonicare-diamondclean-9300-bestbuy",
+      "title": "Philips Sonicare DiamondClean Smart 9300 Electric Toothbrush, Rose Gold",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071",
+      "category": "beauty",
+      "blurb": "A high-end toothbrush with four brushing modes and a light that warns you when you press too hard. It's a modest markdown on a pricey brush; a simpler Sonicare will do if you won't use the coaching.",
+      "label": "New Year pick",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "price": 199.99,
+      "price_checked": "2026-12-26",
+      "source": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071"
     }
   ]
 }

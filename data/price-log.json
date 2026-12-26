@@ -239,6 +239,17 @@
         }
       ]
     },
+    "apple-watch-ultra-3-49mm-bestbuy": {
+      "title": "Apple Watch Ultra 3 49mm, GPS + Cellular, Black Ocean Band",
+      "points": [
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 499,
+          "deal": "apple-watch-ultra-3-49mm-bestbuy"
+        }
+      ]
+    },
     "arlo-pro-6-3cam-bestbuy": {
       "title": "Arlo Pro 6 Outdoor Security Camera, 3-Camera Kit (White)",
       "points": [
@@ -284,6 +295,12 @@
         },
         {
           "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 359.99,
+          "deal": "bambu-lab-a1-combo-bestbuy"
+        },
+        {
+          "date": "2026-12-26",
           "retailer": "bestbuy",
           "price": 359.99,
           "deal": "bambu-lab-a1-combo-bestbuy"
@@ -596,6 +613,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
         }
       ]
     },
@@ -895,6 +918,12 @@
           "retailer": "bestbuy",
           "price": 599.99,
           "deal": "lg-48-b6-oled-2026"
+        },
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-48-b6-oled-bestbuy-dec26"
         }
       ]
     },
@@ -1341,6 +1370,23 @@
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "philips-oneblade-360-pro-qp6552-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "philips-oneblade-360-pro-qp6552-bestbuy-dec25"
+        }
+      ]
+    },
+    "philips-sonicare-diamondclean-9300-bestbuy": {
+      "title": "Philips Sonicare DiamondClean Smart 9300 Electric Toothbrush, Rose Gold",
+      "points": [
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "philips-sonicare-diamondclean-9300-bestbuy"
         }
       ]
     },
@@ -1495,6 +1541,12 @@
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "segway-e2-pro-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "segway-e2-pro-bestbuy-dec25"
         }
       ]
     },
@@ -1587,6 +1639,17 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "shark-matrix-ur2350s-bestbuy"
+        }
+      ]
+    },
+    "shark-messmaster-vs101-bestbuy": {
+      "title": "Shark MessMaster Portable Wet/Dry Vacuum (VS101), Blue",
+      "points": [
+        {
+          "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 119.99,
+          "deal": "shark-messmaster-vs101-bestbuy"
         }
       ]
     },
@@ -1885,6 +1948,12 @@
         },
         {
           "date": "2026-12-25",
+          "retailer": "bestbuy",
+          "price": 279.99,
+          "deal": "tcl-65-s4cf-fire-tv-dec25"
+        },
+        {
+          "date": "2026-12-26",
           "retailer": "bestbuy",
           "price": 279.99,
           "deal": "tcl-65-s4cf-fire-tv-dec25"

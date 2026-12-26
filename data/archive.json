@@ -4160,6 +4160,76 @@
       "expires": "2026-12-24",
       "event": "holiday-gifts",
       "source": "https://www.bestbuy.com/top-deals"
+    },
+    {
+      "id": "amazon-fire-tv-stick-hd-2026-dec22",
+      "title": "Amazon Fire TV Stick HD (2026 release)",
+      "short_name": "Fire TV Stick HD (2026)",
+      "hook": "Easy Stocking Gift",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026",
+      "category": "tech",
+      "blurb": "The simplest way to add streaming to an older HD set, and one of the smallest gifts in Amazon's holiday device deals. The 2026 version draws its power from the TV, so there's no outlet to hunt for.",
+      "label": "Stocking stuffer",
+      "expires": "2026-12-25",
+      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
+      "write_up": [
+        "Two sites listed the Fire TV Stick HD on sale at Amazon on December 21: Tom's Guide, in its roundup of small Amazon gifts it expects to arrive before Christmas, and 9to5Toys, in its list of Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "Tom's Guide says the 2026 version is easier to set up than the last one and takes its power from the TV itself, so there is no wall plug and less cable behind the set. That makes it handy for a wall-mounted TV, a guest room or a holiday rental.",
+        "It's for a TV that tops out at HD, or for someone who just wants the main streaming apps on an older set. Skip it for a 4K TV. Tom's Guide recommends a 4K stick for those, and the Fire TV Stick 4K is on sale at Amazon as well. Skip it too if the TV's own apps still work well.",
+        "Before you order, confirm the listing says HD and is the newest model, since Amazon sells several sticks with similar names. Check that the TV has a free HDMI port and a USB port nearby, that the seller is Amazon.com, and that the delivery date for your address works.",
+        "If the TV itself is due for replacement, the TCL 50-inch M8LF at Best Buy has Fire TV built in, so it needs no stick at all."
+      ],
+      "who_for": "Anyone who wants streaming apps on an older HD TV with as little setup as possible.",
+      "skip_if": "The TV is 4K, or its built-in apps already work well.",
+      "related": [
+        "amazon-fire-tv-stick-4k-2026-dec21",
+        "tcl-50-m8lf-bestbuy",
+        "amazon-echo-time-amazon"
+      ],
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "apple-earpods-lightning-amazon",
+      "title": "Apple EarPods with Lightning Connector",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+EarPods+Lightning+Connector",
+      "category": "tech",
+      "blurb": "Apple's wired earbuds never need charging or pairing, which makes them a handy spare for a bag or a desk. This version is only for iPhones with a Lightning port, so iPhone 14 and earlier.",
+      "label": "Stocking stuffer",
+      "expires": "2026-12-25",
+      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "toniebox-2-bluey-walmart-dec22",
+      "product": "toniebox-2-bluey-starter-set",
+      "title": "tonies Toniebox 2 Screen-Free Audio Player with Bluey - Sky Blue",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/tonies-Toniebox-2-Screen-Free-Audio-Player-for-Kids-3-with-Bluey-Sky-Blue/19597158393",
+      "category": "toys",
+      "blurb": "Back on Rollback at Walmart: a soft speaker that plays stories and songs when a child puts a figure on top, with no screen. Check the seller and the delivery or pickup date before you order.",
+      "label": "Gift idea",
+      "expires": "2026-12-25",
+      "source": "https://www.walmart.com/shop/deals",
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "lego-pokemon-mewtwo-lab-walmart-dec22",
+      "product": "lego-pokemon-mewtwo-lab-walmart",
+      "title": "LEGO Pokémon SMART Play: Mewtwo's Lab Break (72163)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/LEGO-Pok-mon-SMART-Play-Mewtwo-s-Lab-Break-Compatible-Set-SMART-Tag-Brick-Built-Pok-mon-Figure-Interactive-Toy-Gift-Boys-Girls-Ages-10-72163/18711664865",
+      "category": "toys",
+      "blurb": "A 605-piece build for ages 10 and up, on Rollback at Walmart. It's a compatible set, so the interactive play needs a SMART Brick from a starter set such as Pikachu's Training House.",
+      "label": "Gift idea",
+      "expires": "2026-12-25",
+      "source": "https://www.walmart.com/shop/deals",
+      "added": "2026-12-22",
+      "event": "holiday-gifts"
     }
   ]
 }
