@@ -304,6 +304,12 @@
           "retailer": "bestbuy",
           "price": 359.99,
           "deal": "bambu-lab-a1-combo-bestbuy"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 359.99,
+          "deal": "bambu-lab-a1-combo-bestbuy"
         }
       ]
     },
@@ -619,6 +625,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
         }
       ]
     },
@@ -670,6 +682,17 @@
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "hp-omnibook-3-16-bestbuy"
+        }
+      ]
+    },
+    "hp-omnibook-5-14-bestbuy": {
+      "title": "HP OmniBook 5 14\"",
+      "points": [
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 499.99,
+          "deal": "hp-omnibook-5-14-bestbuy"
         }
       ]
     },
@@ -924,6 +947,12 @@
           "retailer": "bestbuy",
           "price": 699.99,
           "deal": "lg-48-b6-oled-bestbuy-dec26"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-48-b6-oled-bestbuy-dec26"
         }
       ]
     },
@@ -1000,6 +1029,12 @@
           "retailer": "bestbuy",
           "price": 1399.99,
           "deal": "lg-65-c6-oled-bestbuy-dec14"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 1399.99,
+          "deal": "lg-65-c6-oled-bestbuy-dec27"
         }
       ]
     },
@@ -1376,6 +1411,12 @@
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "philips-oneblade-360-pro-qp6552-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "philips-oneblade-360-pro-qp6552-bestbuy-dec25"
         }
       ]
     },
@@ -1384,6 +1425,12 @@
       "points": [
         {
           "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "philips-sonicare-diamondclean-9300-bestbuy"
+        },
+        {
+          "date": "2026-12-27",
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "philips-sonicare-diamondclean-9300-bestbuy"
@@ -1547,6 +1594,12 @@
           "retailer": "bestbuy",
           "price": 399.99,
           "deal": "segway-e2-pro-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 399.99,
+          "deal": "segway-e2-pro-bestbuy-dec25"
         }
       ]
     },
@@ -1647,6 +1700,12 @@
       "points": [
         {
           "date": "2026-12-26",
+          "retailer": "bestbuy",
+          "price": 119.99,
+          "deal": "shark-messmaster-vs101-bestbuy"
+        },
+        {
+          "date": "2026-12-27",
           "retailer": "bestbuy",
           "price": 119.99,
           "deal": "shark-messmaster-vs101-bestbuy"
@@ -1957,6 +2016,12 @@
           "retailer": "bestbuy",
           "price": 279.99,
           "deal": "tcl-65-s4cf-fire-tv-dec25"
+        },
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 279.99,
+          "deal": "tcl-65-s4cf-fire-tv-dec25"
         }
       ]
     },
@@ -1991,6 +2056,17 @@
           "retailer": "bestbuy",
           "price": 279.99,
           "deal": "theraface-mask-glo-bestbuy"
+        }
+      ]
+    },
+    "theragun-mini-3-bestbuy": {
+      "title": "Theragun Mini",
+      "points": [
+        {
+          "date": "2026-12-27",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "theragun-mini-3-grape-bestbuy"
         }
       ]
     }

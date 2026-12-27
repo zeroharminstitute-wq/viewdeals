@@ -4230,6 +4230,78 @@
       "source": "https://www.walmart.com/shop/deals",
       "added": "2026-12-22",
       "event": "holiday-gifts"
+    },
+    {
+      "id": "life360-tile-amazon",
+      "title": "Life360 Tile Bluetooth Tracker",
+      "short_name": "Life360 Tile",
+      "hook": "Finds Keys on Any Phone",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Life360+Tile+Bluetooth+Tracker",
+      "category": "tech",
+      "blurb": "A small tracker for keys or a bag that works with both iPhone and Android, which AirTag doesn't. Tom's Guide calls it the best key finder it has tested, and it's marked down at Amazon.",
+      "label": "Handy add-on",
+      "expires": "2026-12-26",
+      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
+      "write_up": [
+        "Two outlets listed the Life360 Tile on sale at Amazon on December 21: Tom's Guide, in its list of small last-minute gifts, and Today, in an Amazon gift guide it updated that afternoon. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "The case for a Tile is simple: it doesn't care which phone you carry. Tom's Guide calls it the best key finder it has tested and says it works with both Apple and Android phones. Today explains how it's used. You clip it to keys, a wallet or a suitcase, make it ring when it's close by, or look up its last known location in the free Life360 app. It works the other way too, so pressing the Tile twice rings a lost phone, even one on silent.",
+        "It's a good small gift for an Android user, or for a household with a mix of phones. Skip it if everyone has an iPhone. Apple's AirTag is built into the Find My app they already use, and it is the better fit there.",
+        "Before you order, check which Tile the listing shows, because the range includes different shapes, and whether it's a single tracker or a pack. Confirm the seller, read what the free app covers and what needs a paid plan, and look at the delivery date for your address."
+      ],
+      "who_for": "Android users, or families with a mix of phones, who are always hunting for keys or a bag.",
+      "skip_if": "Everyone in the house has an iPhone; an AirTag fits in better there.",
+      "related": [
+        "google-fitbit-air-amazon",
+        "kindle-colorsoft-amazon",
+        "amazon-echo-spot-amazon"
+      ],
+      "added": "2026-12-23",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "nintendo-splatoon-raiders-amazon",
+      "title": "Splatoon Raiders for Nintendo Switch 2",
+      "short_name": "Splatoon Raiders",
+      "hook": "Rare Switch 2 Discount",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Splatoon+Raiders+Nintendo+Switch+2",
+      "category": "toys",
+      "blurb": "Nintendo rarely marks down its own new games, so this one stands out. It's Splatoon's paint-splashing action built for solo players, on sale as a physical copy at Amazon. Needs a Switch 2.",
+      "label": "Gift card pick",
+      "expires": "2026-12-26",
+      "source": "https://www.tomsguide.com/gaming/nintendo/17-best-nintendo-switch-2-christmas-deals-on-console-bundles-must-play-games-and-essential-accessories",
+      "write_up": [
+        "Splatoon Raiders is one of this year's Nintendo Switch 2 games, and it's on sale at Amazon. Tom's Guide listed the deal on December 21 in its Switch 2 Christmas roundup. 9to5Toys picked it out on December 22 from the physical Switch 2 games on sale at Amazon and Best Buy, calling it a rare discount and the lowest price in nearly six months. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports.",
+        "The main Splatoon games are team shooters played online. This one is different. Tom's Guide describes it as a spin-off for solo players, where you take on waves of enemies with the same bright, messy style. That makes it a better fit for someone who likes the look of Splatoon but not the pressure of playing against strangers.",
+        "It's for a Switch 2 owner who likes action games and plays alone. Skip it if the person has the original Switch, because this game is made for Switch 2. Skip it too if what they really want is online team battles.",
+        "Before you order, confirm that the listing says Nintendo Switch 2 and shows the physical game, not a download code, if you want something to wrap. Check that the seller is Amazon.com, and look at the delivery date.",
+        "For younger children, the Toniebox 2 at Walmart is a screen-free choice."
+      ],
+      "who_for": "A Switch 2 owner who likes colorful action games and prefers to play solo.",
+      "skip_if": "They have the original Switch, or mainly want online team battles.",
+      "related": [
+        "kindle-colorsoft-amazon",
+        "bambu-lab-a1-combo-bestbuy",
+        "tcl-65-s4cf-fire-tv-dec25"
+      ],
+      "added": "2026-12-23",
+      "event": "holiday-gifts"
+    },
+    {
+      "id": "apple-watch-ultra-3-49mm-bestbuy",
+      "title": "Apple Watch Ultra 3 49mm, GPS + Cellular, Black Ocean Band",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S",
+      "category": "tech",
+      "blurb": "Last year's top Apple Watch, new and sold by Best Buy, at $300 under its comparable value. The Ultra 4 has replaced it, which is why it's this cheap. Best Buy's timer on this deal runs out overnight.",
+      "label": "Ends tonight",
+      "featured": true,
+      "added": "2026-12-26",
+      "expires": "2026-12-26",
+      "price": 499,
+      "price_checked": "2026-12-26",
+      "source": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S"
     }
   ]
 }

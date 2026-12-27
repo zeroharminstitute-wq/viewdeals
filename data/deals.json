@@ -1,6 +1,140 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "deals": [
+    {
+      "id": "amazon-echo-show-8-amazon",
+      "title": "Amazon Echo Show 8 (newest model)",
+      "short_name": "Echo Show 8",
+      "hook": "Kitchen Screen Returns",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Echo+Show+8+newest+model",
+      "category": "smart-home",
+      "blurb": "The redesigned Echo Show 8 is back on sale at Amazon after Christmas. It's the sensible middle size for a kitchen counter: timers, recipes, video calls and smart-home controls on one screen.",
+      "label": "Kitchen pick",
+      "featured": true,
+      "added": "2026-12-27",
+      "expires": "2026-12-30",
+      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
+      "write_up": [
+        "The Echo Show 8 is part of Amazon's end-of-year sale on its own devices. Tom's Guide lists it in its December 26 after-Christmas roundup, and 9to5Toys has it in its December 26 list of Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "Tom's Guide says this version was redesigned from the ground up, with a larger display, a slimmer body and stronger speakers than the one before it. It runs Alexa+, Amazon's newer assistant, and has sensors that can trigger routines around the house.",
+        "It suits a kitchen counter or a family desk, where a screen beats a speaker: you can follow a recipe, see several timers at once, take a video call or check who is at the door. Skip it if your home runs on Google or Apple gear, or if you don't want a camera and microphones in the room.",
+        "Before you buy, make sure the listing says newest model, because older Show 8 units can turn up in the same search. Check that Amazon.com is the seller, that it's new rather than renewed, and which colors are in the sale. Read the return window too, since holiday return terms may not cover something ordered now.",
+        "If all you want is a clock and an alarm by the bed, the Echo Spot is smaller and simpler, and the Echo Time is the newer take on the same idea. Both are on sale at Amazon."
+      ],
+      "who_for": "An Alexa household that wants a hands-free screen for recipes, timers and video calls.",
+      "skip_if": "You use Google or Apple smart-home gear, or you don't want a camera in the room.",
+      "related": [
+        "amazon-echo-spot-amazon",
+        "amazon-echo-time-amazon-dec26",
+        "google-nest-learning-thermostat-4-bestbuy-dec25"
+      ]
+    },
+    {
+      "id": "amazon-fire-tv-stick-hd-2026-dec27",
+      "product": "amazon-fire-tv-stick-hd-2026-dec22",
+      "title": "Amazon Fire TV Stick HD (2026 release)",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026",
+      "category": "tech",
+      "blurb": "A cheap way to put streaming apps on an older HD set or a guest-room TV. The 2026 version draws its power from the TV, so there's no wall plug. If the TV is 4K, buy a 4K stick instead.",
+      "added": "2026-12-27",
+      "expires": "2026-12-30",
+      "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026"
+    },
+    {
+      "id": "lg-65-c6-oled-bestbuy-dec27",
+      "product": "lg-65-c6-oled-bestbuy",
+      "title": "LG 65\" Class C6 OLED evo 4K Smart TV (2026)",
+      "short_name": "LG 65\" C6 OLED",
+      "hook": "Year-End OLED Pick",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/lg-65-class-c6-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-2026/JJ8VPZKZ8H/sku/6673112",
+      "category": "tech",
+      "blurb": "LG's 2026 C6 in the size most living rooms want is a Year-End Deal at Best Buy, back at the price we recorded in early December. A strong all-round choice for films, sports and gaming.",
+      "label": "Year-End Deal",
+      "featured": true,
+      "added": "2026-12-27",
+      "expires": "2026-12-31",
+      "price": 1399.99,
+      "price_checked": "2026-12-27",
+      "source": "https://www.bestbuy.com/product/lg-65-class-c6-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-2026/JJ8VPZKZ8H/sku/6673112",
+      "write_up": [
+        "Best Buy's product page showed the 65-inch LG C6 at $1,399.99 on December 27, marked as a Year-End Deal, against a comparable value of $2,699.99. Best Buy is the seller, and its Year-End Sale runs through December 31. TechRadar's December 26 roundup calls this a record low at Best Buy. Our own checks in early and mid December showed the same figure each time, so this matches the sale price rather than beating it.",
+        "The C6 sits in the middle of LG's 2026 OLED range. Each pixel makes its own light, so black areas are properly black. LG says the C6 adds a brightness booster and a newer processor, and the page lists Dolby Vision, a 0.1ms response time, VRR and support for both G-Sync and FreeSync. That mix covers movie nights, sports and a current console.",
+        "Skip it if you'd be just as happy with a cheaper OLED. The B6 is the entry model, and Best Buy has the 48-inch size on sale for smaller rooms. Skip it too for a very sunny room, where a bright Mini-LED TV usually copes better.",
+        "Check the listing carefully before you pay. Best Buy's site also shows C6 bundles with an extended warranty, some priced lower than the TV alone. We didn't confirm who sells those, so look for the \"Sold by\" line and read the return terms before choosing one. Open-box units appear on the same page as well. Measure your stand, and check the return window for TVs.",
+        "For a bigger picture for less, the 75-inch Hisense U6 Pro is on sale at Amazon, and the 65-inch TCL S4CF is the budget option at Best Buy."
+      ],
+      "who_for": "Someone who wants one very good TV for films, sports and gaming in a main living room.",
+      "skip_if": "Your room gets strong daylight, or a cheaper LED set would suit how you watch.",
+      "related": [
+        "lg-48-b6-oled-bestbuy-dec26",
+        "hisense-75-u6-pro-mini-led-amazon",
+        "tcl-65-s4cf-fire-tv-dec25"
+      ]
+    },
+    {
+      "id": "hp-omnibook-5-14-bestbuy",
+      "title": "HP OmniBook 5 14\" OLED Touchscreen Laptop (Intel Core 5, 8GB, 512GB)",
+      "short_name": "HP OmniBook 5 14\"",
+      "hook": "OLED Laptop for Less",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-512gb-storage-smoke-silver/J3KSW748KK/sku/6690109",
+      "category": "tech",
+      "blurb": "An OLED touchscreen and 512GB of storage are unusual on a laptop at this price. This 2026 HP is a Best Buy Year-End Deal, and the main compromise is 8GB of memory.",
+      "label": "Year-End Deal",
+      "added": "2026-12-27",
+      "expires": "2026-12-31",
+      "price": 499.99,
+      "price_checked": "2026-12-27",
+      "source": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-512gb-storage-smoke-silver/J3KSW748KK/sku/6690109",
+      "write_up": [
+        "Best Buy listed this 14-inch HP OmniBook 5 at $499.99 on December 27, marked as a Year-End Deal and sold by Best Buy, against a comparable value of $849.99. The sale runs through December 31. TechRadar also picked it for its December 26 list of after-Christmas deals.",
+        "The screen is the reason to look. It's an OLED touchscreen, which gives deeper blacks and richer color than the basic panels common on cheap laptops. You also get a 2026 Intel Core 5 chip, 512GB of storage, Wi-Fi 6E, an HDMI port and two USB-C ports. HP claims up to 42 hours of battery life. That's the maker's best-case figure, so expect less in normal use.",
+        "It suits a student, or anyone who writes, browses, streams and takes video calls, and wants something easy to carry. The weak spot is memory. TechRadar says it would have liked 16GB, and Best Buy's own summary of customer reviews mentions the same limit. Skip it for gaming, video editing or keeping dozens of tabs open.",
+        "Check the version before you order. Best Buy sells several OmniBook 5 models that look alike, with different chips, memory and storage, and the 8GB and 512GB Smoke Silver one is the deal here. The \"2K\" screen is 1920 x 1200, a little taller than full HD and rated at up to 300 nits, so it isn't ideal in direct sun. Make sure new is selected rather than open-box, and read the return window for laptops.",
+        "If you can spend more, the 13-inch MacBook Air with the M5 chip is on sale at Amazon with twice the memory. The MacBook Neo at Walmart is the lower-cost Mac."
+      ],
+      "who_for": "A student or home user who wants a light laptop with a good screen on a modest budget.",
+      "skip_if": "You game, edit video or keep a lot of programs open at once.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "apple-macbook-air-15-m5-amazon",
+        "kindle-colorsoft-amazon"
+      ]
+    },
+    {
+      "id": "theragun-mini-3-grape-bestbuy",
+      "product": "theragun-mini-3-bestbuy",
+      "title": "Therabody Theragun Mini (3rd Generation), Grape Blast",
+      "short_name": "Theragun Mini",
+      "hook": "Pick the Purple One",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/therabody-theragun-mini-percussion-massage-gun-limited-edition-y2k-collection-with-3-speeds-3rd-generation-grape-blast/J39H488P85",
+      "category": "beauty",
+      "blurb": "The current Theragun Mini costs much less in this limited-edition purple than in black at Best Buy. It's a palm-size massage gun for a gym bag, a desk drawer or a new workout habit.",
+      "label": "New Year pick",
+      "added": "2026-12-27",
+      "expires": "2026-12-30",
+      "price": 129.99,
+      "price_checked": "2026-12-27",
+      "source": "https://www.bestbuy.com/product/therabody-theragun-mini-percussion-massage-gun-limited-edition-y2k-collection-with-3-speeds-3rd-generation-grape-blast/J39H488P85",
+      "write_up": [
+        "The color is the trick here. On December 27, Best Buy had the third-generation Theragun Mini in the limited-edition Grape Blast color at $129.99, while the black version of the same generation was $179.99. Both are sold by Best Buy. The page gives a comparable value of $229.99 for Grape Blast and shows no end date, so treat it as a short-lived markdown.",
+        "The Mini is Therabody's travel-size massage gun. On the page for the black model, Best Buy lists three speeds, three attachments, up to 180 minutes of battery life, USB charging and Bluetooth for the Therabody app. Therabody says this version is 30 percent smaller, lighter and quieter than the original Mini.",
+        "It's for someone starting a workout routine in January, a runner with tight calves, or anyone whose shoulders ache after a day at a desk. The small size is the point, because you're more likely to use something that lives in your bag. Skip it if you want deep pressure on large muscles, which is a job for a full-size model. If you have a medical condition, or are pregnant or recovering from an injury, ask a doctor before using any massage gun.",
+        "Before you buy, confirm that Grape Blast is the color selected, because the price changes when you switch. Look at what's in the box on that page, since special editions can differ. Store stock was thin when we looked, so shipping may be easier than pickup. Check the return rules for personal-care items as well.",
+        "If you'd rather have a handle to hold, Best Buy sells the Theragun Relief for about the same money. For another January health upgrade, the Philips Sonicare DiamondClean toothbrush is on sale there too."
+      ],
+      "who_for": "Someone who wants a small, well-made massage gun for travel, the gym or a desk.",
+      "skip_if": "You want strong, deep pressure, or you only want it in a plain color.",
+      "related": [
+        "philips-sonicare-diamondclean-9300-bestbuy",
+        "beats-powerbeats-pro-2-amazon",
+        "amazon-echo-time-amazon-dec26"
+      ]
+    },
     {
       "id": "apple-macbook-air-13-m5-amazon-dec21",
       "product": "apple-macbook-air-13-m5-amazon",
@@ -71,7 +205,7 @@
       "label": "Year-End Deal",
       "expires": "2026-12-31",
       "price": 359.99,
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-27",
       "write_up": [
         "Best Buy has the A1 Combo at $359.99 on December 25, against a comparable value of $399.99, and Best Buy is the seller. That isn't a dramatic cut. The reason to look is what's in the box: the Combo version adds Bambu Lab's AMS lite, the unit that feeds several spools so one print can use more than one color. The page now marks it a Year-End Deal, and Best Buy's Year-End Sale runs through December 31.",
         "Early 3D printers were a hobby in themselves, with a lot of leveling and tinkering before anything useful came out. Best Buy's listing says this one handles calibration automatically and cancels some of its own motor noise. The build area is 256 mm in each direction, roughly 10 inches, which is enough for helmets in sections, desk organizers and most toys.",
@@ -87,63 +221,6 @@
         "tcl-65-s4cf-fire-tv-dec25"
       ],
       "source": "https://www.bestbuy.com/product/bambu-lab-a1-combo-3d-printer-silver/CZW2ZH33WC",
-      "added": "2026-12-23",
-      "event": "holiday-gifts"
-    },
-    {
-      "id": "life360-tile-amazon",
-      "title": "Life360 Tile Bluetooth Tracker",
-      "short_name": "Life360 Tile",
-      "hook": "Finds Keys on Any Phone",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Life360+Tile+Bluetooth+Tracker",
-      "category": "tech",
-      "blurb": "A small tracker for keys or a bag that works with both iPhone and Android, which AirTag doesn't. Tom's Guide calls it the best key finder it has tested, and it's marked down at Amazon.",
-      "label": "Handy add-on",
-      "expires": "2026-12-26",
-      "source": "https://www.tomsguide.com/sales-events/19-last-minute-amazon-christmas-gifts-under-usd25-that-will-arrive-before-christmas",
-      "write_up": [
-        "Two outlets listed the Life360 Tile on sale at Amazon on December 21: Tom's Guide, in its list of small last-minute gifts, and Today, in an Amazon gift guide it updated that afternoon. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
-        "The case for a Tile is simple: it doesn't care which phone you carry. Tom's Guide calls it the best key finder it has tested and says it works with both Apple and Android phones. Today explains how it's used. You clip it to keys, a wallet or a suitcase, make it ring when it's close by, or look up its last known location in the free Life360 app. It works the other way too, so pressing the Tile twice rings a lost phone, even one on silent.",
-        "It's a good small gift for an Android user, or for a household with a mix of phones. Skip it if everyone has an iPhone. Apple's AirTag is built into the Find My app they already use, and it is the better fit there.",
-        "Before you order, check which Tile the listing shows, because the range includes different shapes, and whether it's a single tracker or a pack. Confirm the seller, read what the free app covers and what needs a paid plan, and look at the delivery date for your address."
-      ],
-      "who_for": "Android users, or families with a mix of phones, who are always hunting for keys or a bag.",
-      "skip_if": "Everyone in the house has an iPhone; an AirTag fits in better there.",
-      "related": [
-        "google-fitbit-air-amazon",
-        "kindle-colorsoft-amazon",
-        "amazon-echo-spot-amazon"
-      ],
-      "added": "2026-12-23",
-      "event": "holiday-gifts"
-    },
-    {
-      "id": "nintendo-splatoon-raiders-amazon",
-      "title": "Splatoon Raiders for Nintendo Switch 2",
-      "short_name": "Splatoon Raiders",
-      "hook": "Rare Switch 2 Discount",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Splatoon+Raiders+Nintendo+Switch+2",
-      "category": "toys",
-      "blurb": "Nintendo rarely marks down its own new games, so this one stands out. It's Splatoon's paint-splashing action built for solo players, on sale as a physical copy at Amazon. Needs a Switch 2.",
-      "label": "Gift card pick",
-      "expires": "2026-12-26",
-      "source": "https://www.tomsguide.com/gaming/nintendo/17-best-nintendo-switch-2-christmas-deals-on-console-bundles-must-play-games-and-essential-accessories",
-      "write_up": [
-        "Splatoon Raiders is one of this year's Nintendo Switch 2 games, and it's on sale at Amazon. Tom's Guide listed the deal on December 21 in its Switch 2 Christmas roundup. 9to5Toys picked it out on December 22 from the physical Switch 2 games on sale at Amazon and Best Buy, calling it a rare discount and the lowest price in nearly six months. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports.",
-        "The main Splatoon games are team shooters played online. This one is different. Tom's Guide describes it as a spin-off for solo players, where you take on waves of enemies with the same bright, messy style. That makes it a better fit for someone who likes the look of Splatoon but not the pressure of playing against strangers.",
-        "It's for a Switch 2 owner who likes action games and plays alone. Skip it if the person has the original Switch, because this game is made for Switch 2. Skip it too if what they really want is online team battles.",
-        "Before you order, confirm that the listing says Nintendo Switch 2 and shows the physical game, not a download code, if you want something to wrap. Check that the seller is Amazon.com, and look at the delivery date.",
-        "For younger children, the Toniebox 2 at Walmart is a screen-free choice."
-      ],
-      "who_for": "A Switch 2 owner who likes colorful action games and prefers to play solo.",
-      "skip_if": "They have the original Switch, or mainly want online team battles.",
-      "related": [
-        "kindle-colorsoft-amazon",
-        "bambu-lab-a1-combo-bestbuy",
-        "tcl-65-s4cf-fire-tv-dec25"
-      ],
       "added": "2026-12-23",
       "event": "holiday-gifts"
     },
@@ -212,7 +289,6 @@
       "category": "tech",
       "blurb": "A small, simple tracker for people who don't want a smartwatch. This is its first markdown at Amazon, just as New Year fitness plans get written.",
       "label": "New Year pick",
-      "featured": true,
       "added": "2026-12-24",
       "expires": "2026-12-27",
       "source": "https://www.tomsguide.com/sales-events/19-last-minute-christmas-gifts-you-can-still-get-with-same-day-delivery-and-pickup-at-amazon-walmart-and-target",
@@ -279,7 +355,7 @@
       "blurb": "Apple's budget laptop is a Rollback on Walmart's deals page. Plenty for school, email and streaming; pick the MacBook Air for heavier work. Resold units share the page, so check the seller and condition.",
       "label": "Rollback",
       "added": "2026-12-24",
-      "expires": "2026-12-27",
+      "expires": "2026-12-30",
       "source": "https://www.walmart.com/shop/deals"
     },
     {
@@ -291,7 +367,7 @@
       "blurb": "A small spot cleaner for carpet, sofas and car seats, and a Rollback again on Walmart's deals page. Well timed for whatever got spilled at Christmas dinner.",
       "label": "Rollback",
       "added": "2026-12-24",
-      "expires": "2026-12-27",
+      "expires": "2026-12-30",
       "source": "https://www.walmart.com/shop/deals"
     },
     {
@@ -303,7 +379,7 @@
       "blurb": "The set to start with in LEGO's interactive Pokémon line, because the SMART Brick and charger are in the box. It was a Rollback on Walmart's deals page on December 24.",
       "label": "Rollback",
       "added": "2026-12-24",
-      "expires": "2026-12-27",
+      "expires": "2026-12-30",
       "source": "https://www.walmart.com/shop/deals"
     },
     {
@@ -345,10 +421,10 @@
       "blurb": "The previous color Kindle is at a record low, says TechRadar. Comics, cookbooks and travel guides are where the color earns its keep; for plain novels, a regular Kindle is enough.",
       "label": "Gift card pick",
       "added": "2026-12-25",
-      "expires": "2026-12-28",
-      "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more",
+      "expires": "2026-12-30",
+      "source": "https://9to5toys.com/2026/12/26/amazon-end-year-sale-echo-speakers-smart-displays/",
       "write_up": [
-        "TechRadar listed the Kindle Colorsoft in its December 23 roundup of Amazon deals and said it had reached a record-low price. Tom's Guide listed the 16GB model on sale at Amazon the next day. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither article gives an end date.",
+        "The Kindle Colorsoft was still on sale at Amazon when TechRadar and 9to5Toys published their December 26 roundups. TechRadar says the price is a record low. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither article gives an end date.",
         "TechRadar notes that this is the previous-generation Colorsoft, which helps explain the markdown. What you get is still a proper e-reader rather than a tablet: a seven-inch, glare-free color screen, USB-C charging and a battery TechRadar puts at up to eight weeks. Book covers, charts, highlights and comic panels show up in color instead of gray.",
         "It suits someone who reads comics, graphic novels, cookbooks or travel guides, or who highlights in several colors. Skip it if you mostly read novels. TechRadar's same list has the newer Kindle Paperwhite on sale, with a longer battery life of up to 12 weeks, and black text doesn't need a color screen. Skip it as well if you want video or apps, which are a tablet's job.",
         "On the listing, check three things. First, the generation, since the older and newer Colorsoft can sit close together in search results. Second, whether the version you picked shows ads on the lock screen. Third, that it is new and sold by Amazon.com, not a refurbished unit. If you were given an Amazon gift card, this is one of the simpler ways to spend it.",
@@ -372,10 +448,10 @@
       "category": "smart-home",
       "blurb": "A small Alexa speaker with a clock face you can read from bed. TechRadar says its record-low Black Friday offer has returned, just in time to fix your mornings for January.",
       "added": "2026-12-25",
-      "expires": "2026-12-28",
-      "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more",
+      "expires": "2026-12-30",
+      "source": "https://9to5toys.com/2026/12/26/amazon-end-year-sale-echo-speakers-smart-displays/",
       "write_up": [
-        "The Echo Spot's Black Friday offer is back at Amazon. TechRadar reported it on December 23 and described the price as a record low, and Tom's Guide listed the same deal on December 24. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither article says when the sale ends.",
+        "The Echo Spot's Black Friday offer is back at Amazon. TechRadar calls the price a record low, and TechRadar, Tom's Guide and 9to5Toys all still listed the deal on December 26. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. None of them says when the sale ends.",
         "The Spot is half speaker, half bedside clock. It shows the time, the weather and what's playing, wakes you with an alarm, plays music and podcasts by voice, and can control other smart devices around the house. Tom's Guide likes that the small shape fits on almost any surface.",
         "It makes the most sense on a nightstand, a desk or a kitchen shelf, for someone who wants Alexa and a glanceable clock but not a full video screen. It could also help if you're trying to stop charging your phone beside the bed. Skip it if you want to watch shows, make video calls or see a doorbell camera, because that takes an Echo Show. Skip it too if your home already runs on Google Home or Apple Home.",
         "Before you buy, make sure the listing is the current Echo Spot. Amazon used the same name years ago for an older model, and used ones still turn up from other sellers. Check that Amazon.com is the seller, that it's new, and which colors are included in the sale. Then spend a minute in the Alexa app's privacy settings once it's set up.",
@@ -429,7 +505,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
       "price": 279.99,
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-27",
       "write_up": [
         "Best Buy's Year-End Sale opened on December 25, and this 65-inch TCL is in it. The product page showed $279.99 that morning, against a comparable value of $469.99, sold by Best Buy. The sale runs through December 31.",
         "Our own record adds some useful context. We saw this same TV at $229.99 at Best Buy on November 27 and 28, as a Black Friday doorbuster. So this isn't the best price of the season. If you missed that one and need a TV before the playoffs, it's still well under the comparable value. If you can wait for another big sale, waiting is reasonable.",
@@ -457,7 +533,7 @@
       "added": "2026-12-25",
       "expires": "2026-12-31",
       "price": 229.99,
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-27",
       "source": "https://www.bestbuy.com/product/google-nest-learning-thermostat-4th-gen-with-nest-temperature-sensor-2nd-gen-polished-obsidian/JJ8T5CCSRJ/sku/6587626"
     },
     {
@@ -469,10 +545,11 @@
       "category": "beauty",
       "blurb": "One tool that trims, edges and shaves, for face and body. Best Buy kept its pre-Christmas markdown in place. Replacement blades are an ongoing cost, so price those too.",
       "added": "2026-12-25",
-      "expires": "2026-12-28",
+      "expires": "2026-12-27",
       "price": 69.99,
-      "price_checked": "2026-12-26",
-      "source": "https://www.bestbuy.com/product/philips-norelco-oneblade-360-pro-hybrid-face-body-electric-trimmer-qp6552-70-black/J79GGJ97YZ"
+      "price_checked": "2026-12-27",
+      "source": "https://www.bestbuy.com/product/philips-norelco-oneblade-360-pro-hybrid-face-body-electric-trimmer-qp6552-70-black/J79GGJ97YZ",
+      "label": "Ends Dec 27"
     },
     {
       "id": "segway-e2-pro-bestbuy-dec25",
@@ -483,10 +560,11 @@
       "category": "outdoors",
       "blurb": "A commuter scooter with a quoted 21.7-mile range and Apple Find My tracking, sold by Best Buy. The price hasn't moved since we first checked it on December 13, so there's no rush.",
       "added": "2026-12-25",
-      "expires": "2026-12-28",
+      "expires": "2026-12-27",
       "price": 399.99,
-      "price_checked": "2026-12-26",
-      "source": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH"
+      "price_checked": "2026-12-27",
+      "source": "https://www.bestbuy.com/product/segway-e2-pro-electric-scooter-efficient-commuter-scooter-w-21-7-mile-range-18-6-mph-speed-apple-find-my-integration-black/J394R97CXH",
+      "label": "Ends Dec 27"
     },
     {
       "id": "shark-navigator-nv380-walmart-dec25",
@@ -498,23 +576,8 @@
       "blurb": "For pine needles and party crumbs: a corded upright whose canister lifts off for stairs and sofas. It's a Rollback again, sold and shipped by Walmart, though the deals page says stock is low.",
       "label": "Rollback",
       "added": "2026-12-25",
-      "expires": "2026-12-28",
+      "expires": "2026-12-30",
       "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055"
-    },
-    {
-      "id": "apple-watch-ultra-3-49mm-bestbuy",
-      "title": "Apple Watch Ultra 3 49mm, GPS + Cellular, Black Ocean Band",
-      "retailer": "bestbuy",
-      "url": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S",
-      "category": "tech",
-      "blurb": "Last year's top Apple Watch, new and sold by Best Buy, at $300 under its comparable value. The Ultra 4 has replaced it, which is why it's this cheap. Best Buy's timer on this deal runs out overnight.",
-      "label": "Ends tonight",
-      "featured": true,
-      "added": "2026-12-26",
-      "expires": "2026-12-26",
-      "price": 499,
-      "price_checked": "2026-12-26",
-      "source": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S"
     },
     {
       "id": "apple-macbook-air-15-m5-amazon",
@@ -614,7 +677,7 @@
       "added": "2026-12-26",
       "expires": "2026-12-31",
       "price": 699.99,
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-27",
       "source": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
       "write_up": [
         "Best Buy's product page showed the 48-inch LG B6 at $699.99 on December 26, marked as a Year-End Deal, against a comparable value of $1,199.99. Best Buy is the seller, and the Year-End Sale runs through December 31.",
@@ -641,7 +704,7 @@
       "added": "2026-12-26",
       "expires": "2026-12-29",
       "price": 119.99,
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-27",
       "source": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3"
     },
     {
@@ -655,7 +718,7 @@
       "added": "2026-12-26",
       "expires": "2026-12-29",
       "price": 199.99,
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-27",
       "source": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071"
     }
   ]
