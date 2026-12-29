@@ -4484,6 +4484,75 @@
         "hisense-75-u6-pro-mini-led-amazon",
         "tcl-65-s4cf-fire-tv-dec25"
       ]
+    },
+    {
+      "id": "garmin-instinct-3-solar-45mm-bestbuy",
+      "title": "Garmin Instinct 3 Solar GPS Smartwatch, 45mm, Black",
+      "short_name": "Garmin Instinct 3 Solar",
+      "hook": "One-Day Deal",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/garmin-instinct-3-solar-gps-smartwatch-45-mm-fiber-reinforced-polymer-black-with-black-band-2025/JXF9YF5W37",
+      "category": "outdoors",
+      "blurb": "A rugged GPS watch that tops itself up in the sun and has a flashlight built in. Best Buy's timer on this one runs out overnight, so today is the day.",
+      "label": "Ends tonight",
+      "added": "2026-12-28",
+      "expires": "2026-12-28",
+      "price": 249.99,
+      "price_checked": "2026-12-28",
+      "source": "https://www.bestbuy.com/product/garmin-instinct-3-solar-gps-smartwatch-45-mm-fiber-reinforced-polymer-black-with-black-band-2025/JXF9YF5W37",
+      "write_up": [
+        "Best Buy had the 45mm Garmin Instinct 3 Solar at $249.99 on the morning of December 28, against a comparable value of $349.99. Best Buy is the seller. A countdown on the page showed a little over 18 hours left, so expect the price to change overnight. This is our first check of this watch, so we have no price history of our own to compare it with.",
+        "This is a watch for people who are hard on their gear. The page lists a metal-reinforced bezel, a scratch-resistant lens, a 10 ATM water rating and military-standard shock testing. There's a compass, an altimeter, multi-band GPS and an LED flashlight. Garmin claims unlimited battery life in smartwatch mode, but that assumes three hours a day outside in strong sun. Treat it as a best case. In winter, you'll still need the charger now and then.",
+        "It suits hikers, trail runners, campers and anyone who works outdoors, and it works with both iPhone and Android. Skip it if you want a bright color touchscreen and lots of apps. The Solar model's 0.9-inch screen is small and plain, which is part of why the battery lasts.",
+        "Check the exact version. Best Buy sells the Instinct 3 in 45mm and 50mm sizes, in Solar and AMOLED versions, and in several colors, at different prices. The same page also shows offers from marketplace sellers, so confirm that it says sold by Best Buy.",
+        "If you use an iPhone and want apps and messages first, the Apple Watch Series 12 at Amazon is the better match. The Apple Watch Ultra 3 is the rugged Apple choice."
+      ],
+      "who_for": "Hikers, runners and outdoor workers who want a tough GPS watch with long battery life.",
+      "skip_if": "You want a colorful touchscreen, many apps, or replies to messages from an iPhone.",
+      "related": [
+        "apple-watch-ultra-3-49mm-bestbuy-dec28",
+        "apple-watch-series-12-amazon-dec28",
+        "theragun-mini-3-grape-bestbuy"
+      ]
+    },
+    {
+      "id": "breville-barista-express-amazon",
+      "title": "Breville Barista Express Espresso Machine",
+      "short_name": "Breville Barista Express",
+      "hook": "Lowest This Year",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Breville+Barista+Express+Espresso+Machine",
+      "category": "home",
+      "blurb": "A real espresso setup in one box, with the grinder built in. TechRadar says Amazon has it at its lowest of the year, which makes it a good home for a Christmas gift card.",
+      "added": "2026-12-25",
+      "expires": "2026-12-28",
+      "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more",
+      "write_up": [
+        "TechRadar put the Barista Express in its December 23 list of Amazon deals and called it the machine's lowest price all year. Tom's Guide listed the same Amazon deal on December 24. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Both articles were written for last-minute shoppers, and neither gives an end date, so check that the sale is still showing.",
+        "This is a bean-to-cup machine with the grinder built into the body, so you don't have to buy one separately. TechRadar puts it on par with some of the best espresso machines it has reviewed, while noting that it takes more learning than a typical one. Tom's Guide points out that the design is about six years old and still holds its own.",
+        "It's for someone who will enjoy adjusting the grind, tamping and steaming milk by hand, and who drinks enough coffee-shop drinks to make the effort pay off. Skip it if you want coffee at the push of a button. You will be happier with a pod machine or a fully automatic one.",
+        "Before you buy, measure the space under your cabinets, because beans go in from the top. Look closely at the name: Breville sells several Barista models, and this deal is for the Express, not the Express Impress or the Pro. Colors can be priced differently. Confirm that Amazon.com is the seller, that the machine is new rather than renewed, and how long you have to send back something this heavy.",
+        "We also listed this machine as a Best Buy deal that ended on December 24. It's worth checking Best Buy's Year-End Sale too if you would rather pick one up in a store."
+      ],
+      "who_for": "A coffee drinker who wants to learn hands-on espresso and milk drinks without buying a separate grinder.",
+      "skip_if": "You want one-button coffee, or your counter has little height under the cabinets.",
+      "related": [
+        "kindle-colorsoft-amazon",
+        "amazon-echo-spot-amazon",
+        "bose-quietcomfort-headphones-amazon"
+      ]
+    },
+    {
+      "id": "beats-powerbeats-pro-2-amazon",
+      "title": "Beats Powerbeats Pro 2 Wireless Earbuds",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Beats+Powerbeats+Pro+2",
+      "category": "tech",
+      "blurb": "Workout earbuds with ear hooks that hold on through a hard run, plus built-in heart-rate sensors. Both TechRadar and Tom's Guide list them on sale at Amazon. A good fit for January gym plans.",
+      "label": "New Year pick",
+      "added": "2026-12-25",
+      "expires": "2026-12-28",
+      "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more"
     }
   ]
 }
