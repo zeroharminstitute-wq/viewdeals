@@ -4553,6 +4553,61 @@
       "added": "2026-12-25",
       "expires": "2026-12-28",
       "source": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more"
+    },
+    {
+      "id": "apple-macbook-air-15-m5-amazon",
+      "title": "Apple MacBook Air 15-inch, M5 chip, 16GB memory, 512GB SSD",
+      "short_name": "MacBook Air 15 M5",
+      "hook": "Big Screen, Light Laptop",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+MacBook+Air+15+inch+M5+16GB+512GB",
+      "category": "tech",
+      "blurb": "The larger MacBook Air gives you a roomier screen without moving up to a MacBook Pro. It has the same M5 chip, memory and storage as the 13-inch, and both sizes are marked down at Amazon.",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
+      "write_up": [
+        "The 15-inch M5 MacBook Air is on sale at Amazon in two reports dated December 25: Tom's Guide's list of after-Christmas sales, and 9to5Toys' rundown of Amazon's new Winter Sale. Both show the same price for the version with 16GB of memory and a 512GB drive. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "The reason to pick this one is the screen. Tom's Guide lists a 15.3-inch display at 2880 x 1864, which gives you more room for two documents side by side, a wide spreadsheet or a photo timeline. Inside, it matches the 13-inch model: the M5 chip, Wi-Fi 7 and Bluetooth 6. You are paying for space, not speed.",
+        "It's for someone who works on the laptop itself most of the day and doesn't plug into a monitor. Skip it if you carry a computer everywhere or already use an external screen at your desk, because the 13-inch Air does the same work in a smaller bag for less. Skip it too for heavy video editing or 3D work, which is what the MacBook Pro is built for.",
+        "Before you order, check that the listing says 15-inch, M5, 16GB and 512GB, since older Airs and larger configurations show up in the same search. Make sure Amazon.com is the seller and that it's new rather than renewed. Then compare another store. Tom's Guide found it priced higher at Best Buy when it checked, but that can change during Best Buy's Year-End Sale.",
+        "The 13-inch M5 MacBook Air is the better value for most people. If you only need email, streaming and schoolwork, the MacBook Neo at Walmart is the budget choice."
+      ],
+      "who_for": "Someone who works on the laptop's own screen all day and wants more room without the weight of a Pro.",
+      "skip_if": "You travel with it daily, already use a monitor, or edit video for a living.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "apple-airpods-max-2-amazon",
+        "bose-quietcomfort-headphones-amazon"
+      ]
+    },
+    {
+      "id": "hisense-75-u6-pro-mini-led-amazon",
+      "title": "Hisense 75-inch U6 Pro Series Mini-LED 4K Fire TV",
+      "short_name": "Hisense 75\" U6 Pro",
+      "hook": "Mini-LED for Sports",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Hisense+75+inch+U6+Pro+Mini-LED+4K+Fire+TV",
+      "category": "tech",
+      "blurb": "A very large Mini-LED TV with a fast panel, well timed for the football playoffs. Tom's Guide counts it among the best budget TVs for sports fans, and two sites list it on sale at Amazon.",
+      "label": "Playoff pick",
+      "added": "2026-12-26",
+      "expires": "2026-12-29",
+      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
+      "write_up": [
+        "Tom's Guide lists this 75-inch Hisense as an Amazon deal in its December 25 roundup of after-Christmas sales, under the name U6SF Pro. The same deal reached the Slickdeals front page on December 24. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "Two things set it apart from the basic big TVs that fill year-end sales. It has a Mini-LED backlight, which uses many small lights to control bright and dark areas better than an ordinary LED set can. It also has a 144Hz panel, and Tom's Guide says that makes sports look very smooth. The same article praises the built-in speakers and the anti-glare screen, which should help in a room with windows. Fire TV is built in, so you don't need a streaming stick.",
+        "It's for a living room or den where people sit well back and watch a lot of games. Skip it if you mostly watch films in the dark and want perfect blacks; an OLED does that better. Skip it too if your room is small, because 75 inches is a lot of screen to sit close to.",
+        "Before you buy, measure the wall, the stand and the path through your front door. Check the model name closely, because Hisense sells the U6 in several versions and years, and this deal is for the Pro. Confirm the 75-inch size is selected, that Amazon.com is the seller, and how returns work for something this large, including who pays to ship it back.",
+        "For a smaller room, the 48-inch LG B6 OLED at Best Buy has the better picture. If you just want a big, cheap screen, the 65-inch TCL S4CF is a Year-End Deal at Best Buy."
+      ],
+      "who_for": "Sports fans who want a very large, smooth picture in a living room or den.",
+      "skip_if": "Your room is small, or you want OLED-level blacks for films in the dark.",
+      "related": [
+        "lg-48-b6-oled-bestbuy-dec26",
+        "tcl-65-s4cf-fire-tv-dec25",
+        "apple-macbook-air-15-m5-amazon"
+      ]
     }
   ]
 }
