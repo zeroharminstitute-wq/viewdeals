@@ -1,0 +1,125 @@
+{
+  "slug": "best-time-to-buy-exercise-equipment",
+  "title": "Best Time to Buy Exercise Equipment",
+  "kicker": "Buying guide",
+  "dek": "January has the most fitness sales, but that doesn't make it the cheapest month. Our three sources disagree, and the reasons are useful.",
+  "author": "viewdeals-desk",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "evergreen": true,
+  "category": "outdoors",
+  "image": "assets/art/cat-outdoors.svg",
+  "image_alt": "Illustration for the outdoors department",
+  "meta_description": "When treadmills, bikes and weights go on sale: what three sources say about January, Black Friday and September, plus a checklist before you buy.",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "paragraphs": [
+        "If you need a treadmill, bike or set of weights now, January is a reasonable time to buy. Plenty of stores are competing for you. If you can wait, watch the sales in early fall and around Black Friday as well, because the one source we found with month-by-month numbers doesn't rank January near the top.",
+        "We read three sources, and they are not equal. AgFed, a credit union, published general money advice in March 2024. BarBend reviews fitness gear and earns commissions on sales; its treadmill guide was last updated in March 2025. SimplyCodes is a coupon site that counts its own promo codes, and its figures are dated December 30, 2026. The first two offer informed opinion. The third offers data, but only about coupon codes."
+      ]
+    },
+    {
+      "heading": "The exercise equipment calendar",
+      "paragraphs": [
+        "Each row says which source it comes from."
+      ],
+      "table": {
+        "head": [
+          "When",
+          "What our sources say",
+          "Source"
+        ],
+        "rows": [
+          [
+            "January and February",
+            "Among the best fitness deals of the year, as stores chase resolutions",
+            "AgFed, 2024"
+          ],
+          [
+            "Around New Year",
+            "Strong demand and competition between stores bring good offers",
+            "BarBend, 2025"
+          ],
+          [
+            "February",
+            "The weakest month for deep promo codes",
+            "SimplyCodes, 2026"
+          ],
+          [
+            "Early summer",
+            "Stores cut prices as people take their exercise outdoors",
+            "AgFed, 2024"
+          ],
+          [
+            "Prime Day",
+            "Deep discounts on fitness gear, including some treadmills",
+            "AgFed, 2024; BarBend, 2025"
+          ],
+          [
+            "September and October",
+            "The two strongest months for deep promo codes",
+            "SimplyCodes, 2026"
+          ],
+          [
+            "Black Friday week",
+            "Discounts plus extras such as free shipping, gifts and longer trials",
+            "BarBend, 2025"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Is January really the cheapest month?",
+      "paragraphs": [
+        "Two of our three sources like it. AgFed puts January and February among the best times of the year, because stores want to catch people while their resolutions are fresh. BarBend makes a similar case for the days around New Year, and adds that stores are clearing out inventory then.",
+        "SimplyCodes tells a different story. It looks at treadmill brands and home fitness stores that ran a percentage-off code, and counts how many had one worth 25% or more. In January that share was 11.7%. In September it was 17.1%, the highest of any month, and October came second at 15.5%. February was last at 9.0%.",
+        "Both can be true. A promo code is only one kind of discount, and SimplyCodes says it isn't measuring the price of any one model. A store can mark a treadmill down on the page in January without issuing a code. Our reading is that January gives you the most sales to choose from, but we found no proof that it gives you the lowest price."
+      ]
+    },
+    {
+      "heading": "February: the sources disagree",
+      "paragraphs": [
+        "AgFed suggests shopping right through February, when enthusiasm cools and stores still want to move stock. SimplyCodes ranks the same month last. If you're shopping in February, don't count on finding a coupon. Look for a marked-down price on the product page, and compare several stores."
+      ]
+    },
+    {
+      "heading": "Black Friday and the summer sales",
+      "paragraphs": [
+        "BarBend rates Black Friday and Cyber Monday partly for the extras. Free delivery can matter as much as the discount when a machine weighs as much as you do. It also points to Memorial Day, the Fourth of July and Labor Day as times when stores promote large purchases.",
+        "Both AgFed and BarBend mention Prime Day. AgFed's advice is to do your research before it starts, so that you know a good price when you see one."
+      ]
+    },
+    {
+      "heading": "When used gear is the better buy",
+      "paragraphs": [
+        "All that January enthusiasm has to go somewhere. BarBend suggests looking at used, refurbished and open-box machines, and notes that a refurbished one from the manufacturer may come with a warranty and free returns, which a private seller can't offer. AgFed's rule for buying from a stranger is simple: don't pay until you've seen it.",
+        "In our view, plain weights are the safest thing to buy used, because there is so little to go wrong. A motorized treadmill is the riskiest. Ask to see it run, and listen to it."
+      ]
+    },
+    {
+      "heading": "Before you buy",
+      "paragraphs": [
+        "Measure the space, then measure the route to it: the doors, the stairs and the turn at the top. BarBend recommends comparing the machine's dimensions with your room before you order.",
+        "Add up the full cost. AgFed warns that shipping on heavy equipment can cancel out a bargain. Check whether delivery stops at the curb, and whether you'd have to pay to send it back.",
+        "Look for a subscription. Some bikes and treadmills are built around a paid app. Find out what still works if you stop paying.",
+        "Check the same model at several stores. BarBend notes that prices for one treadmill can differ from store to store.",
+        "Start smaller if you're not sure. A pair of dumbbells or a simple tracker costs far less than a machine, and a month of using it will tell you whether the bigger purchase makes sense."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "AgFed Credit Union: Best Times to Buy - Fitness Gear (March 12, 2024)",
+      "url": "https://www.agfed.org/blogs/moneydig/best-times-to-buy---fitness-gear/"
+    },
+    {
+      "name": "BarBend: Best Time to Buy a Treadmill (updated March 13, 2025)",
+      "url": "https://barbend.com/best-time-to-buy-a-treadmill/"
+    },
+    {
+      "name": "SimplyCodes: Best Time to Buy a Treadmill (data as of December 30, 2026)",
+      "url": "https://simplycodes.com/blog/live-data/best-time-to-buy-a-treadmill"
+    }
+  ]
+}

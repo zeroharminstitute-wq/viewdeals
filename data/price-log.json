@@ -265,6 +265,12 @@
           "retailer": "bestbuy",
           "price": 549,
           "deal": "apple-watch-ultra-3-49mm-bestbuy-dec28"
+        },
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 549,
+          "deal": "apple-watch-ultra-3-49mm-bestbuy-dec28"
         }
       ]
     },
@@ -343,6 +349,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 359.99,
+          "deal": "bambu-lab-a1-combo-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 359.99,
           "deal": "bambu-lab-a1-combo-bestbuy"
@@ -576,6 +588,12 @@
           "retailer": "bestbuy",
           "price": 249.99,
           "deal": "dyson-v9-motorbar-bestbuy-dec29"
+        },
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 249.99,
+          "deal": "dyson-v9-motorbar-bestbuy-dec29"
         }
       ]
     },
@@ -624,6 +642,17 @@
         }
       ]
     },
+    "garmin-index-s2-bestbuy": {
+      "title": "Garmin Index S2",
+      "points": [
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "garmin-index-s2-bestbuy"
+        }
+      ]
+    },
     "garmin-instinct-3-solar-45mm-bestbuy": {
       "title": "Garmin Instinct 3 Solar",
       "points": [
@@ -646,6 +675,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "garmin-vivoactive-5-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "garmin-vivoactive-5-bestbuy"
@@ -725,6 +760,12 @@
           "retailer": "bestbuy",
           "price": 229.99,
           "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
+        },
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 229.99,
+          "deal": "google-nest-learning-thermostat-4-bestbuy-dec25"
         }
       ]
     },
@@ -762,6 +803,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "google-nest-wifi-pro-linen-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "google-nest-wifi-pro-linen-bestbuy"
@@ -822,6 +869,12 @@
           "retailer": "bestbuy",
           "price": 499.99,
           "deal": "hp-omnibook-5-14-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 499.99,
+          "deal": "hp-omnibook-5-14-bestbuy"
         }
       ]
     },
@@ -836,6 +889,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "insignia-55-qf-fire-tv-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "insignia-55-qf-fire-tv-bestbuy"
@@ -929,6 +988,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 139.95,
+          "deal": "jbl-charge-6-bestbuy-dec28"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy-dec28"
@@ -1085,6 +1150,17 @@
         }
       ]
     },
+    "levoit-core-200s-p-bestbuy": {
+      "title": "Levoit Core 200S-P",
+      "points": [
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "levoit-core-200s-p-bestbuy"
+        }
+      ]
+    },
     "lg-48-b6-oled-2026": {
       "title": "LG 48\" B6 OLED",
       "points": [
@@ -1132,6 +1208,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 699.99,
+          "deal": "lg-48-b6-oled-bestbuy-dec26"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 699.99,
           "deal": "lg-48-b6-oled-bestbuy-dec26"
@@ -1184,6 +1266,12 @@
       "points": [
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 999.99,
+          "deal": "lg-65-b6e-oled-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 999.99,
           "deal": "lg-65-b6e-oled-bestbuy"
@@ -1329,6 +1417,17 @@
         }
       ]
     },
+    "ninja-air-fryer-pro-af141-bestbuy": {
+      "title": "Ninja Air Fryer Pro 4-in-1, 5-Quart (AF141)",
+      "points": [
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 89.99,
+          "deal": "ninja-air-fryer-pro-af141-bestbuy"
+        }
+      ]
+    },
     "ninja-creami-deluxe-nc501-bestbuy": {
       "title": "Ninja CREAMi Deluxe",
       "points": [
@@ -1375,6 +1474,12 @@
       "points": [
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "ninja-creami-nc301-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "ninja-creami-nc301-bestbuy"
@@ -1662,6 +1767,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "philips-sonicare-diamondclean-9300-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "philips-sonicare-diamondclean-9300-bestbuy"
         }
       ]
     },
@@ -1761,6 +1872,12 @@
       "points": [
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 159.99,
+          "deal": "samsung-galaxy-watch7-44mm-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 159.99,
           "deal": "samsung-galaxy-watch7-44mm-bestbuy"
@@ -1963,6 +2080,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 119.99,
+          "deal": "shark-messmaster-vs101-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 119.99,
           "deal": "shark-messmaster-vs101-bestbuy"
@@ -2297,6 +2420,12 @@
           "retailer": "bestbuy",
           "price": 279.99,
           "deal": "tcl-65-s4cf-fire-tv-dec25"
+        },
+        {
+          "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 279.99,
+          "deal": "tcl-65-s4cf-fire-tv-dec25"
         }
       ]
     },
@@ -2357,6 +2486,12 @@
         },
         {
           "date": "2026-12-30",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "theragun-mini-3-grape-bestbuy"
+        },
+        {
+          "date": "2026-12-31",
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "theragun-mini-3-grape-bestbuy"

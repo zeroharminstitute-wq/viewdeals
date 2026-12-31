@@ -1,6 +1,187 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "deals": [
+    {
+      "id": "google-fitbit-air-amazon-dec31",
+      "product": "google-fitbit-air-amazon",
+      "title": "Google Fitbit Air Fitness Tracker",
+      "short_name": "Google Fitbit Air",
+      "hook": "Screen-Free Tracking",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Google+Fitbit+Air",
+      "category": "outdoors",
+      "blurb": "TechRadar's top Fitbit pick has no screen, so it tracks your sleep, heart rate and activity without asking for attention. TechRadar says its current sale at Amazon is the lowest yet.",
+      "label": "New Year pick",
+      "featured": true,
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://www.techradar.com/health-fitness/fitness-trackers/starting-a-new-years-fitness-regimen-save-big-on-fitbits-right-now-including-the-lowest-ever-price-on-this-years-trending-google-fitbit-air",
+      "write_up": [
+        "The Fitbit Air got its first markdown shortly before Christmas, and the sale is still on as January plans get made. TechRadar listed it at Amazon overnight and called it the lowest price so far. 9to5Toys pointed readers to the same all-time low on Google's new Fitbits on December 30. The cut is small, so treat it as a fair moment to buy something you already wanted. We could not open Amazon's page ourselves, because Amazon blocks automated browsers. Neither report gives an end date.",
+        "TechRadar names the Air its best Fitbit overall. In its tests, heart rate and sleep results stayed close to those from an Apple Watch Ultra 3, and the battery outlasted Google's seven-day claim. It weighs about 12 grams, and it works with both Android and iPhone.",
+        "It suits someone who wants to build a walking, gym or sleep habit and finds a smartwatch distracting. Skip it if you run by distance and pace: there's no GPS and nothing on your wrist to glance at mid-run. The Fitbit Edge, also on our site, adds both. If you want calls, apps and payments, look at the Apple Watch Series 12.",
+        "Before you buy, decide whether the free side of the Google Health app is enough. TechRadar says a subscription is needed to unlock everything, though you can get good use from the tracker without one. Check that you're choosing the standard band rather than the Special Edition, that Amazon.com is the seller, and how long you have to return it."
+      ],
+      "who_for": "Someone starting a fitness or sleep habit who wants the numbers without another screen.",
+      "skip_if": "You run by pace and distance, or want apps, calls or messages on your wrist.",
+      "related": [
+        "google-fitbit-edge-amazon",
+        "apple-watch-series-12-amazon-dec28",
+        "garmin-index-s2-bestbuy"
+      ]
+    },
+    {
+      "id": "google-fitbit-edge-amazon",
+      "title": "Google Fitbit Edge Fitness Tracker with GPS",
+      "short_name": "Google Fitbit Edge",
+      "hook": "Slim Band With GPS",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Google+Fitbit+Edge",
+      "category": "outdoors",
+      "blurb": "The step up from the Fitbit Air: a small touchscreen, a real button and built-in GPS in a band that TechRadar found comfortable and accurate for heart rate. It's on sale at Amazon for January.",
+      "label": "New Year pick",
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://www.techradar.com/health-fitness/fitness-trackers/starting-a-new-years-fitness-regimen-save-big-on-fitbits-right-now-including-the-lowest-ever-price-on-this-years-trending-google-fitbit-air",
+      "write_up": [
+        "Google's newest Fitbit band came out this fall, and it's already marked down at Amazon. TechRadar included it in an overnight round-up of Fitbit deals. 9to5Toys listed the Edge at an all-time low in its December 28 update on Amazon's Winter Sale, and on December 30 said the low prices on Google's latest Fitbits were still running. We could not open Amazon's page ourselves, because Amazon blocks automated browsers. Neither report gives an end date.",
+        "The Edge will feel familiar if you've owned a Fitbit Charge. It has a 1.3-inch AMOLED touchscreen, a button, ECG scans, and up to seven days of battery life by Google's rating. TechRadar's reviewer found its heart-rate readings within five beats of a high-end Garmin during workouts, and praised its automatic activity tracking.",
+        "The weak spot is GPS. In the same review, the Edge consistently recorded runs as longer and faster than the Garmin did. That's fine for a jog around the neighborhood and frustrating if you train to a pace. The reviewer also disliked the Google Health app, saying it keeps too much behind its paid tier.",
+        "Before you buy, compare it with the cheaper Fitbit Air, also on our site, and ask whether you'd use a screen. The Edge doesn't handle calls or tap-to-pay, so if you want those, the Apple Watch Series 12 is the better buy for iPhone owners. Check that the listing says Edge, choose the band you want, and confirm the seller and the return window."
+      ],
+      "who_for": "Someone who wants a light band with a screen, GPS and week-long battery instead of a full smartwatch.",
+      "skip_if": "You train by exact pace and distance, or want calls and tap-to-pay on your wrist.",
+      "related": [
+        "google-fitbit-air-amazon-dec31",
+        "apple-watch-series-12-amazon-dec28",
+        "garmin-index-s2-bestbuy"
+      ]
+    },
+    {
+      "id": "apple-macbook-neo-256gb-amazon-dec31",
+      "product": "apple-macbook-neo-256gb-amazon",
+      "title": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+      "short_name": "MacBook Neo",
+      "hook": "Holiday Sale Holds On",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+13-inch+256GB",
+      "category": "tech",
+      "blurb": "Apple's least expensive laptop is still on sale at Amazon after the holidays, in all four colors. A sensible first Mac for schoolwork, email and streaming before the new term starts.",
+      "label": "Back to class",
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://9to5toys.com/2026/12/29/macbook-neo-holiday-pricing-all-colors/",
+      "write_up": [
+        "The MacBook Neo's holiday sale has outlasted the holiday. 9to5Toys reported on December 29 that Amazon still had the 256GB and 512GB models at the best offers it tracked just before Christmas, in all four colors. It noted that they went lower during Black Friday. Tom's Guide listed the 256GB model at Amazon the same day. We could not open Amazon's page ourselves, because Amazon blocks automated browsers. Neither report gives an end date. Walmart's deals page has the Neo on a Rollback too, so compare the two before you pay.",
+        "The Neo is Apple's entry-level laptop, with a 13-inch screen, the A18 Pro chip, 8GB of memory and a 256GB drive. It's meant for the things most people do every day: documents, email, video calls, browsing and streaming.",
+        "Skip it if you edit video, or keep dozens of tabs and several big apps open. You can't add memory to a MacBook later, and 8GB is the limit you'd notice first. The 13-inch MacBook Air with the M5 chip has 16GB of memory and twice the storage, and it's also on sale at Amazon. If you prefer Windows, the HP OmniBook 5 at Best Buy has an OLED touchscreen, though its sale ends tonight.",
+        "Before you buy, check the storage size. When we first covered the Neo, Tom's Guide said the 256GB version has no Touch ID and the 512GB one does. Make sure the listing is for a new laptop sold by Amazon.com, because used and renewed units can appear beside it. If it's for school, compare Apple's education store too."
+      ],
+      "who_for": "A student or light user who wants a new Mac for documents, email, video calls and streaming.",
+      "skip_if": "You keep many apps open or edit video; the MacBook Air's extra memory is worth it.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "hp-omnibook-5-14-bestbuy",
+        "apple-airpods-pro-3-amazon-dec22"
+      ]
+    },
+    {
+      "id": "garmin-index-s2-bestbuy",
+      "title": "Garmin Index S2 Smart Scale (Black)",
+      "short_name": "Garmin Index S2",
+      "hook": "Wi-Fi Scale for Families",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/garmin-usa-index-s2-smart-scale-black/JXF9YFTSVY",
+      "category": "outdoors",
+      "blurb": "A bathroom scale that sends each weigh-in to Garmin Connect over Wi-Fi, for up to 16 people. It makes the most sense if someone at home already wears a Garmin.",
+      "label": "New Year pick",
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://www.bestbuy.com/product/garmin-usa-index-s2-smart-scale-black/JXF9YFTSVY",
+      "price": 169.99,
+      "price_checked": "2026-12-31",
+      "write_up": [
+        "Best Buy has the Index S2 at $169.99 this morning against a comparable value of $199.99, sold by Best Buy. Unlike most of the store's current markdowns, this one isn't tagged as a Year-End Deal and shows no countdown, so it may outlast the sale that closes tonight. We can't promise that.",
+        "Its real advantage is Garmin Connect. If you already track runs or sleep with a Garmin watch, your weight lands in the same app, over Wi-Fi, without opening your phone. The color display shows your weight trend, and the scale also estimates body fat, muscle mass and BMI. Up to 16 people can have their own profile. Garmin says the four included AAA batteries last up to nine months.",
+        "Treat the body-fat figure as a trend and not a measurement. Home scales estimate it by passing a small current through your feet, and things like how much water you've had can shift the result. Weigh yourself at the same time of day and look at the direction over several weeks. If you have a pacemaker or another implanted device, or you're pregnant, ask your doctor before using a scale of this type.",
+        "If nobody at home uses Garmin, you can spend less. Best Buy's own comparison on the same page shows the Withings Body Smart at $129.95, also with Wi-Fi. And if you want something to log your workouts, start with a tracker such as the Fitbit Air instead. Before you order, choose the new unit and check the return date."
+      ],
+      "who_for": "A Garmin watch owner, or a household of them, who wants weigh-ins logged automatically.",
+      "skip_if": "You don't use Garmin Connect; a cheaper smart scale will do the same job.",
+      "related": [
+        "garmin-vivoactive-5-bestbuy",
+        "google-fitbit-edge-amazon",
+        "theragun-mini-3-grape-bestbuy"
+      ]
+    },
+    {
+      "id": "levoit-core-200s-p-bestbuy",
+      "title": "Levoit Core 200S-P Smart Air Purifier (Gray)",
+      "short_name": "Levoit Core 200S-P",
+      "hook": "Quiet Bedroom Filter",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/levoit-core-200s-p-smart-air-purifier-gray/J3GTFS7FRW",
+      "category": "home",
+      "blurb": "A small, quiet air purifier for a bedroom or office, with app control and a night light. Useful in the months when the windows stay shut.",
+      "label": "Winter pick",
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://www.bestbuy.com/product/levoit-core-200s-p-smart-air-purifier-gray/J3GTFS7FRW",
+      "price": 69.99,
+      "price_checked": "2026-12-31",
+      "write_up": [
+        "Best Buy has this Levoit at $69.99 this morning against a comparable value of $89.99, sold by Best Buy. It carries no Year-End Deal tag and no countdown, so there's a fair chance it stays on sale after tonight, though the page doesn't say.",
+        "It's a bedroom machine. The listing says it can run as quietly as 24 decibels, has a night light, and can be set on a timer or controlled from the VeSync app, Alexa or Google Home. The three-stage filter is rated to trap at least 99.97% of particles down to 0.3 microns. Its cleaning claims are certified through AHAM Verifide, an independent testing program.",
+        "Read the room size with care. Best Buy's page mentions rooms up to 675 square feet, but that is for one air change an hour. At close to five changes an hour, which clears the air much faster, the figure is 140 square feet, and the specifications recommend 183. Think of it as a purifier for one bedroom or a small office. For an open living room, buy a bigger model.",
+        "Before you buy, look up what replacement filters cost, since you'll need them for as long as you own it. There's no air-quality light on this model, so it won't tell you when the air is bad. If your floors and rugs are the bigger dust problem, spend the money on a vacuum first; the Shark Navigator at Walmart and the Dyson V9 at Best Buy are both on our site. Store stock near us was thin, so check delivery dates."
+      ],
+      "who_for": "Anyone who wants quieter, cleaner air in one bedroom, nursery or small office.",
+      "skip_if": "You need to cover a large open room, or want a display that shows air quality.",
+      "related": [
+        "shark-navigator-nv380-walmart-dec25",
+        "dyson-v9-motorbar-bestbuy-dec29",
+        "google-nest-learning-thermostat-4-bestbuy-dec25"
+      ]
+    },
+    {
+      "id": "kitchenaid-deluxe-4-5qt-walmart",
+      "title": "KitchenAid Deluxe Series 4.5-Quart Tilt-Head Stand Mixer, Ink Blue (KSM97IB)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/KitchenAid-Deluxe-Series-4-5-Quart-Tilt-Head-Stand-Mixer-with-Stainless-Bowl-Ink-Blue-KSM97IB/20061754888",
+      "category": "home",
+      "blurb": "A Rollback on Walmart's deals page. The bowl is a little smaller than the 5-quart Artisan's, which is fine for most home baking and easier to fit on a crowded counter. Check the seller before you order.",
+      "label": "Rollback",
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "dell-15-dc15250-i5-walmart-dec31",
+      "product": "dell-15-dc15250-i5-walmart",
+      "title": "Dell 15 DC15250 15.6\" FHD Touchscreen Laptop, Core i5-1334U, 8GB, 512GB SSD",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296",
+      "category": "tech",
+      "blurb": "This touchscreen Dell is a Rollback at Walmart again. It has a big screen and plenty of storage for schoolwork, browsing and streaming. With 8GB of memory, it's not one for heavy multitasking.",
+      "label": "Rollback",
+      "added": "2026-12-31",
+      "expires": "2027-01-03",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "ninja-air-fryer-pro-af141-bestbuy",
+      "title": "Ninja Air Fryer Pro 4-in-1, 5-Quart (AF141)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/ninja-air-fryer-pro-4-in-1-5-qt-air-fryer-with-air-crisp-technology-1750w-gray/JXJVXGVHJT",
+      "category": "home",
+      "blurb": "A simple one-basket air fryer that also roasts, reheats and dehydrates, with a 5-quart basket big enough for a family side dish. It's part of Best Buy's Year-End Sale, which closes tonight.",
+      "label": "Ends Dec 31",
+      "added": "2026-12-31",
+      "expires": "2026-12-31",
+      "source": "https://www.bestbuy.com/product/ninja-air-fryer-pro-4-in-1-5-qt-air-fryer-with-air-crisp-technology-1750w-gray/JXJVXGVHJT",
+      "price": 89.99,
+      "price_checked": "2026-12-31"
+    },
     {
       "id": "kitchenaid-artisan-5qt-amazon",
       "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer",
@@ -65,12 +246,12 @@
       "url": "https://www.amazon.com/s?k=Amazon+Echo+Dot+Max",
       "category": "smart-home",
       "blurb": "The step-up Echo Dot, with fuller sound and a smart-home hub built in. Three outlets had it on sale at Amazon on December 28, and 9to5Toys puts it level with the newer basic Echo Dot.",
-      "label": "Speaker pick",
+      "label": "Ends Dec 31",
       "added": "2026-12-30",
-      "expires": "2027-01-02",
-      "source": "https://www.today.com/shop/best-end-of-year-sales-2026-rcna615829",
+      "expires": "2026-12-31",
+      "source": "https://9to5toys.com/2026/12/31/lowest-price-latest-amazon-echo-speaker-displays-today/",
       "write_up": [
-        "Three outlets had the Echo Dot Max on sale at Amazon on December 28: Tom's Guide, Shop TODAY and 9to5Toys. The 9to5Toys list also shows why it stands out. It has the Max at the same sale price as the newer basic Echo Dot, although the Max normally costs more. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this rests on those three reports. None gives an end date.",
+        "Three outlets had the Echo Dot Max on sale at Amazon on December 28: Tom's Guide, Shop TODAY and 9to5Toys. The 9to5Toys list also shows why it stands out. It has the Max at the same sale price as the newer basic Echo Dot, although the Max normally costs more. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this rests on those three reports. Update, December 31: 9to5Toys now says this sale is due to end tonight.",
         "It suits a kitchen, bedroom or small living room where you want music and voice control without a screen. Tom's Guide praises its rich sound for the size and says it adapts to the room. It can also connect to compatible smart-home devices without a separate hub, which helps if you're starting out with lights and plugs.",
         "Skip it if you want to see timers, recipes or a doorbell camera; an Echo Show has a screen for those. For a bedside table, the Echo Time, also on our site, works as a clock. If you want music outdoors, buy a battery speaker such as the Bose SoundLink Flex, because an Echo Dot needs a wall outlet.",
         "Before you buy, make sure the listing says Max, since the names are easy to mix up and the Kids versions are separate. Check that it's new, that Amazon.com is the seller, and that your smart-home gear is on the compatible list. Look over the microphone and privacy settings when you set it up."
@@ -93,12 +274,11 @@
       "category": "tech",
       "blurb": "A 65-inch 2026 OLED with a 120Hz screen for $400 less than LG's step-up C6 at the same store. For movie nights and gaming in a dim room, it's the one we'd look at first in Best Buy's Year-End Sale.",
       "label": "Ends Dec 31",
-      "featured": true,
       "added": "2026-12-30",
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/lg-65-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZJGY",
       "price": 999.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy has this 65-inch OLED marked as a Year-End Deal at $999.99, against a comparable value of $1,899.99, when we checked on December 30. The step-up LG C6 in the same size was $1,399.99 there this morning, and the similarly named 65-inch B6 was $1,499.99. NBC Selected also picked the B6E in its December 28 guide to the sale. The sale ends December 31.",
         "OLED screens light each pixel separately, so black parts of the picture are truly black. That shows most in films and in dim rooms. Best Buy's listing gives a 120Hz refresh rate, NVIDIA G-Sync, AMD FreeSync Premium, Dolby Vision and Dolby Atmos, which covers both a movie fan and someone with a recent console.",
@@ -127,7 +307,7 @@
       "expires": "2027-01-02",
       "source": "https://www.bestbuy.com/product/ninja-creami-ice-cream-maker-7-one-touch-programs-lite-ice-cream-sorbet-gelato-milkshake-smoothie-silver/JXJVXGZ9TT",
       "price": 169.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy had the original CREAMi at $169.99 when we checked on December 30, $60 below its listed comparable value. NBC Selected included it in its December 28 guide to Best Buy's Year-End Sale and calls it one of its favorite ice cream makers. The page shows no end date for this price, so don't count on it lasting past the sale, which closes December 31.",
         "It works differently from a churn. You mix a base, freeze it in the pint container overnight, and the machine shaves the frozen block into something smooth. Best Buy lists seven programs, including ice cream, lite ice cream, sorbet, gelato and milkshakes, plus one for mix-ins. Because you choose the ingredients, it suits people cutting sugar or avoiding dairy.",
@@ -154,7 +334,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/samsung-galaxy-watch7-aluminum-smartwatch-44mm-bt-green-2024/J3ZYG2KQYF/sku/6585119",
       "price": 159.99,
-      "price_checked": "2026-12-30"
+      "price_checked": "2026-12-31"
     },
     {
       "id": "bose-soundlink-flex-2-amazon",
@@ -192,12 +372,12 @@
       "url": "https://www.amazon.com/s?k=Amazon+Alexa+Photo+Frame",
       "category": "smart-home",
       "blurb": "Amazon's own digital picture frame, marked down after Christmas. Tom's Guide rated it highly for its bright, colorful screen and for how quickly it finds old photos.",
-      "label": "New photos",
+      "label": "Ends Dec 31",
       "added": "2026-12-29",
-      "expires": "2027-01-01",
-      "source": "https://9to5toys.com/2026/12/28/amazon-updates-giant-winter-sale-apple-watch/",
+      "expires": "2026-12-31",
+      "source": "https://9to5toys.com/2026/12/31/lowest-price-latest-amazon-echo-speaker-displays-today/",
       "write_up": [
-        "9to5Toys listed the Alexa Photo Frame in its December 28 update on Amazon's Winter Sale and called the price an all-time low. Tom's Guide picked it the same day as one of its top five Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so confirm the price on the listing. Neither source gives an end date for this item.",
+        "9to5Toys listed the Alexa Photo Frame in its December 28 update on Amazon's Winter Sale and called the price an all-time low. Tom's Guide picked it the same day as one of its top five Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so confirm the price on the listing. Update, December 31: 9to5Toys still lists it this morning and says most of Amazon's device deals are due to end tonight.",
         "The timing makes sense. Most phones are full of holiday pictures right now, and a frame gets them out where people will see them. Tom's Guide reviewed this one and liked the bright, colorful screen, the simple customization and how fast it finds old photos. The touchscreen is 10 inches, and there are Walnut and Birch versions if a plain gadget would look out of place on your shelf.",
         "Know the two limits before you order. Tom's Guide notes that it works only in landscape and can't be mounted on a wall, so it needs a spot on a shelf or table, and tall phone photos won't fill the screen. If either one bothers you, skip it.",
         "Check three more things: which finish you've selected, because the price can differ, that Amazon.com is the seller, and the return window. If you'd rather have a screen that also handles video calls, timers and recipes, the Echo Show 8 at Amazon, also on our site, does more."
@@ -224,7 +404,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/garmin-vivoactive-5-gps-smartwatch-42-mm-fiber-reinforced-polymer-slate-aluminum-and-black-2023/JXF9YF4K4C",
       "price": 169.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy has the vívoactive 5 in Slate and Black at $169.99 this morning against a comparable value of $249.99, sold by Best Buy and marked as a Year-End Deal. The Year-End Sale ends December 31. NBC Select also picked the watch from that sale on December 28.",
         "This is the Garmin for people who don't want to look like they're about to climb something. NBC describes it as sleek next to Garmin's bulkier outdoor watches. You still get built-in GPS, more than 30 sports apps, a sleep score with coaching, and Body Battery, which estimates how rested you are. Best Buy's page also lists a wheelchair mode that counts pushes instead of steps, and it works with both iPhone and Android.",
@@ -253,7 +433,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/insignia-55-class-qf-series-qled-4k-uhd-smart-fire-tv/J2FPJK97F5",
       "price": 199.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy has the 55-inch QF at $199.99 this morning against a comparable value of $399.99, sold by Best Buy and marked as a Year-End Deal. The sale ends December 31. NBC Select also included it in its December 28 list of post-holiday deals.",
         "Insignia is Best Buy's own brand, and this is one of its better-equipped cheap sets. You get a QLED panel, Dolby Vision and Dolby Atmos support, three HDMI inputs with one eARC port for a soundbar, and Fire TV with an Alexa voice remote. There's one useful comparison on the same page: Best Buy lists the 55-inch F50, a plain LED model, at the same price today. The QF is the better buy of the two.",
@@ -283,7 +463,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/dyson-v9-motorbar-newest-model-lightweight-cordless-vacuum-cleaner-nickel-nickel/J3ZCSY25LR",
       "price": 249.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy has the V9 Motorbar at $249.99 this morning against a comparable value of $599.99, sold by Best Buy. That's $20 less than the $269.99 we recorded there on four checks from December 12 to 15. NBC Select picked it from Best Buy's Year-End Sale on December 28 and said Dysons rarely get this cheap after Black Friday. The sale runs through December 31.",
         "It's a small, light vacuum for frequent cleaning. Best Buy lists the weight at 4.6 pounds. The Motorbar head is made to de-tangle hair as it goes, a smaller motorized brush handles mattresses, upholstery and stairs, and the whole thing converts to a handheld for the car. A screen shows the power mode and the run time left, so it won't die on you without warning.",
@@ -310,7 +490,7 @@
       "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/google-nest-wi-fi-pro-6e-axe5400-mesh-router-linen/JJ8T5CCC9J",
       "price": 69.99,
-      "price_checked": "2026-12-30"
+      "price_checked": "2026-12-31"
     },
     {
       "id": "lg-65-c6-oled-amazon",
@@ -354,10 +534,10 @@
       "label": "New Year pick",
       "featured": true,
       "added": "2026-12-28",
-      "expires": "2027-01-01",
+      "expires": "2027-01-02",
       "source": "https://www.tomsguide.com/sales-events/17-best-apple-deals-to-shop-before-the-new-year-macbooks-airpods-ipads-and-accessories-from-usd15",
       "write_up": [
-        "9to5Toys reported on December 27 that the Apple Watch Series 12 is back at its Black Friday all-time low at Amazon, across a wide range of sizes and colors. Slickdeals' front page listed the 46mm model at Amazon on the morning of December 28. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date. We re-checked on December 30: 9to5Toys and Tom's Guide both listed it again on December 29.",
+        "9to5Toys reported on December 27 that the Apple Watch Series 12 is back at its Black Friday all-time low at Amazon, across a wide range of sizes and colors. Slickdeals' front page listed the 46mm model at Amazon on the morning of December 28. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date. We re-checked on December 31: Tom's Guide listed it on December 29 and 9to5Toys on December 30.",
         "The Series 12 is the 2026 model and the one most iPhone owners should look at first. It covers workouts, sleep, heart rate, notifications and Apple Pay in a watch you can wear all day. For a January fitness habit, the useful part is the nudge: a visible daily goal on your wrist.",
         "It needs an iPhone, so skip it if you use Android. Skip it as well if you hate charging things. Apple's regular watches need the charger far more often than a Garmin, and the Garmin vívoactive 5 at Best Buy, also on our site, is rated for up to 11 days.",
         "Before you pay, choose the size first. The 42mm suits smaller wrists and the 46mm gives you a larger screen, and the two are priced separately. Then check whether the listing says GPS or GPS + Cellular, since cellular costs more and needs a paid plan. Look at the band size, S/M or M/L, and confirm that Amazon.com is the seller. Colors can differ in price.",
@@ -369,34 +549,6 @@
         "apple-watch-ultra-3-49mm-bestbuy-dec28",
         "garmin-instinct-3-solar-45mm-bestbuy",
         "apple-airpods-pro-3-amazon-dec22"
-      ]
-    },
-    {
-      "id": "amazon-fire-tv-cube-amazon",
-      "title": "Amazon Fire TV Cube (3rd generation)",
-      "short_name": "Fire TV Cube",
-      "hook": "Hands-Free 4K Streaming",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Cube",
-      "category": "tech",
-      "blurb": "Amazon's top streaming box answers to your voice from across the room, so nobody has to dig for the remote. Two deal desks have it on sale after Christmas.",
-      "label": "After-Christmas",
-      "added": "2026-12-28",
-      "expires": "2026-12-30",
-      "source": "https://9to5toys.com/2026/12/27/all-new-amazon-fire-tv-stick-4k-deal/",
-      "write_up": [
-        "The Fire TV Cube is on sale at Amazon in two reports from December 27: Tom's Guide's roundup of Amazon after-Christmas deals, and 9to5Toys' list of Fire TV markdowns. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date, and Amazon's device sales tend to change without notice.",
-        "The Cube is a streaming box and an Alexa speaker in one. You can ask it to turn on the TV, open an app or find a film without touching a remote. Tom's Guide lists 4K output and Wi-Fi 6E. Reviews of this generation also describe an HDMI input, which lets you connect a cable box and control it by voice, and an Ethernet port for a wired connection.",
-        "It's for a main TV where people want hands-free control, or for someone who finds small remotes hard to use. Skip it for a bedroom or guest room. A Fire TV Stick does the same basic job for much less, and the Stick HD is on sale at Amazon too. Skip it if you'd rather not have a microphone in the living room.",
-        "Know what you're buying: this is not a new design. The third-generation Cube came out in 2022, so don't pay extra expecting a 2026 model. Check that the listing says 3rd generation and is sold by Amazon.com. Look at what's in the box, and make sure your TV has a free HDMI port that supports 4K. Reviewers have also complained about ads on the home screen.",
-        "If your TV is due for replacement anyway, the 65-inch TCL S4CF at Best Buy has Fire TV built in."
-      ],
-      "who_for": "A household that wants to run the main TV by voice, with Alexa already in use at home.",
-      "skip_if": "You only need basic streaming, or you don't want an always-listening speaker by the TV.",
-      "related": [
-        "amazon-fire-tv-stick-hd-2026-dec27",
-        "amazon-echo-show-8-amazon",
-        "tcl-65-s4cf-fire-tv-dec25"
       ]
     },
     {
@@ -413,7 +565,7 @@
       "added": "2026-12-28",
       "expires": "2026-12-31",
       "price": 549,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S",
       "write_up": [
         "Best Buy listed the black Apple Watch Ultra 3 with the Ocean Band at $549 on December 28, tagged as a Year-End Deal, against a comparable value of $799. It isn't the lowest we've seen. We recorded $499 for the same watch on December 26, before a short timer ran out. If you can wait, that price could return, but nothing on the page promises it. The Year-End Sale ends December 31.",
@@ -442,7 +594,7 @@
       "added": "2026-12-28",
       "expires": "2026-12-31",
       "price": 139.95,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/jbl-charge-6-portable-wireless-speaker-2025-black/J7LXFW3J5H/sku/6611485"
     },
     {
@@ -454,7 +606,7 @@
       "blurb": "One machine for a quick pod on weekdays and a full carafe when people are over. It's a Rollback on Walmart's deals page, and handy for homes where not everyone wants the same coffee.",
       "label": "Rollback",
       "added": "2026-12-28",
-      "expires": "2026-12-31",
+      "expires": "2027-01-03",
       "source": "https://www.walmart.com/shop/deals"
     },
     {
@@ -467,48 +619,8 @@
       "blurb": "The popular two-burner flat-top is a Rollback again at Walmart, with the hard cover included. Winter is a quiet time to buy one, and you'll have it seasoned before spring.",
       "label": "Rollback",
       "added": "2026-12-28",
-      "expires": "2026-12-31",
+      "expires": "2027-01-03",
       "source": "https://www.walmart.com/shop/deals"
-    },
-    {
-      "id": "amazon-echo-show-8-amazon",
-      "title": "Amazon Echo Show 8 (newest model)",
-      "short_name": "Echo Show 8",
-      "hook": "Kitchen Screen Returns",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Echo+Show+8+newest+model",
-      "category": "smart-home",
-      "blurb": "The redesigned Echo Show 8 is back on sale at Amazon after Christmas. It's the sensible middle size for a kitchen counter: timers, recipes, video calls and smart-home controls on one screen.",
-      "label": "Kitchen pick",
-      "added": "2026-12-27",
-      "expires": "2026-12-30",
-      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
-      "write_up": [
-        "The Echo Show 8 is part of Amazon's end-of-year sale on its own devices. Tom's Guide lists it in its December 26 after-Christmas roundup, and 9to5Toys has it in its December 26 list of Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
-        "Tom's Guide says this version was redesigned from the ground up, with a larger display, a slimmer body and stronger speakers than the one before it. It runs Alexa+, Amazon's newer assistant, and has sensors that can trigger routines around the house.",
-        "It suits a kitchen counter or a family desk, where a screen beats a speaker: you can follow a recipe, see several timers at once, take a video call or check who is at the door. Skip it if your home runs on Google or Apple gear, or if you don't want a camera and microphones in the room.",
-        "Before you buy, make sure the listing says newest model, because older Show 8 units can turn up in the same search. Check that Amazon.com is the seller, that it's new rather than renewed, and which colors are in the sale. Read the return window too, since holiday return terms may not cover something ordered now.",
-        "If all you want is a clock and an alarm by the bed, the Echo Spot is smaller and simpler, and the Echo Time is the newer take on the same idea. Both are on sale at Amazon."
-      ],
-      "who_for": "An Alexa household that wants a hands-free screen for recipes, timers and video calls.",
-      "skip_if": "You use Google or Apple smart-home gear, or you don't want a camera in the room.",
-      "related": [
-        "amazon-echo-spot-amazon",
-        "amazon-echo-time-amazon-dec26",
-        "google-nest-learning-thermostat-4-bestbuy-dec25"
-      ]
-    },
-    {
-      "id": "amazon-fire-tv-stick-hd-2026-dec27",
-      "product": "amazon-fire-tv-stick-hd-2026-dec22",
-      "title": "Amazon Fire TV Stick HD (2026 release)",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026",
-      "category": "tech",
-      "blurb": "A cheap way to put streaming apps on an older HD set or a guest-room TV. The 2026 version draws its power from the TV, so there's no wall plug. If the TV is 4K, buy a 4K stick instead.",
-      "added": "2026-12-27",
-      "expires": "2026-12-30",
-      "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026"
     },
     {
       "id": "hp-omnibook-5-14-bestbuy",
@@ -523,7 +635,7 @@
       "added": "2026-12-27",
       "expires": "2026-12-31",
       "price": 499.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-512gb-storage-smoke-silver/J3KSW748KK/sku/6690109",
       "write_up": [
         "Best Buy listed this 14-inch HP OmniBook 5 at $499.99 on December 27, marked as a Year-End Deal and sold by Best Buy, against a comparable value of $849.99. The sale runs through December 31. TechRadar also picked it for its December 26 list of after-Christmas deals.",
@@ -554,7 +666,7 @@
       "added": "2026-12-27",
       "expires": "2026-12-31",
       "price": 129.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/therabody-theragun-mini-percussion-massage-gun-limited-edition-y2k-collection-with-3-speeds-3rd-generation-grape-blast/J39H488P85",
       "write_up": [
         "The color is the trick here. On December 27, Best Buy had the third-generation Theragun Mini in the limited-edition Grape Blast color at $129.99, while the black version of the same generation was $179.99. Both are sold by Best Buy. The page gives a comparable value of $229.99 for Grape Blast and shows no end date, so treat it as a short-lived markdown.",
@@ -610,10 +722,10 @@
       "url": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3",
       "category": "tech",
       "blurb": "Apple's best noise-cancelling earbuds are still marked down at Amazon. Our sources have shown different sale prices, so compare a second store before you pay.",
-      "expires": "2027-01-01",
+      "expires": "2027-01-02",
       "source": "https://www.tomsguide.com/sales-events/17-best-apple-deals-to-shop-before-the-new-year-macbooks-airpods-ipads-and-accessories-from-usd15",
       "write_up": [
-        "AirPods Pro 3 are still on sale at Amazon after Christmas. Tom's Guide lists them in its December 27 roundup of Amazon deals, and 9to5Toys includes them in its December 25 report on Amazon's Winter Sale. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date. We re-checked on December 30: Tom's Guide listed the deal again on December 29, and NBC Selected had it on December 28.",
+        "AirPods Pro 3 are still on sale at Amazon after Christmas. Tom's Guide lists them in its December 27 roundup of Amazon deals, and 9to5Toys includes them in its December 25 report on Amazon's Winter Sale. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date. We re-checked on December 31: Tom's Guide listed the deal on December 29, and 9to5Toys mentions it again this morning.",
         "The catch is that the size of the markdown may be moving. Those two reports did not show the same Amazon price for these earbuds, so look at what the listing says now and compare it with another store before you order. With the Christmas rush over, a delivery date a few days out is no reason to settle for a worse price.",
         "They suit an iPhone owner who wants noise cancelling for commuting, flights or the gym, with heart-rate sensing built in for workouts. Skip them if the person uses Android, because most of what sets these apart needs an Apple device. An owner of AirPods Pro 2 who is happy with them doesn't need to hurry either.",
         "Before you order, check that the listing says AirPods Pro 3 and not Pro 2, that the seller is Amazon.com, and what the return window is for a gift.",
@@ -641,7 +753,7 @@
       "label": "Year-End Deal",
       "expires": "2026-12-31",
       "price": 359.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy has the A1 Combo at $359.99 on December 25, against a comparable value of $399.99, and Best Buy is the seller. That isn't a dramatic cut. The reason to look is what's in the box: the Combo version adds Bambu Lab's AMS lite, the unit that feeds several spools so one print can use more than one color. The page now marks it a Year-End Deal, and Best Buy's Year-End Sale runs through December 31.",
         "Early 3D printers were a hobby in themselves, with a lot of leveling and tinkering before anything useful came out. Best Buy's listing says this one handles calibration automatically and cancels some of its own motor noise. The build area is 256 mm in each direction, roughly 10 inches, which is enough for helmets in sections, desk organizers and most toys.",
@@ -659,31 +771,6 @@
       "source": "https://www.bestbuy.com/product/bambu-lab-a1-combo-3d-printer-silver/CZW2ZH33WC",
       "added": "2026-12-23",
       "event": "holiday-gifts"
-    },
-    {
-      "id": "apple-macbook-neo-256gb-walmart",
-      "product": "apple-macbook-neo-256gb-amazon",
-      "title": "Apple MacBook Neo 13-inch, A18 Pro, 8GB, 256GB SSD",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-256GB-SSD-Indigo/19717318352",
-      "category": "tech",
-      "blurb": "Apple's budget laptop is a Rollback on Walmart's deals page. Plenty for school, email and streaming; pick the MacBook Air for heavier work. Resold units share the page, so check the seller and condition.",
-      "label": "Rollback",
-      "added": "2026-12-24",
-      "expires": "2026-12-31",
-      "source": "https://www.walmart.com/shop/deals"
-    },
-    {
-      "id": "bissell-little-green-3369-walmart-dec24",
-      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
-      "retailer": "walmart",
-      "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
-      "category": "home",
-      "blurb": "A small spot cleaner for carpet, sofas and car seats, and a Rollback again on Walmart's deals page. Well timed for whatever got spilled at Christmas dinner.",
-      "label": "Rollback",
-      "added": "2026-12-24",
-      "expires": "2026-12-30",
-      "source": "https://www.walmart.com/shop/deals"
     },
     {
       "id": "lego-pokemon-pikachu-training-house-walmart-dec24",
@@ -726,33 +813,6 @@
       ]
     },
     {
-      "id": "amazon-echo-spot-amazon",
-      "title": "Amazon Echo Spot Smart Alarm Clock",
-      "short_name": "Amazon Echo Spot",
-      "hook": "Back at Its Record Low",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Amazon+Echo+Spot",
-      "category": "smart-home",
-      "blurb": "A small Alexa speaker with a clock face you can read from bed. TechRadar says its record-low Black Friday offer has returned, just in time to fix your mornings for January.",
-      "added": "2026-12-25",
-      "expires": "2026-12-30",
-      "source": "https://9to5toys.com/2026/12/26/amazon-end-year-sale-echo-speakers-smart-displays/",
-      "write_up": [
-        "The Echo Spot's Black Friday offer is back at Amazon. TechRadar calls the price a record low, and TechRadar, Tom's Guide and 9to5Toys all still listed the deal on December 26. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. None of them says when the sale ends.",
-        "The Spot is half speaker, half bedside clock. It shows the time, the weather and what's playing, wakes you with an alarm, plays music and podcasts by voice, and can control other smart devices around the house. Tom's Guide likes that the small shape fits on almost any surface.",
-        "It makes the most sense on a nightstand, a desk or a kitchen shelf, for someone who wants Alexa and a glanceable clock but not a full video screen. It could also help if you're trying to stop charging your phone beside the bed. Skip it if you want to watch shows, make video calls or see a doorbell camera, because that takes an Echo Show. Skip it too if your home already runs on Google Home or Apple Home.",
-        "Before you buy, make sure the listing is the current Echo Spot. Amazon used the same name years ago for an older model, and used ones still turn up from other sellers. Check that Amazon.com is the seller, that it's new, and which colors are included in the sale. Then spend a minute in the Alexa app's privacy settings once it's set up.",
-        "If a smarter thermostat is the upgrade you really want this winter, the Nest Learning Thermostat is a Year-End Deal at Best Buy."
-      ],
-      "who_for": "Someone who wants a bedside clock and alarm with Alexa, without a full smart display.",
-      "skip_if": "You want video calls or camera feeds, or your home runs on Google or Apple.",
-      "related": [
-        "kindle-colorsoft-amazon",
-        "google-fitbit-air-amazon",
-        "life360-tile-amazon"
-      ]
-    },
-    {
       "id": "best-buy-year-end-sale-2026",
       "title": "Best Buy Year-End Sale",
       "retailer": "bestbuy",
@@ -775,12 +835,12 @@
       "url": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
       "category": "tech",
       "blurb": "A 65-inch 2026 TV with Fire TV built in, now a Best Buy Year-End Deal. It was cheaper on Black Friday, but it's still a lot of screen for a playoff room or a den on a budget.",
-      "label": "Year-End Deal",
+      "label": "Ends Dec 31",
       "added": "2026-12-25",
-      "expires": "2027-01-01",
+      "expires": "2026-12-31",
       "source": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
       "price": 279.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "write_up": [
         "Best Buy's Year-End Sale opened on December 25, and this 65-inch TCL is in it. The product page showed $279.99 that morning, against a comparable value of $469.99, sold by Best Buy. The sale runs through December 31.",
         "Our own record adds some useful context. We saw this same TV at $229.99 at Best Buy on November 27 and 28, as a Black Friday doorbuster. So this isn't the best price of the season. If you missed that one and need a TV before the playoffs, it's still well under the comparable value. If you can wait for another big sale, waiting is reasonable.",
@@ -808,7 +868,7 @@
       "added": "2026-12-25",
       "expires": "2026-12-31",
       "price": 229.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/google-nest-learning-thermostat-4th-gen-with-nest-temperature-sensor-2nd-gen-polished-obsidian/JJ8T5CCSRJ/sku/6587626"
     },
     {
@@ -821,7 +881,7 @@
       "blurb": "For pine needles and party crumbs: a corded upright whose canister lifts off for stairs and sofas. It's a Rollback again, sold and shipped by Walmart, though the deals page says stock is low.",
       "label": "Rollback",
       "added": "2026-12-25",
-      "expires": "2026-12-31",
+      "expires": "2027-01-03",
       "source": "https://www.walmart.com/ip/Shark-Navigator-Lift-Away-Upright-Vacuum-NV380/701600055"
     },
     {
@@ -834,12 +894,12 @@
       "url": "https://www.amazon.com/s?k=Amazon+Echo+Time",
       "category": "smart-home",
       "blurb": "Amazon's newest bedside clock has a small round touchscreen, no camera, and an alarm that looks for a good moment to wake you. It stayed on sale after Christmas, in time for January mornings.",
-      "label": "New Year pick",
+      "label": "Ends Dec 31",
       "added": "2026-12-26",
-      "expires": "2027-01-01",
-      "source": "https://9to5toys.com/2026/12/29/amazons-new-homeview-echo-show-16-deals/",
+      "expires": "2026-12-31",
+      "source": "https://9to5toys.com/2026/12/31/lowest-price-latest-amazon-echo-speaker-displays-today/",
       "write_up": [
-        "The Echo Time was one of our picks before Christmas, and the deal has outlasted the holiday. Tom's Guide lists it in its December 26 roundup of Amazon deals. 9to5Toys includes it in its December 25 report on Amazon's Winter Sale and calls it an all-time low. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date. We re-checked on December 30: Tom's Guide listed it on December 28 and 9to5Toys on December 29.",
+        "The Echo Time was one of our picks before Christmas, and the deal has outlasted the holiday. Tom's Guide lists it in its December 26 roundup of Amazon deals. 9to5Toys includes it in its December 25 report on Amazon's Winter Sale and calls it an all-time low. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Update, December 31: 9to5Toys still lists it this morning and says the sale is due to end tonight.",
         "It's an alarm clock first. When we first listed it, we read the Engadget and BGR write-ups, which describe a round 3.2-inch touchscreen with a choice of clock faces and no camera. The main feature is an optional smart alarm that senses your breathing without a wristband and tries to wake you during lighter sleep, within a window before the time you set. It can also control smart lights and other devices.",
         "It suits someone who wants the phone out of the bedroom and doesn't want a camera in there either. Skip it if music quality matters, because both of those reviews were lukewarm on the speaker. Skip it as well if you don't have Prime and won't pay for Alexa+. BGR says the smart alarm needs Alexa+ once free access ends, and Prime includes it.",
         "Before you buy, make sure the listing is the Echo Time and not the Echo Spot, a similar and simpler clock. Check whether you're looking at the clock alone or a bundle with a stand, and that Amazon.com is the seller. Once it's set up, open the Alexa app's privacy settings and decide whether you want sleep sensing on at all.",
@@ -863,11 +923,11 @@
       "url": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
       "category": "tech",
       "blurb": "A real OLED picture in a size that fits a bedroom or a gaming desk, now a Best Buy Year-End Deal. It was cheaper over Black Friday, so buy it if you need it now, not because it's a record.",
-      "label": "Year-End Deal",
+      "label": "Ends Dec 31",
       "added": "2026-12-26",
-      "expires": "2027-01-01",
+      "expires": "2026-12-31",
       "price": 699.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/lg-48-class-b6-oled-ai-4k-smart-webos-tv-with-perfect-black-vivid-color-and-magic-remote-2026/JJ8VPZZCTJ/sku/6679051",
       "write_up": [
         "Best Buy's product page showed the 48-inch LG B6 at $699.99 on December 26, marked as a Year-End Deal, against a comparable value of $1,199.99. Best Buy is the seller, and the Year-End Sale runs through December 31.",
@@ -894,7 +954,7 @@
       "added": "2026-12-26",
       "expires": "2026-12-31",
       "price": 119.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3"
     },
     {
@@ -908,7 +968,7 @@
       "added": "2026-12-26",
       "expires": "2026-12-31",
       "price": 199.99,
-      "price_checked": "2026-12-30",
+      "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071"
     }
   ]

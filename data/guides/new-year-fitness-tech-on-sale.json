@@ -2,40 +2,40 @@
   "slug": "new-year-fitness-tech-on-sale",
   "title": "New Year Fitness Tech That's on Sale Now",
   "kicker": "Buying guide",
-  "dek": "Three watches, a pair of earbuds and a small massage gun for a January routine. Each was on sale on December 28, on Best Buy's own page or in recent deal reports.",
+  "dek": "Trackers, watches, earbuds and a small massage gun for a January routine. We went back over the list on December 31. The Best Buy sale behind two of them ends that night.",
   "author": "viewdeals-desk",
   "published": "2026-12-28",
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "image": "assets/art/share-cat-tech.svg",
   "image_alt": "Illustration for the tech department",
-  "meta_description": "New Year fitness tech on sale now: Apple Watch Series 12 and Ultra 3, Garmin Instinct 3 Solar, AirPods Pro 3 and Theragun Mini, and who each one suits.",
+  "meta_description": "New Year fitness tech on sale now: Apple Watch Series 12 and Ultra 3, Google's Fitbit Air and Edge, AirPods Pro 3 and Theragun Mini, and who each suits.",
   "sections": [
     {
       "heading": "How we chose these",
       "paragraphs": [
-        "You don't need gadgets to start exercising. Good shoes and a plan matter more. But if you were going to buy a watch or earbuds anyway, the week after Christmas is a fair time to look, and five of the deals on our site fit a January routine.",
-        "We picked known brands and covered different needs rather than listing five versions of the same thing. We checked the three Best Buy deals on Best Buy's own product pages on the morning of December 28, and all three were sold by Best Buy. The Apple Watch Series 12 and AirPods Pro 3 deals are at Amazon, which blocks the browser we check with. Those rest on reports from other deal sites, and each deal page names them."
+        "You don't need gadgets to start exercising. Good shoes and a plan matter more. But if you were going to buy a watch or earbuds anyway, the week after Christmas is a fair time to look, and six of the deals on our site fit a January routine.",
+        "We picked known brands and covered different needs rather than listing six versions of the same thing. We checked the two Best Buy deals on Best Buy's own product pages on the morning of December 31, and both were sold by Best Buy. The other four are at Amazon, which blocks the browser we check with. Those rest on reports from other deal sites, and each deal page names them."
       ]
     },
     {
       "heading": "For most iPhone owners: Apple Watch Series 12",
       "paragraphs": [
         "This is the simple answer if you carry an iPhone. It tracks workouts, sleep and heart rate, and it's comfortable enough to wear all day. 9to5Toys says Amazon has brought back its Black Friday low.",
-        "The trade-off is charging, which has to become part of your day. If you know you'll forget, read about the Garmin below first."
+        "The trade-off is charging, which has to become part of your day. If you know you'll forget, a simple tracker that lasts a week may suit you better."
       ]
     },
     {
-      "heading": "For the outdoors: Garmin Instinct 3 Solar",
+      "heading": "For simple tracking: Google Fitbit Air or Edge",
       "paragraphs": [
-        "The Garmin is the one to choose for trails, camping and outdoor work, and it works with Android as well as iPhone. Solar charging stretches the battery, and there's a flashlight in the case. The screen is small and plain compared with an Apple Watch.",
-        "Time is short on this one. Best Buy's page showed a countdown that runs out overnight on December 28. If the deal has ended when you read this, its page will say so."
+        "These two are for people who want the numbers and not another phone on their wrist. Both work with Android and iPhone, and both are rated for up to seven days on a charge. The Air has no screen at all. TechRadar calls it the best Fitbit overall.",
+        "The Edge adds a touchscreen, a button and GPS. TechRadar found its GPS a little generous with distance, so it's better for general fitness than for training to a pace. If you've never missed having a screen on your wrist, save the money and take the Air."
       ]
     },
     {
       "heading": "For long days with an iPhone: Apple Watch Ultra 3",
       "paragraphs": [
-        "Last year's Ultra sits between the two. Apple rates it for up to 42 hours of normal use, and it can send messages by satellite where there's no signal. It's large and heavy, so try one on in a store if you can.",
-        "We recorded a lower price for it two days earlier, so this isn't its best moment. It still makes sense if you need it before the Year-End Sale closes on December 31."
+        "Last year's Ultra is the tough one. Apple rates it for up to 42 hours of normal use, and it can send messages by satellite where there's no signal. It's large and heavy, so try one on in a store if you can.",
+        "Our own checks have found it cheaper once, on December 26, so this isn't its best moment. It still makes sense if you need it before Best Buy's Year-End Sale closes on the night of December 31."
       ]
     },
     {
@@ -55,7 +55,8 @@
   ],
   "deal_ids": [
     "apple-watch-series-12-amazon-dec28",
-    "garmin-instinct-3-solar-45mm-bestbuy",
+    "google-fitbit-air-amazon-dec31",
+    "google-fitbit-edge-amazon",
     "apple-watch-ultra-3-49mm-bestbuy-dec28",
     "apple-airpods-pro-3-amazon-dec22",
     "theragun-mini-3-grape-bestbuy"

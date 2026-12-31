@@ -4608,6 +4608,126 @@
         "tcl-65-s4cf-fire-tv-dec25",
         "apple-macbook-air-15-m5-amazon"
       ]
+    },
+    {
+      "id": "amazon-fire-tv-cube-amazon",
+      "title": "Amazon Fire TV Cube (3rd generation)",
+      "short_name": "Fire TV Cube",
+      "hook": "Hands-Free 4K Streaming",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Cube",
+      "category": "tech",
+      "blurb": "Amazon's top streaming box answers to your voice from across the room, so nobody has to dig for the remote. Two deal desks have it on sale after Christmas.",
+      "label": "After-Christmas",
+      "added": "2026-12-28",
+      "expires": "2026-12-30",
+      "source": "https://9to5toys.com/2026/12/27/all-new-amazon-fire-tv-stick-4k-deal/",
+      "write_up": [
+        "The Fire TV Cube is on sale at Amazon in two reports from December 27: Tom's Guide's roundup of Amazon after-Christmas deals, and 9to5Toys' list of Fire TV markdowns. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. Neither gives an end date, and Amazon's device sales tend to change without notice.",
+        "The Cube is a streaming box and an Alexa speaker in one. You can ask it to turn on the TV, open an app or find a film without touching a remote. Tom's Guide lists 4K output and Wi-Fi 6E. Reviews of this generation also describe an HDMI input, which lets you connect a cable box and control it by voice, and an Ethernet port for a wired connection.",
+        "It's for a main TV where people want hands-free control, or for someone who finds small remotes hard to use. Skip it for a bedroom or guest room. A Fire TV Stick does the same basic job for much less, and the Stick HD is on sale at Amazon too. Skip it if you'd rather not have a microphone in the living room.",
+        "Know what you're buying: this is not a new design. The third-generation Cube came out in 2022, so don't pay extra expecting a 2026 model. Check that the listing says 3rd generation and is sold by Amazon.com. Look at what's in the box, and make sure your TV has a free HDMI port that supports 4K. Reviewers have also complained about ads on the home screen.",
+        "If your TV is due for replacement anyway, the 65-inch TCL S4CF at Best Buy has Fire TV built in."
+      ],
+      "who_for": "A household that wants to run the main TV by voice, with Alexa already in use at home.",
+      "skip_if": "You only need basic streaming, or you don't want an always-listening speaker by the TV.",
+      "related": [
+        "amazon-fire-tv-stick-hd-2026-dec27",
+        "amazon-echo-show-8-amazon",
+        "tcl-65-s4cf-fire-tv-dec25"
+      ]
+    },
+    {
+      "id": "amazon-echo-show-8-amazon",
+      "title": "Amazon Echo Show 8 (newest model)",
+      "short_name": "Echo Show 8",
+      "hook": "Kitchen Screen Returns",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Echo+Show+8+newest+model",
+      "category": "smart-home",
+      "blurb": "The redesigned Echo Show 8 is back on sale at Amazon after Christmas. It's the sensible middle size for a kitchen counter: timers, recipes, video calls and smart-home controls on one screen.",
+      "label": "Kitchen pick",
+      "added": "2026-12-27",
+      "expires": "2026-12-30",
+      "source": "https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon",
+      "write_up": [
+        "The Echo Show 8 is part of Amazon's end-of-year sale on its own devices. Tom's Guide lists it in its December 26 after-Christmas roundup, and 9to5Toys has it in its December 26 list of Amazon device deals. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so this deal rests on those two reports. Neither gives an end date.",
+        "Tom's Guide says this version was redesigned from the ground up, with a larger display, a slimmer body and stronger speakers than the one before it. It runs Alexa+, Amazon's newer assistant, and has sensors that can trigger routines around the house.",
+        "It suits a kitchen counter or a family desk, where a screen beats a speaker: you can follow a recipe, see several timers at once, take a video call or check who is at the door. Skip it if your home runs on Google or Apple gear, or if you don't want a camera and microphones in the room.",
+        "Before you buy, make sure the listing says newest model, because older Show 8 units can turn up in the same search. Check that Amazon.com is the seller, that it's new rather than renewed, and which colors are in the sale. Read the return window too, since holiday return terms may not cover something ordered now.",
+        "If all you want is a clock and an alarm by the bed, the Echo Spot is smaller and simpler, and the Echo Time is the newer take on the same idea. Both are on sale at Amazon."
+      ],
+      "who_for": "An Alexa household that wants a hands-free screen for recipes, timers and video calls.",
+      "skip_if": "You use Google or Apple smart-home gear, or you don't want a camera in the room.",
+      "related": [
+        "amazon-echo-spot-amazon",
+        "amazon-echo-time-amazon-dec26",
+        "google-nest-learning-thermostat-4-bestbuy-dec25"
+      ]
+    },
+    {
+      "id": "amazon-fire-tv-stick-hd-2026-dec27",
+      "product": "amazon-fire-tv-stick-hd-2026-dec22",
+      "title": "Amazon Fire TV Stick HD (2026 release)",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026",
+      "category": "tech",
+      "blurb": "A cheap way to put streaming apps on an older HD set or a guest-room TV. The 2026 version draws its power from the TV, so there's no wall plug. If the TV is 4K, buy a 4K stick instead.",
+      "added": "2026-12-27",
+      "expires": "2026-12-30",
+      "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026"
+    },
+    {
+      "id": "bissell-little-green-3369-walmart-dec24",
+      "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
+      "category": "home",
+      "blurb": "A small spot cleaner for carpet, sofas and car seats, and a Rollback again on Walmart's deals page. Well timed for whatever got spilled at Christmas dinner.",
+      "label": "Rollback",
+      "added": "2026-12-24",
+      "expires": "2026-12-30",
+      "source": "https://www.walmart.com/shop/deals"
+    },
+    {
+      "id": "amazon-echo-spot-amazon",
+      "title": "Amazon Echo Spot Smart Alarm Clock",
+      "short_name": "Amazon Echo Spot",
+      "hook": "Back at Its Record Low",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Echo+Spot",
+      "category": "smart-home",
+      "blurb": "A small Alexa speaker with a clock face you can read from bed. TechRadar says its record-low Black Friday offer has returned, just in time to fix your mornings for January.",
+      "added": "2026-12-25",
+      "expires": "2026-12-30",
+      "source": "https://9to5toys.com/2026/12/26/amazon-end-year-sale-echo-speakers-smart-displays/",
+      "write_up": [
+        "The Echo Spot's Black Friday offer is back at Amazon. TechRadar calls the price a record low, and TechRadar, Tom's Guide and 9to5Toys all still listed the deal on December 26. We could not open Amazon's listing ourselves, because Amazon blocks automated browsers, so this deal rests on those reports. None of them says when the sale ends.",
+        "The Spot is half speaker, half bedside clock. It shows the time, the weather and what's playing, wakes you with an alarm, plays music and podcasts by voice, and can control other smart devices around the house. Tom's Guide likes that the small shape fits on almost any surface.",
+        "It makes the most sense on a nightstand, a desk or a kitchen shelf, for someone who wants Alexa and a glanceable clock but not a full video screen. It could also help if you're trying to stop charging your phone beside the bed. Skip it if you want to watch shows, make video calls or see a doorbell camera, because that takes an Echo Show. Skip it too if your home already runs on Google Home or Apple Home.",
+        "Before you buy, make sure the listing is the current Echo Spot. Amazon used the same name years ago for an older model, and used ones still turn up from other sellers. Check that Amazon.com is the seller, that it's new, and which colors are included in the sale. Then spend a minute in the Alexa app's privacy settings once it's set up.",
+        "If a smarter thermostat is the upgrade you really want this winter, the Nest Learning Thermostat is a Year-End Deal at Best Buy."
+      ],
+      "who_for": "Someone who wants a bedside clock and alarm with Alexa, without a full smart display.",
+      "skip_if": "You want video calls or camera feeds, or your home runs on Google or Apple.",
+      "related": [
+        "kindle-colorsoft-amazon",
+        "google-fitbit-air-amazon",
+        "life360-tile-amazon"
+      ]
+    },
+    {
+      "id": "apple-macbook-neo-256gb-walmart",
+      "product": "apple-macbook-neo-256gb-amazon",
+      "title": "Apple MacBook Neo 13-inch, A18 Pro, 8GB, 256GB SSD",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-256GB-SSD-Indigo/19717318352",
+      "category": "tech",
+      "blurb": "Apple's budget laptop is a Rollback on Walmart's deals page. Plenty for school, email and streaming; pick the MacBook Air for heavier work. Resold units share the page, so check the seller and condition.",
+      "label": "Rollback",
+      "added": "2026-12-24",
+      "expires": "2026-12-30",
+      "source": "https://www.walmart.com/shop/deals"
     }
   ]
 }

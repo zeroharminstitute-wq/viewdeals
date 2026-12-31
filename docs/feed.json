@@ -7,12 +7,89 @@
  "language": "en-US",
  "items": [
   {
-   "id": "https://viewdeals.com/deals/lg-65-b6e-oled-bestbuy/",
-   "url": "https://viewdeals.com/deals/lg-65-b6e-oled-bestbuy/",
-   "external_url": "https://www.bestbuy.com/product/lg-65-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZJGY",
-   "title": "LG 65” Class B6E OLED AI 4K Smart TV (2026)",
-   "content_text": "A 65-inch 2026 OLED with a 120Hz screen for $400 less than LG’s step-up C6 at the same store. For movie nights and gaming in a dim room, it’s the one we’d look at first in Best Buy’s Year-End Sale.",
-   "date_published": "2026-12-30T06:00:00Z",
+   "id": "https://viewdeals.com/deals/google-fitbit-air-amazon-dec31/",
+   "url": "https://viewdeals.com/deals/google-fitbit-air-amazon-dec31/",
+   "external_url": "https://www.amazon.com/s?k=Google+Fitbit+Air&tag=viewdeals01-20",
+   "title": "Google Fitbit Air Fitness Tracker",
+   "content_text": "TechRadar’s top Fitbit pick has no screen, so it tracks your sleep, heart rate and activity without asking for attention. TechRadar says its current sale at Amazon is the lowest yet.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Outdoors"
+   ]
+  },
+  {
+   "id": "viewdeals-ninja-air-fryer-pro-af141-bestbuy",
+   "url": "https://www.bestbuy.com/product/ninja-air-fryer-pro-4-in-1-5-qt-air-fryer-with-air-crisp-technology-1750w-gray/JXJVXGVHJT",
+   "external_url": "https://www.bestbuy.com/product/ninja-air-fryer-pro-4-in-1-5-qt-air-fryer-with-air-crisp-technology-1750w-gray/JXJVXGVHJT",
+   "title": "Ninja Air Fryer Pro 4-in-1, 5-Quart (AF141)",
+   "content_text": "A simple one-basket air fryer that also roasts, reheats and dehydrates, with a 5-quart basket big enough for a family side dish. It’s part of Best Buy’s Year-End Sale, which closes tonight.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/google-fitbit-edge-amazon/",
+   "url": "https://viewdeals.com/deals/google-fitbit-edge-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Google+Fitbit+Edge&tag=viewdeals01-20",
+   "title": "Google Fitbit Edge Fitness Tracker with GPS",
+   "content_text": "The step up from the Fitbit Air: a small touchscreen, a real button and built-in GPS in a band that TechRadar found comfortable and accurate for heart rate. It’s on sale at Amazon for January.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Outdoors"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-macbook-neo-256gb-amazon-dec31/",
+   "url": "https://viewdeals.com/deals/apple-macbook-neo-256gb-amazon-dec31/",
+   "external_url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+13-inch+256GB&tag=viewdeals01-20",
+   "title": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+   "content_text": "Apple’s least expensive laptop is still on sale at Amazon after the holidays, in all four colors. A sensible first Mac for schoolwork, email and streaming before the new term starts.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/garmin-index-s2-bestbuy/",
+   "url": "https://viewdeals.com/deals/garmin-index-s2-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/garmin-usa-index-s2-smart-scale-black/JXF9YFTSVY",
+   "title": "Garmin Index S2 Smart Scale (Black)",
+   "content_text": "A bathroom scale that sends each weigh-in to Garmin Connect over Wi-Fi, for up to 16 people. It makes the most sense if someone at home already wears a Garmin.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Outdoors"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/levoit-core-200s-p-bestbuy/",
+   "url": "https://viewdeals.com/deals/levoit-core-200s-p-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/levoit-core-200s-p-smart-air-purifier-gray/J3GTFS7FRW",
+   "title": "Levoit Core 200S-P Smart Air Purifier (Gray)",
+   "content_text": "A small, quiet air purifier for a bedroom or office, with app control and a night light. Useful in the months when the windows stay shut.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-kitchenaid-deluxe-4-5qt-walmart",
+   "url": "https://www.walmart.com/ip/KitchenAid-Deluxe-Series-4-5-Quart-Tilt-Head-Stand-Mixer-with-Stainless-Bowl-Ink-Blue-KSM97IB/20061754888",
+   "external_url": "https://www.walmart.com/ip/KitchenAid-Deluxe-Series-4-5-Quart-Tilt-Head-Stand-Mixer-with-Stainless-Bowl-Ink-Blue-KSM97IB/20061754888",
+   "title": "KitchenAid Deluxe Series 4.5-Quart Tilt-Head Stand Mixer, Ink Blue (KSM97IB)",
+   "content_text": "A Rollback on Walmart’s deals page. The bowl is a little smaller than the 5-quart Artisan’s, which is fine for most home baking and easier to fit on a crowded counter. Check the seller before you order.",
+   "date_published": "2026-12-31T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-dell-15-dc15250-i5-walmart-dec31",
+   "url": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296",
+   "external_url": "https://www.walmart.com/ip/Dell-DC15250-15-6-inch-FHD-Touchscreen-Laptop-Intel-Core-i5-1334U-8GB-RAM-512GB-SSD-Carbon-Black/6387515296",
+   "title": "Dell 15 DC15250 15.6” FHD Touchscreen Laptop, Core i5-1334U, 8GB, 512GB SSD",
+   "content_text": "This touchscreen Dell is a Rollback at Walmart again. It has a big screen and plenty of storage for schoolwork, browsing and streaming. With 8GB of memory, it’s not one for heavy multitasking.",
+   "date_published": "2026-12-31T06:00:00Z",
    "tags": [
     "Tech"
    ]
@@ -26,6 +103,28 @@
    "date_published": "2026-12-30T06:00:00Z",
    "tags": [
     "Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/amazon-echo-dot-max-amazon/",
+   "url": "https://viewdeals.com/deals/amazon-echo-dot-max-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Echo+Dot+Max&tag=viewdeals01-20",
+   "title": "Amazon Echo Dot Max Smart Speaker",
+   "content_text": "The step-up Echo Dot, with fuller sound and a smart-home hub built in. Three outlets had it on sale at Amazon on December 28, and 9to5Toys puts it level with the newer basic Echo Dot.",
+   "date_published": "2026-12-30T06:00:00Z",
+   "tags": [
+    "Smart Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/lg-65-b6e-oled-bestbuy/",
+   "url": "https://viewdeals.com/deals/lg-65-b6e-oled-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/lg-65-class-b6e-oled-ai-4k-smart-webos-tv-with-perfect-black-and-vivid-color-2026/JJ8VPZZJGY",
+   "title": "LG 65” Class B6E OLED AI 4K Smart TV (2026)",
+   "content_text": "A 65-inch 2026 OLED with a 120Hz screen for $400 less than LG’s step-up C6 at the same store. For movie nights and gaming in a dim room, it’s the one we’d look at first in Best Buy’s Year-End Sale.",
+   "date_published": "2026-12-30T06:00:00Z",
+   "tags": [
+    "Tech"
    ]
   },
   {
@@ -51,17 +150,6 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/amazon-echo-dot-max-amazon/",
-   "url": "https://viewdeals.com/deals/amazon-echo-dot-max-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Echo+Dot+Max&tag=viewdeals01-20",
-   "title": "Amazon Echo Dot Max Smart Speaker",
-   "content_text": "The step-up Echo Dot, with fuller sound and a smart-home hub built in. Three outlets had it on sale at Amazon on December 28, and 9to5Toys puts it level with the newer basic Echo Dot.",
-   "date_published": "2026-12-30T06:00:00Z",
-   "tags": [
-    "Smart Home"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/ninja-creami-nc301-bestbuy/",
    "url": "https://viewdeals.com/deals/ninja-creami-nc301-bestbuy/",
    "external_url": "https://www.bestbuy.com/product/ninja-creami-ice-cream-maker-7-one-touch-programs-lite-ice-cream-sorbet-gelato-milkshake-smoothie-silver/JXJVXGZ9TT",
@@ -70,6 +158,17 @@
    "date_published": "2026-12-30T06:00:00Z",
    "tags": [
     "Home"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/amazon-alexa-photo-frame-amazon/",
+   "url": "https://viewdeals.com/deals/amazon-alexa-photo-frame-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Alexa+Photo+Frame&tag=viewdeals01-20",
+   "title": "Amazon Alexa Photo Frame",
+   "content_text": "Amazon’s own digital picture frame, marked down after Christmas. Tom’s Guide rated it highly for its bright, colorful screen and for how quickly it finds old photos.",
+   "date_published": "2026-12-29T06:00:00Z",
+   "tags": [
+    "Smart Home"
    ]
   },
   {
@@ -128,33 +227,11 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/amazon-alexa-photo-frame-amazon/",
-   "url": "https://viewdeals.com/deals/amazon-alexa-photo-frame-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Alexa+Photo+Frame&tag=viewdeals01-20",
-   "title": "Amazon Alexa Photo Frame",
-   "content_text": "Amazon’s own digital picture frame, marked down after Christmas. Tom’s Guide rated it highly for its bright, colorful screen and for how quickly it finds old photos.",
-   "date_published": "2026-12-29T06:00:00Z",
-   "tags": [
-    "Smart Home"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/apple-watch-series-12-amazon-dec28/",
    "url": "https://viewdeals.com/deals/apple-watch-series-12-amazon-dec28/",
    "external_url": "https://www.amazon.com/s?k=Apple+Watch+Series+12+GPS&tag=viewdeals01-20",
    "title": "Apple Watch Series 12 (GPS), 42mm and 46mm",
    "content_text": "9to5Toys says Amazon’s Black Friday low on Apple’s current main watch has returned, in both sizes. It’s good timing if closing your rings is part of the plan for January.",
-   "date_published": "2026-12-28T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/amazon-fire-tv-cube-amazon/",
-   "url": "https://viewdeals.com/deals/amazon-fire-tv-cube-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Cube&tag=viewdeals01-20",
-   "title": "Amazon Fire TV Cube (3rd generation)",
-   "content_text": "Amazon’s top streaming box answers to your voice from across the room, so nobody has to dig for the remote. Two deal desks have it on sale after Christmas.",
    "date_published": "2026-12-28T06:00:00Z",
    "tags": [
     "Tech"
@@ -216,28 +293,6 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/amazon-echo-show-8-amazon/",
-   "url": "https://viewdeals.com/deals/amazon-echo-show-8-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Echo+Show+8+newest+model&tag=viewdeals01-20",
-   "title": "Amazon Echo Show 8 (newest model)",
-   "content_text": "The redesigned Echo Show 8 is back on sale at Amazon after Christmas. It’s the sensible middle size for a kitchen counter: timers, recipes, video calls and smart-home controls on one screen.",
-   "date_published": "2026-12-27T06:00:00Z",
-   "tags": [
-    "Smart Home"
-   ]
-  },
-  {
-   "id": "viewdeals-amazon-fire-tv-stick-hd-2026-dec27",
-   "url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026&tag=viewdeals01-20",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Fire+TV+Stick+HD+2026&tag=viewdeals01-20",
-   "title": "Amazon Fire TV Stick HD (2026 release)",
-   "content_text": "A cheap way to put streaming apps on an older HD set or a guest-room TV. The 2026 version draws its power from the TV, so there’s no wall plug. If the TV is 4K, buy a 4K stick instead.",
-   "date_published": "2026-12-27T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/hp-omnibook-5-14-bestbuy/",
    "url": "https://viewdeals.com/deals/hp-omnibook-5-14-bestbuy/",
    "external_url": "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-512gb-storage-smoke-silver/J3KSW748KK/sku/6690109",
@@ -255,28 +310,6 @@
    "title": "Therabody Theragun Mini (3rd Generation), Grape Blast",
    "content_text": "The current Theragun Mini costs much less in this limited-edition purple than in black at Best Buy. It’s a palm-size massage gun for a gym bag, a desk drawer or a new workout habit.",
    "date_published": "2026-12-27T06:00:00Z",
-   "tags": [
-    "Beauty"
-   ]
-  },
-  {
-   "id": "viewdeals-shark-messmaster-vs101-bestbuy",
-   "url": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3",
-   "external_url": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3",
-   "title": "Shark MessMaster Portable Wet/Dry Vacuum (VS101), Blue",
-   "content_text": "A one-gallon wet/dry vacuum small enough to carry to the car or the kitchen. It takes spills and crumbs alike, and you can line the bin with a bag for the worst jobs. It has a cord, so plan for an outlet.",
-   "date_published": "2026-12-26T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "viewdeals-philips-sonicare-diamondclean-9300-bestbuy",
-   "url": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071",
-   "external_url": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071",
-   "title": "Philips Sonicare DiamondClean Smart 9300 Electric Toothbrush, Rose Gold",
-   "content_text": "A high-end toothbrush with four brushing modes and a light that warns you when you press too hard. It’s a modest markdown on a pricey brush; a simpler Sonicare will do if you won’t use the coaching.",
-   "date_published": "2026-12-26T06:00:00Z",
    "tags": [
     "Beauty"
    ]
@@ -304,6 +337,28 @@
    ]
   },
   {
+   "id": "viewdeals-shark-messmaster-vs101-bestbuy",
+   "url": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3",
+   "external_url": "https://www.bestbuy.com/product/shark-messmaster-portable-wet-dry-vacuum-1-gallon-capacity-corded-handheld-perfect-for-pets-cars-with-bonus-carpet-tool-blue/JXJVXG54S3",
+   "title": "Shark MessMaster Portable Wet/Dry Vacuum (VS101), Blue",
+   "content_text": "A one-gallon wet/dry vacuum small enough to carry to the car or the kitchen. It takes spills and crumbs alike, and you can line the bin with a bag for the worst jobs. It has a cord, so plan for an outlet.",
+   "date_published": "2026-12-26T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
+   "id": "viewdeals-philips-sonicare-diamondclean-9300-bestbuy",
+   "url": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071",
+   "external_url": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071",
+   "title": "Philips Sonicare DiamondClean Smart 9300 Electric Toothbrush, Rose Gold",
+   "content_text": "A high-end toothbrush with four brushing modes and a light that warns you when you press too hard. It’s a modest markdown on a pricey brush; a simpler Sonicare will do if you won’t use the coaching.",
+   "date_published": "2026-12-26T06:00:00Z",
+   "tags": [
+    "Beauty"
+   ]
+  },
+  {
    "id": "viewdeals-best-buy-year-end-sale-2026",
    "url": "https://www.bestbuy.com/top-deals",
    "external_url": "https://www.bestbuy.com/top-deals",
@@ -315,22 +370,22 @@
    ]
   },
   {
-   "id": "https://viewdeals.com/deals/amazon-echo-spot-amazon/",
-   "url": "https://viewdeals.com/deals/amazon-echo-spot-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Amazon+Echo+Spot&tag=viewdeals01-20",
-   "title": "Amazon Echo Spot Smart Alarm Clock",
-   "content_text": "A small Alexa speaker with a clock face you can read from bed. TechRadar says its record-low Black Friday offer has returned, just in time to fix your mornings for January.",
-   "date_published": "2026-12-25T06:00:00Z",
-   "tags": [
-    "Smart Home"
-   ]
-  },
-  {
    "id": "https://viewdeals.com/deals/kindle-colorsoft-amazon/",
    "url": "https://viewdeals.com/deals/kindle-colorsoft-amazon/",
    "external_url": "https://www.amazon.com/s?k=Kindle+Colorsoft+16GB&tag=viewdeals01-20",
    "title": "Amazon Kindle Colorsoft, 16GB (previous generation)",
    "content_text": "The previous color Kindle is at a record low, says TechRadar. Comics, cookbooks and travel guides are where the color earns its keep; for plain novels, a regular Kindle is enough.",
+   "date_published": "2026-12-25T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/tcl-65-s4cf-fire-tv-dec25/",
+   "url": "https://viewdeals.com/deals/tcl-65-s4cf-fire-tv-dec25/",
+   "external_url": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
+   "title": "TCL 65” S4CF Series 4K UHD HDR Smart TV with Fire TV (2026)",
+   "content_text": "A 65-inch 2026 TV with Fire TV built in, now a Best Buy Year-End Deal. It was cheaper on Black Friday, but it’s still a lot of screen for a playoff room or a den on a budget.",
    "date_published": "2026-12-25T06:00:00Z",
    "tags": [
     "Tech"
@@ -356,39 +411,6 @@
    "date_published": "2026-12-25T06:00:00Z",
    "tags": [
     "Home"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/tcl-65-s4cf-fire-tv-dec25/",
-   "url": "https://viewdeals.com/deals/tcl-65-s4cf-fire-tv-dec25/",
-   "external_url": "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
-   "title": "TCL 65” S4CF Series 4K UHD HDR Smart TV with Fire TV (2026)",
-   "content_text": "A 65-inch 2026 TV with Fire TV built in, now a Best Buy Year-End Deal. It was cheaper on Black Friday, but it’s still a lot of screen for a playoff room or a den on a budget.",
-   "date_published": "2026-12-25T06:00:00Z",
-   "tags": [
-    "Tech"
-   ]
-  },
-  {
-   "id": "viewdeals-bissell-little-green-3369-walmart-dec24",
-   "url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
-   "external_url": "https://www.walmart.com/ip/BISSELL-Little-Green-Portable-Deep-Cleaner-for-Carpet-Upholstery-and-Auto-Lightweight-Strong-Suction-Large-Tank-Capacity-3369-Green/271925562",
-   "title": "BISSELL Little Green Portable Deep Cleaner (3369)",
-   "content_text": "A small spot cleaner for carpet, sofas and car seats, and a Rollback again on Walmart’s deals page. Well timed for whatever got spilled at Christmas dinner.",
-   "date_published": "2026-12-24T06:00:00Z",
-   "tags": [
-    "Home"
-   ]
-  },
-  {
-   "id": "viewdeals-apple-macbook-neo-256gb-walmart",
-   "url": "https://www.walmart.com/ip/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-256GB-SSD-Indigo/19717318352",
-   "external_url": "https://www.walmart.com/ip/13-inch-MacBook-Neo-Apple-A18-Pro-chip-with-6-core-CPU-and-5-core-GPU-8GB-256GB-SSD-Indigo/19717318352",
-   "title": "Apple MacBook Neo 13-inch, A18 Pro, 8GB, 256GB SSD",
-   "content_text": "Apple’s budget laptop is a Rollback on Walmart’s deals page. Plenty for school, email and streaming; pick the MacBook Air for heavier work. Resold units share the page, so check the seller and condition.",
-   "date_published": "2026-12-24T06:00:00Z",
-   "tags": [
-    "Tech"
    ]
   },
   {
