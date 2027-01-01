@@ -271,6 +271,12 @@
           "retailer": "bestbuy",
           "price": 549,
           "deal": "apple-watch-ultra-3-49mm-bestbuy-dec28"
+        },
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 549,
+          "deal": "apple-watch-ultra-3-49mm-bestbuy-jan1"
         }
       ]
     },
@@ -625,6 +631,17 @@
         }
       ]
     },
+    "garmin-forerunner-165-bestbuy": {
+      "title": "Garmin Forerunner 165",
+      "points": [
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "garmin-forerunner-165-bestbuy"
+        }
+      ]
+    },
     "garmin-forerunner-265": {
       "title": "Garmin Forerunner 265",
       "points": [
@@ -647,6 +664,12 @@
       "points": [
         {
           "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "garmin-index-s2-bestbuy"
+        },
+        {
+          "date": "2027-01-01",
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "garmin-index-s2-bestbuy"
@@ -1150,11 +1173,28 @@
         }
       ]
     },
+    "lego-williams-fw14b-10353-bestbuy": {
+      "title": "LEGO Icons Williams Racing FW14B & Nigel Mansell (10353)",
+      "points": [
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 59.99,
+          "deal": "lego-williams-fw14b-10353-bestbuy"
+        }
+      ]
+    },
     "levoit-core-200s-p-bestbuy": {
       "title": "Levoit Core 200S-P",
       "points": [
         {
           "date": "2026-12-31",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "levoit-core-200s-p-bestbuy"
+        },
+        {
+          "date": "2027-01-01",
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "levoit-core-200s-p-bestbuy"
@@ -1483,6 +1523,12 @@
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "ninja-creami-nc301-bestbuy"
+        },
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "ninja-creami-nc301-bestbuy"
         }
       ]
     },
@@ -1735,6 +1781,17 @@
         }
       ]
     },
+    "philips-sonicare-4100-bestbuy": {
+      "title": "Philips Sonicare 4100 Electric Toothbrush (Black)",
+      "points": [
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 39.99,
+          "deal": "philips-sonicare-4100-bestbuy"
+        }
+      ]
+    },
     "philips-sonicare-diamondclean-9300-bestbuy": {
       "title": "Philips Sonicare DiamondClean Smart 9300 Electric Toothbrush, Rose Gold",
       "points": [
@@ -1842,6 +1899,17 @@
           "retailer": "bestbuy",
           "price": 49.99,
           "deal": "ring-wired-doorbell-2k-bestbuy"
+        }
+      ]
+    },
+    "ring-wired-doorbell-plus-bestbuy": {
+      "title": "Ring Wired Doorbell Plus (Satin Nickel)",
+      "points": [
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 64.99,
+          "deal": "ring-wired-doorbell-plus-bestbuy"
         }
       ]
     },
@@ -2495,6 +2563,17 @@
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "theragun-mini-3-grape-bestbuy"
+        }
+      ]
+    },
+    "theragun-relief-amazon": {
+      "title": "Theragun Relief",
+      "points": [
+        {
+          "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "theragun-relief-bestbuy"
         }
       ]
     }

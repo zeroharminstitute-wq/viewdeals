@@ -2,19 +2,19 @@
   "slug": "new-year-fitness-tech-on-sale",
   "title": "New Year Fitness Tech That's on Sale Now",
   "kicker": "Buying guide",
-  "dek": "Trackers, watches, earbuds and a small massage gun for a January routine. We went back over the list on December 31. The Best Buy sale behind two of them ends that night.",
+  "dek": "Trackers, watches, earbuds and a simple massage gun for a January routine. We went back over the list on January 1, and added a running watch with a built-in coach.",
   "author": "viewdeals-desk",
   "published": "2026-12-28",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "image": "assets/art/share-cat-tech.svg",
   "image_alt": "Illustration for the tech department",
-  "meta_description": "New Year fitness tech on sale now: Apple Watch Series 12 and Ultra 3, Google's Fitbit Air and Edge, AirPods Pro 3 and Theragun Mini, and who each suits.",
+  "meta_description": "New Year fitness tech on sale now: Apple Watch Series 12 and Ultra 3, Fitbit Air and Edge, Garmin Forerunner 165 and Theragun Relief, and who each suits.",
   "sections": [
     {
       "heading": "How we chose these",
       "paragraphs": [
-        "You don't need gadgets to start exercising. Good shoes and a plan matter more. But if you were going to buy a watch or earbuds anyway, the week after Christmas is a fair time to look, and six of the deals on our site fit a January routine.",
-        "We picked known brands and covered different needs rather than listing six versions of the same thing. We checked the two Best Buy deals on Best Buy's own product pages on the morning of December 31, and both were sold by Best Buy. The other four are at Amazon, which blocks the browser we check with. Those rest on reports from other deal sites, and each deal page names them."
+        "You don't need gadgets to start exercising. Good shoes and a plan matter more. But if you were going to buy a watch or earbuds anyway, the first week of January is a fair time to look, and seven of the deals on our site fit a January routine.",
+        "We picked known brands and covered different needs rather than listing seven versions of the same thing. We checked the three Best Buy deals on Best Buy's own product pages on the morning of January 1, and all three were sold by Best Buy. The other four are at Amazon, which blocks the browser we check with. Those rest on reports from other deal sites, and each deal page names them."
       ]
     },
     {
@@ -32,17 +32,24 @@
       ]
     },
     {
+      "heading": "For a first 5K: Garmin Forerunner 165",
+      "paragraphs": [
+        "This is the one to get if your plan is to run. Garmin Coach gives you a free training plan for a 5K, 10K or half-marathon, and the watch has its own GPS for pace and distance. It works with iPhone and Android.",
+        "Garmin rates it for up to 11 days on a charge. It's a 2024 model, and the newer Forerunner 170 adds contactless payments and more sensors, so compare them if those matter to you."
+      ]
+    },
+    {
       "heading": "For long days with an iPhone: Apple Watch Ultra 3",
       "paragraphs": [
         "Last year's Ultra is the tough one. Apple rates it for up to 42 hours of normal use, and it can send messages by satellite where there's no signal. It's large and heavy, so try one on in a store if you can.",
-        "Our own checks have found it cheaper once, on December 26, so this isn't its best moment. It still makes sense if you need it before Best Buy's Year-End Sale closes on the night of December 31."
+        "Our own checks have found it cheaper once, on December 26, so this isn't its best moment. It still makes sense if you need it now: the markdown outlasted Best Buy's Year-End Sale and is part of the New Year sale."
       ]
     },
     {
       "heading": "For the gym bag: earbuds and recovery",
       "paragraphs": [
         "AirPods Pro 3 have heart-rate sensing built in, so they can stand in for a watch during a workout if you use an iPhone. Noise cancelling helps in a loud gym. Outdoors near traffic, switch on Transparency mode so you can hear cars.",
-        "The Theragun Mini is for sore calves and stiff shoulders, and it's small enough to carry. The purple Grape Blast version was the cheaper color when we compared it with black on December 27. Ask a doctor first if you're pregnant, injured or have a medical condition."
+        "The Theragun Relief is for sore calves and stiff shoulders. It has one button, three speeds and a handle that helps you reach your own back. Ask a doctor first if you're pregnant, injured or have a medical condition."
       ]
     },
     {
@@ -57,8 +64,9 @@
     "apple-watch-series-12-amazon-dec28",
     "google-fitbit-air-amazon-dec31",
     "google-fitbit-edge-amazon",
-    "apple-watch-ultra-3-49mm-bestbuy-dec28",
+    "garmin-forerunner-165-bestbuy",
+    "apple-watch-ultra-3-49mm-bestbuy-jan1",
     "apple-airpods-pro-3-amazon-dec22",
-    "theragun-mini-3-grape-bestbuy"
+    "theragun-relief-bestbuy"
   ]
 }
