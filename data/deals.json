@@ -1,6 +1,180 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "deals": [
+    {
+      "id": "amazon-alexa-tablet-11-amazon",
+      "title": "Amazon Alexa Tablet 11",
+      "short_name": "Alexa Tablet 11",
+      "hook": "Now With Google Play",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Amazon+Alexa+Tablet+11",
+      "category": "tech",
+      "blurb": "Amazon's new 11-inch tablet runs Android with the Google Play store, which its old Fire tablets lacked. 9to5Toys and TechRadar both reported on January 1 that it's back at its Black Friday price.",
+      "label": "New Year pick",
+      "featured": true,
+      "added": "2027-01-02",
+      "expires": "2027-01-05",
+      "source": "https://9to5toys.com/2027/01/01/amazon-new-android-alexa-tablets-best-prices/",
+      "write_up": [
+        "Most of Amazon's holiday device deals ended with December, but this one came back. 9to5Toys reported on January 1 that the whole Alexa Tablet line had returned to the prices it tracked on Black Friday, which match its lowest so far. TechRadar listed the Tablet 11 in its New Year roundup the same day, also at its Black Friday price. We could not open Amazon's page ourselves, because it blocks automated browsers. Neither report gives an end date.",
+        "The big change from Amazon's older Fire tablets is the software. This one runs Android with Google Play, so YouTube, Netflix, Gmail and Google Docs install the normal way, next to Kindle and Prime Video. TechRadar describes a large, sharp 90Hz screen and longer battery life than the smaller Tablet 8. It can also control smart home devices through Alexa.",
+        "TechRadar suggests it for streaming, scrolling and light work such as email or college assignments. 9to5Google's review called it a remarkably good choice, especially on sale. Skip it for demanding games or heavy multitasking, because Notebookcheck's review found the built-in storage slow.",
+        "Before you buy, choose the storage size with care: reviewers say there is no memory card slot, so you can't add space later. Check the memory listed for each version too, since published specs disagree. Make sure the listing says Alexa Tablet 11 and not an older Fire tablet, that it's new and sold by Amazon.com, and note the last day for returns.",
+        "For schoolwork with a real keyboard, the MacBook Neo is the better tool, though it costs a good deal more. The Alexa Tablet 8, also on sale according to 9to5Toys, is the cheaper choice for reading and travel."
+      ],
+      "who_for": "Someone who wants a big, simple screen for streaming, reading and email without paying for an iPad.",
+      "skip_if": "You play demanding games, need lots of storage, or plan to type on it all day.",
+      "related": [
+        "apple-macbook-neo-256gb-amazon-dec31",
+        "anker-nano-charger-neo-65w-amazon",
+        "apple-airpods-pro-3-amazon-dec22"
+      ]
+    },
+    {
+      "id": "apple-watch-ultra-4-49mm-amazon",
+      "title": "Apple Watch Ultra 4 49mm, GPS + Cellular",
+      "short_name": "Apple Watch Ultra 4",
+      "hook": "Near Its Best Price",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+Watch+Ultra+4+49mm",
+      "category": "outdoors",
+      "blurb": "Apple's toughest, longest-lasting watch is marked down in selected colors. 9to5Toys says it's within a dollar of the best price it has tracked since the watch came out in September.",
+      "label": "Select bands",
+      "added": "2027-01-02",
+      "expires": "2027-01-05",
+      "source": "https://9to5toys.com/2027/01/01/apple-watch-ultra-4-best-prices-ever-2027/",
+      "write_up": [
+        "9to5Toys reported on January 1 that Amazon had cut the Ultra 4 to within a dollar of the lowest price it has tracked since the September launch. By January 2 the black titanium model with the Burgundy Trail Loop was on Slickdeals' front page at the same Amazon price. We could not open Amazon's page ourselves, because it blocks automated browsers. Neither source gives an end date, and 9to5Toys says only some versions are included.",
+        "What you gain over Apple's other watches is time between charges. Apple rates it at 50 hours of normal use, up from 42 on the Ultra 3, according to 9to5Mac, and TechRadar's reviewer got about two days with the screen always on and sleep tracking at night. The case, screen and satellite features are nearly the same as last year's.",
+        "It suits long-distance runners, hikers and divers, or anyone replacing a much older Apple Watch. Skip it if you already own an Ultra 3, because reviewers generally call that a weak upgrade. Skip it too if you have small wrists or an Android phone: it comes in one large size and needs an iPhone.",
+        "Before you order, click through the case and band combinations, since the sale price covers only a few of them. Check the band size as well as the color. Cellular service needs a paid plan from your carrier. Confirm that the watch is new and sold by Amazon.com, and look up the return deadline.",
+        "The Ultra 3 on sale at Best Buy gives you most of the same watch for less. The Apple Watch Series 12 is lighter, comes in two sizes and is plenty for gym sessions and daily steps. If you mainly run, Garmin's Forerunner 165 costs far less."
+      ],
+      "who_for": "Runners, hikers and divers with an iPhone who want the longest battery life Apple offers.",
+      "skip_if": "You own an Ultra 3, use an Android phone, or find a 49mm watch too big.",
+      "related": [
+        "apple-watch-ultra-3-49mm-bestbuy-jan1",
+        "apple-watch-series-12-amazon-dec28",
+        "garmin-forerunner-165-bestbuy"
+      ]
+    },
+    {
+      "id": "apple-mac-mini-m6-amazon-jan2",
+      "product": "apple-mac-mini-m6-amazon",
+      "title": "Apple Mac mini (M6, 16GB, 256GB)",
+      "short_name": "Mac mini M6",
+      "hook": "Tiny Desktop, Big Jump",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB",
+      "category": "tech",
+      "blurb": "A full desktop Mac that's five inches square, with the new M6 chip. Tom's Guide's deals editor uses a Mac mini and strongly recommends this sale. Bring your own screen, keyboard and mouse.",
+      "label": "New Year pick",
+      "added": "2027-01-02",
+      "expires": "2027-01-05",
+      "source": "https://www.tomsguide.com/sales-events/massive-amazon-winter-sale-starts-now-and-here-are-the-31-deals-i-recommend",
+      "write_up": [
+        "Two reports from January 1 have the M6 Mac mini on sale at Amazon: Tom's Guide, in its winter sale guide, and 9to5Toys, which covered the whole Mac mini line. They give the same sale price for the entry model. 9to5Toys labels it with twice the storage, which looks like a slip, so read the storage line closely. We could not open Amazon's page ourselves, because it blocks automated browsers. Neither report gives an end date. Tom's Guide listed a slightly lower price a day earlier, so this isn't the best it has been.",
+        "In Tom's Guide's tests the M6 chip came close to the older M4 Pro model, a large step up from the basic M4. It also adds Wi-Fi 7, Bluetooth 6 and faster wired networking. The power supply is built in, so there is no brick under the desk.",
+        "It suits anyone with a spare monitor who wants a quick, quiet home computer. Skip it if you need to carry your work around. Tom's Guide also suggests paying for more storage and memory if you edit video, and choosing the 512GB drive for faster file transfers.",
+        "Before you buy, remember that the box holds only the computer and its power cable, so add up the cost of a screen, keyboard and mouse if you have none. Check that the listing says M6, not M4. Choose the memory and storage you'll want in four years, because memory can't be added later. Look for Amazon.com as the seller and note the return deadline.",
+        "If you don't own a monitor, the MacBook Neo or the 13-inch MacBook Air, both on sale at Amazon, may cost less in the end."
+      ],
+      "who_for": "Someone who already has a monitor and wants a fast, quiet Mac for a desk at home.",
+      "skip_if": "You need a portable computer, or you'd have to buy a screen, keyboard and mouse as well.",
+      "related": [
+        "apple-macbook-air-13-m5-amazon-dec21",
+        "apple-macbook-neo-256gb-amazon-dec31",
+        "apple-macbook-air-15-m5-amazon-jan1"
+      ]
+    },
+    {
+      "id": "hyperice-normatec-go-bestbuy",
+      "title": "Hyperice Normatec Go Calf Compression Sleeves (Black)",
+      "short_name": "Normatec Go",
+      "hook": "Travel-Size Calf Relief",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/hyperice-normatec-go-black/J3GTV2WXJW",
+      "category": "beauty",
+      "blurb": "Wireless sleeves that squeeze tired calves after a run or a long flight, with no hoses or control box. They're marked down in Best Buy's New Year health and recovery deals.",
+      "label": "Recovery pick",
+      "added": "2027-01-02",
+      "expires": "2027-01-05",
+      "source": "https://www.bestbuy.com/product/hyperice-normatec-go-black/J3GTV2WXJW",
+      "price": 299,
+      "price_checked": "2027-01-02",
+      "write_up": [
+        "Best Buy is running deals on recovery gear as part of its New Year sale, and Hyperice is one of the brands included. We read the price on Best Buy's own page this morning: the Normatec Go is marked down from its usual price, in stock and sold by Best Buy itself. The page gives no end date for the offer.",
+        "These are air-filled sleeves that wrap around your calves and squeeze in waves. Full compression boots need hoses and a control unit. Here the battery and buttons sit in a small pod on each sleeve, so you can wear them while you make dinner or sit on a plane. Coach's review called them a niche product, but effective.",
+        "They suit runners in heavy training, people who stand all day and frequent flyers whose calves get sore. Skip them if your thighs or whole legs need help, because they cover only the calf. Coach judged full-length boots the better value for that, even though the boots cost much more.",
+        "Before you buy, measure the widest part of your calf and compare it with Hyperice's size guide. Don't count on the full three hours of battery life that Hyperice claims: CNN Underscored's reviewer never reached it and averaged seven to nine sessions per charge. If you have a history of blood clots, heart trouble or circulation problems, ask a doctor first. Check Best Buy's return window for personal care items too.",
+        "The Theragun Relief, also on sale at Best Buy, costs much less and can reach your back, shoulders and thighs as well as your calves."
+      ],
+      "who_for": "Runners, frequent flyers and people on their feet all day whose calves take the strain.",
+      "skip_if": "You want relief for your whole leg, or a massage gun would do the job for less.",
+      "related": [
+        "theragun-relief-bestbuy",
+        "garmin-forerunner-165-bestbuy",
+        "garmin-index-s2-bestbuy"
+      ]
+    },
+    {
+      "id": "jbl-charge-6-bestbuy-jan2",
+      "product": "jbl-charge-6-bestbuy",
+      "title": "JBL Charge 6 Portable Wireless Speaker (Black)",
+      "short_name": "JBL Charge 6",
+      "hook": "Five-Star Sound Is Back",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/jbl-charge-6-portable-wireless-speaker-2025-black/J7LXFW3J5H",
+      "category": "tech",
+      "blurb": "TechRadar's top pick among Bluetooth speakers is back on sale through Sunday, at the same price we logged in Cyber Week and again after Christmas. It's waterproof and easy to carry.",
+      "label": "Ends Jan 3",
+      "added": "2027-01-02",
+      "expires": "2027-01-03",
+      "source": "https://www.bestbuy.com/product/jbl-charge-6-portable-wireless-speaker-2025-black/J7LXFW3J5H",
+      "price": 139.95,
+      "price_checked": "2027-01-02",
+      "write_up": [
+        "This speaker was on sale at Best Buy in Cyber Week and again in the last days of December. Today's price is the same one we recorded on the store's page both times, so you aren't paying extra for having waited. Best Buy's page lists the offer as ending on Sunday, January 3. The black, blue, purple and white versions all showed the same price this morning.",
+        "TechRadar gave the Charge 6 five stars and puts it at the top of its list of the best speakers, praising its booming sound and easy-to-carry design. It's waterproof, so a wet counter, a pool or a rainy campsite won't hurt it.",
+        "It suits someone who wants one speaker for the kitchen, the garden and weekends away. Skip it if you want something that clips to a backpack, because this one is closer in size to a large water bottle. Skip it as well if you want proper stereo sound for a living room, where a pair of speakers or a soundbar does better.",
+        "Before you buy, check that the page says Charge 6, since the older Charge 5 is still sold in places. Make sure the seller is Best Buy and not a marketplace store: a bundle with a carrying case comes from another seller. JBL doesn't include a USB-C cable, so have one ready. Keep the receipt and check the return window.",
+        "For private listening, the AirPods Pro 3 on sale at Amazon make more sense. JBL's smaller Go 5 also earned five stars from TechRadar and costs far less if you only need sound for one person or a small room."
+      ],
+      "who_for": "Anyone who wants one tough, loud speaker for the kitchen, the garden and trips away.",
+      "skip_if": "You need something pocket-sized, or stereo sound for a living room.",
+      "related": [
+        "apple-airpods-pro-3-amazon-dec22",
+        "anker-nano-charger-neo-65w-amazon",
+        "amazon-alexa-tablet-11-amazon"
+      ]
+    },
+    {
+      "id": "sony-mdrex14ap-wired-earbuds-bestbuy",
+      "title": "Sony MDREX14AP Wired Earbuds (Black)",
+      "retailer": "bestbuy",
+      "url": "https://www.bestbuy.com/product/sony-mdrex14ap-wired-earbud-headphones-black/J7XSRHZQKX",
+      "category": "tech",
+      "blurb": "Nothing to charge and nothing to pair. TechRadar picked these for its New Year roundup for their sound and comfortable fit, and there's a microphone for calls. Check that your device has a headphone jack.",
+      "label": "Small spend",
+      "added": "2027-01-02",
+      "expires": "2027-01-05",
+      "source": "https://www.bestbuy.com/product/sony-mdrex14ap-wired-earbud-headphones-black/J7XSRHZQKX",
+      "price": 9.99,
+      "price_checked": "2027-01-02"
+    },
+    {
+      "id": "crock-pot-7qt-manual-walmart-jan2",
+      "product": "crock-pot-7qt-manual",
+      "title": "Crock-Pot 7-Quart Manual Slow Cooker, Mussel Grey",
+      "retailer": "walmart",
+      "url": "https://www.walmart.com/ip/Crock-Pot-Manual-7-Quart-Slow-Cooker-Mussel-Grey/15289615155",
+      "category": "home",
+      "blurb": "A big, simple slow cooker for soup, chili and pulled pork, marked down and tagged a best seller on Walmart's deals page. The manual dial has no timer, so it suits days when someone is home to switch it off.",
+      "label": "Winter cooking",
+      "added": "2027-01-02",
+      "expires": "2027-01-05",
+      "source": "https://www.walmart.com/shop/deals"
+    },
     {
       "id": "apple-macbook-air-15-m5-amazon-jan1",
       "product": "apple-macbook-air-15-m5-amazon",
@@ -84,7 +258,7 @@
       "expires": "2027-01-04",
       "source": "https://www.bestbuy.com/product/apple-watch-ultra-3-gps-cellular-49mm-titanium-case-with-black-ocean-band-black-2025/JJGCQL3V5S",
       "price": 549,
-      "price_checked": "2027-01-01",
+      "price_checked": "2027-01-02",
       "write_up": [
         "The Year-End Sale closed last night, and this was one of the deals that stayed. Best Buy's page showed the black Ultra 3 with the Ocean Band at $549 this morning, tagged Top Deal, against a comparable value of $799. The store's New Year sale page also names the Ultra 3 as one of its health and recovery deals. There's no end date on the page.",
         "It isn't the lowest we've recorded. We saw $499 for the same watch on December 26, before a short timer ran out, and it has been $549 each time we've checked since. If you're in no hurry, you could wait and see whether that lower price returns. Nothing on the page says it will.",
@@ -114,7 +288,7 @@
       "expires": "2027-01-04",
       "source": "https://www.bestbuy.com/product/garmin-forerunner-165-gps-smartwatch-43-mm-fiber-reinforced-polymer-black-slate-gray-2024/JXF9YF456W",
       "price": 199.99,
-      "price_checked": "2027-01-01",
+      "price_checked": "2027-01-02",
       "write_up": [
         "Best Buy had the black Forerunner 165 at $199.99 this morning, tagged Top Deal and sold by Best Buy, against a comparable value of $249.99. The page doesn't give an end date. It was in stock for pickup at our nearest store, with free shipping as well.",
         "The reason to buy a running watch in January is the coaching. Garmin Coach gives you a free plan for a 5K, 10K or half-marathon, and the watch suggests a workout each day that adjusts to how your last runs went. It has its own GPS, so you can see pace and distance without carrying a phone. The 1.2-inch AMOLED screen is bright, and there are real buttons for sweaty or gloved hands. Garmin rates the battery at up to 11 days as a watch, or up to 19 hours with GPS running.",
@@ -145,7 +319,7 @@
       "expires": "2027-01-04",
       "source": "https://www.bestbuy.com/product/therabody-theragun-relief-simple-3-speed-massage-gun-for-daily-aches-pains-navy/J39H483W88",
       "price": 129.99,
-      "price_checked": "2027-01-01",
+      "price_checked": "2027-01-02",
       "write_up": [
         "Best Buy had the navy Theragun Relief at $129.99 this morning against a comparable value of $159.99, sold by Best Buy and tagged Top Deal. Therabody products are part of the store's New Year sale. The page shows no end date. Best Buy's paid members get a little more off, but you don't need a membership for this price.",
         "Therabody calls this its gentlest and easiest model. One button controls three speeds, up to 2,400 taps a minute. The triangle-shaped handle is the useful part, because you can turn it to reach your own shoulders and lower back. Three attachments come with it: a soft one for tender spots, a standard ball, and a thumb shape for the lower back.",
@@ -172,7 +346,7 @@
       "expires": "2027-01-04",
       "source": "https://www.bestbuy.com/product/philips-sonicare-4100-power-toothbrush-black/J79GGJSS3R",
       "price": 39.99,
-      "price_checked": "2027-01-01"
+      "price_checked": "2027-01-02"
     },
     {
       "id": "ring-wired-doorbell-plus-bestbuy",
@@ -186,7 +360,7 @@
       "expires": "2027-01-04",
       "source": "https://www.bestbuy.com/product/ring-wired-doorbell-plus-smart-wi-fi-video-doorbell-satin-nickel/J39QV8CTCG",
       "price": 64.99,
-      "price_checked": "2027-01-01"
+      "price_checked": "2027-01-02"
     },
     {
       "id": "lego-williams-fw14b-10353-bestbuy",
@@ -200,7 +374,7 @@
       "expires": "2027-01-04",
       "source": "https://www.bestbuy.com/product/lego-icons-williams-racing-fw14b-nigel-mansell-model-car-set-for-f1-fans-10353/JXPLL2H544",
       "price": 59.99,
-      "price_checked": "2027-01-01"
+      "price_checked": "2027-01-02"
     },
     {
       "id": "best-buy-new-year-sale-2027",
@@ -313,7 +487,7 @@
       "expires": "2027-01-03",
       "source": "https://www.bestbuy.com/product/garmin-usa-index-s2-smart-scale-black/JXF9YFTSVY",
       "price": 169.99,
-      "price_checked": "2027-01-01",
+      "price_checked": "2027-01-02",
       "write_up": [
         "Best Buy has the Index S2 at $169.99 against a comparable value of $199.99, sold by Best Buy. It wasn't part of the store's Year-End Sale, and the price was the same on the morning of January 1, after that sale closed. The page gives no end date.",
         "Its real advantage is Garmin Connect. If you already track runs or sleep with a Garmin watch, your weight lands in the same app, over Wi-Fi, without opening your phone. The color display shows your weight trend, and the scale also estimates body fat, muscle mass and BMI. Up to 16 people can have their own profile. Garmin says the four included AAA batteries last up to nine months.",
@@ -342,7 +516,7 @@
       "expires": "2027-01-03",
       "source": "https://www.bestbuy.com/product/levoit-core-200s-p-smart-air-purifier-gray/J3GTFS7FRW",
       "price": 69.99,
-      "price_checked": "2027-01-01",
+      "price_checked": "2027-01-02",
       "write_up": [
         "Best Buy has this Levoit at $69.99 against a comparable value of $89.99, sold by Best Buy. We saw the same price on December 31 and again on the morning of January 1, so it has outlasted the store's Year-End Sale. The page gives no end date.",
         "It's a bedroom machine. The listing says it can run as quietly as 24 decibels, has a night light, and can be set on a timer or controlled from the VeSync app, Alexa or Google Home. The three-stage filter is rated to trap at least 99.97% of particles down to 0.3 microns. Its cleaning claims are certified through AHAM Verifide, an independent testing program.",
@@ -392,7 +566,6 @@
       "category": "home",
       "blurb": "The stand mixer Tom's Guide's homes editor names the best of those she has tested. Two outlets had it on sale at Amazon on December 28, but the size of the markdown seems to depend on the color.",
       "label": "Kitchen pick",
-      "featured": true,
       "added": "2026-12-30",
       "expires": "2027-01-02",
       "source": "https://www.tomsguide.com/sales-events/amazon-after-christmas-sales-2026",
@@ -451,7 +624,7 @@
       "expires": "2027-01-03",
       "source": "https://www.bestbuy.com/product/ninja-creami-ice-cream-maker-7-one-touch-programs-lite-ice-cream-sorbet-gelato-milkshake-smoothie-silver/JXJVXGZ9TT",
       "price": 169.99,
-      "price_checked": "2027-01-01",
+      "price_checked": "2027-01-02",
       "write_up": [
         "Best Buy had the original CREAMi at $169.99 when we checked on December 30, $60 below its listed comparable value. NBC Selected included it in its December 28 guide to Best Buy's Year-End Sale and calls it one of its favorite ice cream makers. That sale is over, but the price was the same on January 1, and the page now says the deal ends January 3.",
         "It works differently from a churn. You mix a base, freeze it in the pint container overnight, and the machine shaves the frozen block into something smooth. Best Buy lists seven programs, including ice cream, lite ice cream, sorbet, gelato and milkshakes, plus one for mix-ins. Because you choose the ingredients, it suits people cutting sugar or avoiding dairy.",
@@ -464,33 +637,6 @@
         "kitchenaid-artisan-5qt-amazon",
         "ninja-pods-grounds-iced-coffee-amazon",
         "shark-messmaster-vs101-bestbuy"
-      ]
-    },
-    {
-      "id": "bose-soundlink-flex-2-amazon",
-      "title": "Bose SoundLink Flex (2nd Gen) Portable Bluetooth Speaker",
-      "short_name": "Bose SoundLink Flex",
-      "hook": "Small, Tough Speaker",
-      "retailer": "amazon",
-      "url": "https://www.amazon.com/s?k=Bose+SoundLink+Flex+2nd+Gen",
-      "category": "tech",
-      "blurb": "A compact, waterproof Bose speaker that's easy to throw in a bag. NBC Select and Tom's Guide both had it marked down at Amazon on December 28, and NBC found Amazon well ahead of Best Buy.",
-      "label": "Speaker pick",
-      "added": "2026-12-29",
-      "expires": "2027-01-01",
-      "source": "https://www.tomsguide.com/audio/bose-audio-devices-are-still-up-to-53-percent-off-after-christmas-shop-quietcomfort-headphones-soundlink-speakers-and-more-from-just-usd79",
-      "write_up": [
-        "Two sources reported this deal on December 28. Tom's Guide put it in a roundup of Bose deals at Amazon, and NBC Select listed it in its guide to Best Buy's Year-End Sale, noting that Amazon had the bigger markdown of the two stores. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so check the price before you order. Neither source gives an end date.",
-        "The Flex is the size to buy if a speaker will move around with you. Tom's Guide lists it at 1.2 pounds with 12 hours of battery life, says it is water- and dustproof, and praised the sound in its review. That covers a shower shelf, a kitchen counter, a beach bag or a hotel room without much thought.",
-        "Skip it if you want to fill a backyard. A larger speaker does that better, and the JBL Charge 6 at Best Buy, also on our site, is the next step up in size. Skip it too if you want a speaker that answers questions and plays music without a phone; that's a job for an Echo.",
-        "Before you buy, check that the listing says 2nd Gen, since the first Flex looks similar and may still be sold. Check that the seller is Amazon.com or Bose, not an unfamiliar marketplace shop, and that the item is new rather than renewed. Colors can be priced differently, so click through them, and read the return window on the page."
-      ],
-      "who_for": "Anyone who wants one small, tough speaker for the shower, the kitchen and trips.",
-      "skip_if": "You need enough volume for a big outdoor party, or want a built-in voice assistant.",
-      "related": [
-        "jbl-charge-6-bestbuy-dec28",
-        "apple-airpods-pro-3-amazon-dec22",
-        "amazon-echo-spot-amazon"
       ]
     },
     {

@@ -277,6 +277,12 @@
           "retailer": "bestbuy",
           "price": 549,
           "deal": "apple-watch-ultra-3-49mm-bestbuy-jan1"
+        },
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 549,
+          "deal": "apple-watch-ultra-3-49mm-bestbuy-jan1"
         }
       ]
     },
@@ -639,6 +645,12 @@
           "retailer": "bestbuy",
           "price": 199.99,
           "deal": "garmin-forerunner-165-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 199.99,
+          "deal": "garmin-forerunner-165-bestbuy"
         }
       ]
     },
@@ -670,6 +682,12 @@
         },
         {
           "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "garmin-index-s2-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "garmin-index-s2-bestbuy"
@@ -901,6 +919,17 @@
         }
       ]
     },
+    "hyperice-normatec-go-bestbuy": {
+      "title": "Normatec Go",
+      "points": [
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 299,
+          "deal": "hyperice-normatec-go-bestbuy"
+        }
+      ]
+    },
     "insignia-55-qf-fire-tv-bestbuy": {
       "title": "Insignia 55\" QF",
       "points": [
@@ -1020,6 +1049,12 @@
           "retailer": "bestbuy",
           "price": 139.95,
           "deal": "jbl-charge-6-bestbuy-dec28"
+        },
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 139.95,
+          "deal": "jbl-charge-6-bestbuy-jan2"
         }
       ]
     },
@@ -1181,6 +1216,12 @@
           "retailer": "bestbuy",
           "price": 59.99,
           "deal": "lego-williams-fw14b-10353-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 59.99,
+          "deal": "lego-williams-fw14b-10353-bestbuy"
         }
       ]
     },
@@ -1195,6 +1236,12 @@
         },
         {
           "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 69.99,
+          "deal": "levoit-core-200s-p-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
           "retailer": "bestbuy",
           "price": 69.99,
           "deal": "levoit-core-200s-p-bestbuy"
@@ -1529,6 +1576,12 @@
           "retailer": "bestbuy",
           "price": 169.99,
           "deal": "ninja-creami-nc301-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 169.99,
+          "deal": "ninja-creami-nc301-bestbuy"
         }
       ]
     },
@@ -1789,6 +1842,12 @@
           "retailer": "bestbuy",
           "price": 39.99,
           "deal": "philips-sonicare-4100-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 39.99,
+          "deal": "philips-sonicare-4100-bestbuy"
         }
       ]
     },
@@ -1907,6 +1966,12 @@
       "points": [
         {
           "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 64.99,
+          "deal": "ring-wired-doorbell-plus-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
           "retailer": "bestbuy",
           "price": 64.99,
           "deal": "ring-wired-doorbell-plus-bestbuy"
@@ -2259,6 +2324,17 @@
         }
       ]
     },
+    "sony-mdrex14ap-wired-earbuds-bestbuy": {
+      "title": "Sony MDREX14AP Wired Earbuds (Black)",
+      "points": [
+        {
+          "date": "2027-01-02",
+          "retailer": "bestbuy",
+          "price": 9.99,
+          "deal": "sony-mdrex14ap-wired-earbuds-bestbuy"
+        }
+      ]
+    },
     "sony-ult-tower-10-bestbuy": {
       "title": "Sony ULT TOWER 10 Party Speaker with Wireless Microphone",
       "points": [
@@ -2571,6 +2647,12 @@
       "points": [
         {
           "date": "2027-01-01",
+          "retailer": "bestbuy",
+          "price": 129.99,
+          "deal": "theragun-relief-bestbuy"
+        },
+        {
+          "date": "2027-01-02",
           "retailer": "bestbuy",
           "price": 129.99,
           "deal": "theragun-relief-bestbuy"

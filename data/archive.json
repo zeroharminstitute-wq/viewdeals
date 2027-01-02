@@ -5294,6 +5294,33 @@
       "price": 199.99,
       "price_checked": "2026-12-31",
       "source": "https://www.bestbuy.com/product/philips-sonicare-diamondclean-smart-electric-rechargeable-toothbrush-for-complete-oral-care-9300-series-rose-gold/J79GGJSVYV/sku/6572071"
+    },
+    {
+      "id": "bose-soundlink-flex-2-amazon",
+      "title": "Bose SoundLink Flex (2nd Gen) Portable Bluetooth Speaker",
+      "short_name": "Bose SoundLink Flex",
+      "hook": "Small, Tough Speaker",
+      "retailer": "amazon",
+      "url": "https://www.amazon.com/s?k=Bose+SoundLink+Flex+2nd+Gen",
+      "category": "tech",
+      "blurb": "A compact, waterproof Bose speaker that's easy to throw in a bag. NBC Select and Tom's Guide both had it marked down at Amazon on December 28, and NBC found Amazon well ahead of Best Buy.",
+      "label": "Speaker pick",
+      "added": "2026-12-29",
+      "expires": "2027-01-01",
+      "source": "https://www.tomsguide.com/audio/bose-audio-devices-are-still-up-to-53-percent-off-after-christmas-shop-quietcomfort-headphones-soundlink-speakers-and-more-from-just-usd79",
+      "write_up": [
+        "Two sources reported this deal on December 28. Tom's Guide put it in a roundup of Bose deals at Amazon, and NBC Select listed it in its guide to Best Buy's Year-End Sale, noting that Amazon had the bigger markdown of the two stores. We could not open Amazon's page ourselves, because Amazon blocks automated browsers, so check the price before you order. Neither source gives an end date.",
+        "The Flex is the size to buy if a speaker will move around with you. Tom's Guide lists it at 1.2 pounds with 12 hours of battery life, says it is water- and dustproof, and praised the sound in its review. That covers a shower shelf, a kitchen counter, a beach bag or a hotel room without much thought.",
+        "Skip it if you want to fill a backyard. A larger speaker does that better, and the JBL Charge 6 at Best Buy, also on our site, is the next step up in size. Skip it too if you want a speaker that answers questions and plays music without a phone; that's a job for an Echo.",
+        "Before you buy, check that the listing says 2nd Gen, since the first Flex looks similar and may still be sold. Check that the seller is Amazon.com or Bose, not an unfamiliar marketplace shop, and that the item is new rather than renewed. Colors can be priced differently, so click through them, and read the return window on the page."
+      ],
+      "who_for": "Anyone who wants one small, tough speaker for the shower, the kitchen and trips.",
+      "skip_if": "You need enough volume for a big outdoor party, or want a built-in voice assistant.",
+      "related": [
+        "jbl-charge-6-bestbuy-dec28",
+        "apple-airpods-pro-3-amazon-dec22",
+        "amazon-echo-spot-amazon"
+      ]
     }
   ]
 }

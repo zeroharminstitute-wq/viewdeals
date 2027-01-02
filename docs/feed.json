@@ -7,6 +7,83 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://viewdeals.com/deals/amazon-alexa-tablet-11-amazon/",
+   "url": "https://viewdeals.com/deals/amazon-alexa-tablet-11-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Amazon+Alexa+Tablet+11&tag=viewdeals01-20",
+   "title": "Amazon Alexa Tablet 11",
+   "content_text": "Amazon’s new 11-inch tablet runs Android with the Google Play store, which its old Fire tablets lacked. 9to5Toys and TechRadar both reported on January 1 that it’s back at its Black Friday price.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/jbl-charge-6-bestbuy-jan2/",
+   "url": "https://viewdeals.com/deals/jbl-charge-6-bestbuy-jan2/",
+   "external_url": "https://www.bestbuy.com/product/jbl-charge-6-portable-wireless-speaker-2025-black/J7LXFW3J5H",
+   "title": "JBL Charge 6 Portable Wireless Speaker (Black)",
+   "content_text": "TechRadar’s top pick among Bluetooth speakers is back on sale through Sunday, at the same price we logged in Cyber Week and again after Christmas. It’s waterproof and easy to carry.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-watch-ultra-4-49mm-amazon/",
+   "url": "https://viewdeals.com/deals/apple-watch-ultra-4-49mm-amazon/",
+   "external_url": "https://www.amazon.com/s?k=Apple+Watch+Ultra+4+49mm&tag=viewdeals01-20",
+   "title": "Apple Watch Ultra 4 49mm, GPS + Cellular",
+   "content_text": "Apple’s toughest, longest-lasting watch is marked down in selected colors. 9to5Toys says it’s within a dollar of the best price it has tracked since the watch came out in September.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Outdoors"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/apple-mac-mini-m6-amazon-jan2/",
+   "url": "https://viewdeals.com/deals/apple-mac-mini-m6-amazon-jan2/",
+   "external_url": "https://www.amazon.com/s?k=Apple+Mac+mini+M6+16GB+256GB&tag=viewdeals01-20",
+   "title": "Apple Mac mini (M6, 16GB, 256GB)",
+   "content_text": "A full desktop Mac that’s five inches square, with the new M6 chip. Tom’s Guide’s deals editor uses a Mac mini and strongly recommends this sale. Bring your own screen, keyboard and mouse.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "https://viewdeals.com/deals/hyperice-normatec-go-bestbuy/",
+   "url": "https://viewdeals.com/deals/hyperice-normatec-go-bestbuy/",
+   "external_url": "https://www.bestbuy.com/product/hyperice-normatec-go-black/J3GTV2WXJW",
+   "title": "Hyperice Normatec Go Calf Compression Sleeves (Black)",
+   "content_text": "Wireless sleeves that squeeze tired calves after a run or a long flight, with no hoses or control box. They’re marked down in Best Buy’s New Year health and recovery deals.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Beauty"
+   ]
+  },
+  {
+   "id": "viewdeals-sony-mdrex14ap-wired-earbuds-bestbuy",
+   "url": "https://www.bestbuy.com/product/sony-mdrex14ap-wired-earbud-headphones-black/J7XSRHZQKX",
+   "external_url": "https://www.bestbuy.com/product/sony-mdrex14ap-wired-earbud-headphones-black/J7XSRHZQKX",
+   "title": "Sony MDREX14AP Wired Earbuds (Black)",
+   "content_text": "Nothing to charge and nothing to pair. TechRadar picked these for its New Year roundup for their sound and comfortable fit, and there’s a microphone for calls. Check that your device has a headphone jack.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "viewdeals-crock-pot-7qt-manual-walmart-jan2",
+   "url": "https://www.walmart.com/ip/Crock-Pot-Manual-7-Quart-Slow-Cooker-Mussel-Grey/15289615155",
+   "external_url": "https://www.walmart.com/ip/Crock-Pot-Manual-7-Quart-Slow-Cooker-Mussel-Grey/15289615155",
+   "title": "Crock-Pot 7-Quart Manual Slow Cooker, Mussel Grey",
+   "content_text": "A big, simple slow cooker for soup, chili and pulled pork, marked down and tagged a best seller on Walmart’s deals page. The manual dial has no timer, so it suits days when someone is home to switch it off.",
+   "date_published": "2027-01-02T06:00:00Z",
+   "tags": [
+    "Home"
+   ]
+  },
+  {
    "id": "viewdeals-best-buy-new-year-sale-2027",
    "url": "https://www.bestbuy.com/top-deals",
    "external_url": "https://www.bestbuy.com/top-deals",
@@ -224,17 +301,6 @@
    "date_published": "2026-12-30T06:00:00Z",
    "tags": [
     "Home"
-   ]
-  },
-  {
-   "id": "https://viewdeals.com/deals/bose-soundlink-flex-2-amazon/",
-   "url": "https://viewdeals.com/deals/bose-soundlink-flex-2-amazon/",
-   "external_url": "https://www.amazon.com/s?k=Bose+SoundLink+Flex+2nd+Gen&tag=viewdeals01-20",
-   "title": "Bose SoundLink Flex (2nd Gen) Portable Bluetooth Speaker",
-   "content_text": "A compact, waterproof Bose speaker that’s easy to throw in a bag. NBC Select and Tom’s Guide both had it marked down at Amazon on December 28, and NBC found Amazon well ahead of Best Buy.",
-   "date_published": "2026-12-29T06:00:00Z",
-   "tags": [
-    "Tech"
    ]
   },
   {
